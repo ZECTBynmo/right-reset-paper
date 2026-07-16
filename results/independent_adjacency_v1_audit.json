@@ -1,0 +1,144 @@
+{
+  "calibration_evaluation_record_overlap": 0,
+  "evaluation_mean_bge_adjacency_similarity": 0.7781660200821029,
+  "evaluation_mean_e5_adjacency_similarity": 0.8661028022567431,
+  "key_results": {
+    "embedding_clean": {
+      "ci_high": 0.3688888888888889,
+      "ci_low": 0.24694444444444444,
+      "mean": 0.3063888888888889
+    },
+    "embedding_partition_f1": {
+      "ci_high": 0.836880683003397,
+      "ci_low": 0.8009959422237207,
+      "mean": 0.8190178144878311
+    },
+    "right_reset_clean": {
+      "ci_high": 0.56,
+      "ci_low": 0.42138888888888887,
+      "mean": 0.4897222222222222
+    },
+    "right_reset_minus_embedding_clean": {
+      "ci_high": 0.2658333333333333,
+      "ci_low": 0.09805555555555556,
+      "delta": 0.18333333333333335,
+      "domains": {
+        "fiqa": {
+          "ci_high": 0.4125,
+          "ci_low": 0.15666666666666668,
+          "delta": 0.2841666666666667
+        },
+        "nfcorpus": {
+          "ci_high": 0.34833333333333333,
+          "ci_low": -0.013374999999999965,
+          "delta": 0.175
+        },
+        "scifact": {
+          "ci_high": 0.21750000000000003,
+          "ci_low": -0.03166666666666667,
+          "delta": 0.09083333333333335
+        }
+      }
+    },
+    "right_reset_minus_embedding_partition_f1": {
+      "ci_high": 0.09658390000237792,
+      "ci_low": 0.052775106143563455,
+      "delta": 0.07505657306534819,
+      "domains": {
+        "fiqa": {
+          "ci_high": 0.17993688546633477,
+          "ci_low": 0.10329666253765069,
+          "delta": 0.14225456564932099
+        },
+        "nfcorpus": {
+          "ci_high": 0.09653142711130165,
+          "ci_low": 0.01222613984464468,
+          "delta": 0.05633931600106754
+        },
+        "scifact": {
+          "ci_high": 0.05706096170567345,
+          "ci_low": -0.004192446518776941,
+          "delta": 0.026575837545656004
+        }
+      }
+    },
+    "right_reset_minus_observed_lr_clean": {
+      "ci_high": 0.15444444444444438,
+      "ci_low": -0.009722222222222188,
+      "delta": 0.07277777777777777,
+      "domains": {
+        "fiqa": {
+          "ci_high": 0.33333333333333337,
+          "ci_low": 0.06416666666666668,
+          "delta": 0.19416666666666665
+        },
+        "nfcorpus": {
+          "ci_high": 0.10250000000000001,
+          "ci_low": -0.20916666666666667,
+          "delta": -0.05
+        },
+        "scifact": {
+          "ci_high": 0.21583333333333338,
+          "ci_low": -0.05833333333333333,
+          "delta": 0.07416666666666669
+        }
+      }
+    },
+    "right_reset_minus_observed_lr_partition_f1": {
+      "ci_high": 0.05279994064854627,
+      "ci_low": 0.005371105725729966,
+      "delta": 0.02938870094257995,
+      "domains": {
+        "fiqa": {
+          "ci_high": 0.1163982661109078,
+          "ci_low": 0.04154886637411381,
+          "delta": 0.07899379135869164
+        },
+        "nfcorpus": {
+          "ci_high": 0.03301253303028486,
+          "ci_low": -0.06475688316252787,
+          "delta": -0.015372193947867313
+        },
+        "scifact": {
+          "ci_high": 0.057027166613558666,
+          "ci_low": -0.009561043889597897,
+          "delta": 0.02454450541691568
+        }
+      }
+    },
+    "right_reset_partition_f1": {
+      "ci_high": 0.9116105076014003,
+      "ci_low": 0.8755993305073279,
+      "mean": 0.8940743875531793
+    }
+  },
+  "manifest_protocol_file_sha256_matches": true,
+  "packing_model_distinct_from_bge_baseline": true,
+  "passed": true,
+  "phases": {
+    "calibration": {
+      "all_partitions_feasible": true,
+      "all_selected_edges_valid": true,
+      "candidate_masks_identical_across_scored_methods": true,
+      "passed": true,
+      "record_membership_and_order_match": true,
+      "records": 65,
+      "stream_ids_match": true,
+      "streams": 15,
+      "unique_records": 65
+    },
+    "evaluation": {
+      "all_partitions_feasible": true,
+      "all_selected_edges_valid": true,
+      "candidate_masks_identical_across_scored_methods": true,
+      "passed": true,
+      "record_membership_and_order_match": true,
+      "records": 276,
+      "stream_ids_match": true,
+      "streams": 60,
+      "unique_records": 276
+    }
+  },
+  "protocol_canonical_sha256": "346311b0be941df94bf55f456077a1270fb96f63b46d68c5e4f707da8c92044a",
+  "protocol_file_sha256": "64b967558055837c42004a3150c34d0f64495a45e808cd5a2ffbc5a3be48f9a5"
+}

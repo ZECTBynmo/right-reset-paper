@@ -1,0 +1,94 @@
+{
+  "calibration": {
+    "grid": "Cut penalties 0.000 through 1.000 in increments of 0.025.",
+    "objective": "Maximize mean clean-unit yield at 90% purity and 90% completeness; break ties by partition F1, then lower absolute count error, then higher penalty.",
+    "separation": "Each OCR condition calibrates penalties only on its 15 train streams."
+  },
+  "document_pipeline": {
+    "degraded_condition": "Poppler-rendered 110-DPI JPEG pages at quality 45.",
+    "flattening": "OCR observations are ordered top-to-bottom and joined with one ASCII space. Page, line, whitespace-gap, and bounding-box metadata are withheld from all chunkers.",
+    "gold_alignment": "Rendered source boxes are used only to assign OCR observations to the original record for evaluation. No geometry or record count enters scoring or segmentation.",
+    "layout": "US Letter, one column, Times New Roman 9.5 pt, 11.5 pt leading, 13 pt vertical space between hidden records; records are never split across pages.",
+    "ocr": "Apple Vision VNRecognizeTextRequest, accurate mode, en-US language correction.",
+    "primary_condition": "Poppler-rendered 180-DPI PNG pages."
+  },
+  "frozen_at": "2026-07-13",
+  "gates": {
+    "degraded_robustness": "On 110-DPI evaluation, RR clean-unit-yield and partition-F1 point advantages are both nonnegative.",
+    "framework": "On 180-DPI evaluation, best-counterfactual partition-F1 advantage has a 95% interval above zero and is positive in all three domains.",
+    "paper_policy": "Do not add a data-curation claim unless the primary RR and framework gates pass; report degraded OCR as robustness only if its gate also passes.",
+    "primary_rr": "On 180-DPI evaluation, RR clean-unit-yield advantage over the best conventional method has a 95% interval above zero and is positive in all three domains."
+  },
+  "methods": [
+    "right_reset",
+    "observed_token_lr",
+    "embedding_boundary",
+    "passive_surprisal",
+    "sentence_192",
+    "fixed_192",
+    "random_seeded",
+    "oracle_records"
+  ],
+  "metrics": {
+    "inference": "10,000-replicate domain-stratified source-stream bootstrap; compare best counterfactual and RR specifically with the best conventional method inside every replicate.",
+    "primary": {
+      "clean_unit_yield_90": "Fraction of gold records for which some predicted chunk contains at least 90% of the record and at least 90% of that chunk belongs to the record.",
+      "partition_f1": "Harmonic mean of token-weighted chunk purity and gold-record completeness."
+    },
+    "secondary": [
+      "partition_purity",
+      "partition_completeness",
+      "clean_unit_yield_80",
+      "record_reconstruction_f1",
+      "exact_f1",
+      "tolerant_f1_8",
+      "count_abs_error"
+    ]
+  },
+  "protocol": "ocr_curation_v2",
+  "purpose": "Test whether counterfactual context-removal chunking recovers clean data units from rendered, OCR-processed documents after layout metadata is discarded.",
+  "runtime": {
+    "bootstrap_samples": 10000,
+    "calibration_sha256": null,
+    "condition": "primary_180dpi",
+    "corpus_sha256": "72055f9786e37e505c14d0cc0ae02e8d0f592b1958f392fdce7bf222a4165d29",
+    "device": "mps",
+    "dtype": "float16",
+    "phase": "calibration",
+    "stream_ids": [
+      "calibration_scifact_000",
+      "calibration_scifact_001",
+      "calibration_scifact_002",
+      "calibration_scifact_003",
+      "calibration_scifact_004",
+      "calibration_nfcorpus_000",
+      "calibration_nfcorpus_001",
+      "calibration_nfcorpus_002",
+      "calibration_nfcorpus_003",
+      "calibration_nfcorpus_004",
+      "calibration_fiqa_000",
+      "calibration_fiqa_001",
+      "calibration_fiqa_002",
+      "calibration_fiqa_003",
+      "calibration_fiqa_004"
+    ]
+  },
+  "scoring": {
+    "candidate_edges": "Word boundaries on an eight-token grid plus sentence ends; full 24-token right window required.",
+    "embedding_boundary": "BGE-base-en-v1.5 cosine change across local windows.",
+    "model": "Qwen/Qwen3-4B-Base",
+    "observed_token_lr": "Negative counterfactual observed-token NLL damage over the same right window.",
+    "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "rr": "Layer 27 hidden-state cosine preservation; 24-token right window; skip first reset token; preserve positions.",
+    "segmentation": "Open-count dynamic program with 48-token minimum, 384-token maximum, 192-token soft target, and no supplied record count."
+  },
+  "seed": 20260714,
+  "source": {
+    "calibration": "15 train-split streams: five each from SciFact, NFCorpus, and FiQA.",
+    "evaluation": "60 disjoint test-split streams: twenty each from SciFact, NFCorpus, and FiQA.",
+    "records": "The frozen same-domain, BGE-neighbor-packed BEIR streams from open_record_benchmark_v2.",
+    "records_per_stream": "Three to six, never supplied to any method."
+  },
+  "supersedes": "ocr_curation_v1",
+  "supersession_reason": "Before any held-out segmentation scores were computed, corpus QA found that the 85-DPI/JPEG robustness condition contained one visibly rendered record with no Vision OCR observations. V2 retains the primary condition and every scoring, calibration, metric, and inference decision from V1, replacing only the unusable robustness rendering with the preflight-validated 110-DPI/JPEG condition."
+}

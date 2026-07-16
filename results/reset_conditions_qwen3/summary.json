@@ -1,0 +1,57 @@
+{
+  "format": "right_reset_conditions.v1",
+  "layer": 27,
+  "model": "Qwen/Qwen3-4B-Base",
+  "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "seconds": 297.580131374998,
+  "summary": [
+    {
+      "condition": "empty",
+      "condition_cuts_on_empty_target": 0.4241429260876168,
+      "condition_cuts_on_empty_target_ci95": [
+        0.3640374593528519,
+        0.4908157689899777
+      ],
+      "cut_overlap_with_empty": 1.0,
+      "documents": 10,
+      "empty_cuts_on_condition_target": 0.4241429260876168,
+      "empty_cuts_on_condition_target_ci95": [
+        0.36397491047926805,
+        0.49248669884373586
+      ],
+      "matched_margin": 0.4241429260876168
+    },
+    {
+      "condition": "separator",
+      "condition_cuts_on_empty_target": 0.3697571488200562,
+      "condition_cuts_on_empty_target_ci95": [
+        0.3052793638236692,
+        0.44482986416357145
+      ],
+      "cut_overlap_with_empty": 0.275,
+      "documents": 10,
+      "empty_cuts_on_condition_target": 0.36513760450638044,
+      "empty_cuts_on_condition_target_ci95": [
+        0.30299620772552943,
+        0.4278309508935731
+      ],
+      "matched_margin": 0.4277381519412315
+    },
+    {
+      "condition": "local8",
+      "condition_cuts_on_empty_target": 0.024907637438523957,
+      "condition_cuts_on_empty_target_ci95": [
+        -0.0865587874851523,
+        0.13091448341838607
+      ],
+      "cut_overlap_with_empty": 0.05,
+      "documents": 10,
+      "empty_cuts_on_condition_target": 0.09877247531434227,
+      "empty_cuts_on_condition_target_ci95": [
+        0.04343913138923704,
+        0.15688558615976633
+      ],
+      "matched_margin": 0.24167732659266766
+    }
+  ]
+}

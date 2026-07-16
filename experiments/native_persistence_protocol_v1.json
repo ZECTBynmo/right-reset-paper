@@ -1,0 +1,53 @@
+{
+  "protocol": "right_reset_disjoint_horizon.v1",
+  "status": "frozen_before_model_scoring",
+  "purpose": "Test whether a local boundary score predicts durable prefix independence outside the tokens used to score the boundary.",
+  "model": {
+    "name": "Qwen/Qwen3.5-4B-Base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "layer_depth": 0.75,
+    "position_mode": "preserve"
+  },
+  "sampling": {
+    "sources": 10,
+    "chunks_per_source": 1,
+    "maximum_document_tokens": 384,
+    "seed": 20260718,
+    "excluded_seed": 20260710,
+    "relationship_to_prior_work": "Reuses the frozen documents from the decoupled-window study but defines a new disjoint target before inspecting it."
+  },
+  "scoring": {
+    "right_reset_window_tokens": 24,
+    "skip_first_tokens": 1,
+    "counterfactual_nll_window_tokens": 24,
+    "candidate_edges_require_right_tokens": 96
+  },
+  "evaluation": {
+    "target": "KL(full || reset) on prediction states 25 through 95 after the boundary, whose realized targets are right-side tokens 26 through 96",
+    "disjoint_from_rr_hidden_positions": true,
+    "disjoint_from_local_nll_prediction_positions": true
+  },
+  "segmentation": {
+    "fixed_chunk_count": true,
+    "minimum_tokens": 48,
+    "target_tokens": 96,
+    "maximum_tokens": 144,
+    "length_penalty": 0.1,
+    "within_document_percentile_calibration": true,
+    "literal_target_oracle_omits_soft_length_penalty": true
+  },
+  "methods": [
+    "right_reset",
+    "local_counterfactual_nll",
+    "attention_isolation",
+    "window_surprisal",
+    "residual_jump",
+    "sentence",
+    "fixed_grid",
+    "random_seeded",
+    "disjoint_kl_oracle"
+  ],
+  "inference": "10000-replicate source-cluster bootstrap",
+  "primary_success_rule": "RR disjoint-horizon KL separation margin is positive with a 95% source-bootstrap lower bound above zero.",
+  "secondary_questions": "Compare RR with local counterfactual NLL and the strongest non-counterfactual baseline without requiring RR superiority."
+}

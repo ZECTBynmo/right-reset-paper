@@ -1,0 +1,29 @@
+{
+  "protocol": "qwen3_application_runtime_v1",
+  "frozen_at": "2026-07-14",
+  "status": "Frozen before collecting Qwen3-4B application timing measurements.",
+  "purpose": "Measure the wall-clock cost of the actual RR scorer used in the primary flattened-record application, rather than extrapolating from the Qwen2.5 efficiency study.",
+  "model": {
+    "name": "Qwen/Qwen3-4B-Base",
+    "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "dtype": "float16",
+    "device": "Apple MPS",
+    "layer": 27
+  },
+  "workload": {
+    "corpus": "All 60 held-out streams from the primary 180-DPI OCR flattened-record condition.",
+    "candidate_policy": "Sentence-ending word boundaries plus the nearest word boundary to each 8-token grid anchor, requiring a complete 24-token right window.",
+    "rr": "24-token reset window, skip first token, preserved absolute positions, reset batch size 8.",
+    "segmentation": "The calibrated primary-condition RR penalty and the deployed 48--384 open-count dynamic program.",
+    "warmup": "One complete primary calibration stream, excluded from every reported timing.",
+    "repetitions": "One full pass over all 60 streams; per-stream timings expose workload variation."
+  },
+  "timing": {
+    "synchronization": "Synchronize MPS before and after every timed accelerator phase.",
+    "model_load": "Reported separately and excluded from warm-scorer throughput.",
+    "phases": ["tokenization_and_candidates", "full_context_hidden_states", "reset_scoring", "dynamic_program"],
+    "primary_reports": ["source_tokens_per_second", "candidates_per_second", "seconds_per_million_source_tokens", "median_stream_seconds"],
+    "memory": "Report maximum observed MPS driver allocation and process maximum RSS; these are implementation and hardware specific."
+  },
+  "reporting_policy": "Report the frozen measurement without excluding slow streams or subtracting serialization-independent overhead after inspection."
+}

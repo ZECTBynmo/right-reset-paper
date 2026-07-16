@@ -1,0 +1,9 @@
+{
+  "candidate_exact_join_recall": 0.8938888888888888,
+  "condition": "primary_180dpi",
+  "phase": "evaluation",
+  "protocol_sha256": "8d8f8e202b5522b38d5492e7b9701689b7f38e370c43e17996238d7fdd610ddf",
+  "records": 276,
+  "seconds": 0.6428200000082143,
+  "streams": 60
+}

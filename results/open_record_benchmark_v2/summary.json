@@ -1,0 +1,17 @@
+{
+  "candidate_gold_recall": 0.9566666666666667,
+  "gates": {
+    "framework_gate": true,
+    "operational_gate": false,
+    "paper_gate": false,
+    "rr_gate": true
+  },
+  "mean_adjacent_similarity": 0.7910002224423267,
+  "phase": "evaluation",
+  "queries": 216,
+  "record_count_max": 6,
+  "record_count_min": 3,
+  "records": 276,
+  "seconds": 52.68327108299127,
+  "streams": 60
+}

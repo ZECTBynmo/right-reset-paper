@@ -1,0 +1,90 @@
+{
+  "bge_baseline": {
+    "construction_role": "None. BGE is evaluated only after E5 has fixed record membership and order.",
+    "definition": "One minus cosine similarity between normalized BGE embeddings of the 64 Qwen tokens immediately left and right of each candidate edge.",
+    "model": "BAAI/bge-base-en-v1.5",
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+  },
+  "candidate_edges": "Sentence-ending word boundaries plus the nearest word boundary to each 8-token grid anchor; require a complete 24-token right window.",
+  "chunking_model": {
+    "layer": 27,
+    "model": "Qwen/Qwen3-4B-Base",
+    "position_mode": "preserve",
+    "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "right_window_tokens": 24,
+    "skip_first": 1
+  },
+  "construction": {
+    "calibration": "Five train-qrel streams per domain; record counts are deterministically sampled from 3--6.",
+    "construction_seed": 20260712,
+    "datasets": "The same BEIR SciFact, NFCorpus, and FiQA corpora and qrel splits as the primary flattened-record benchmark.",
+    "evaluation": "Twenty test-qrel streams per domain; record counts are deterministically sampled from 3--6.",
+    "independence": "Every record appears in at most one stream, and all calibration record IDs are excluded from evaluation.",
+    "packing": "Within each domain and phase, choose the same deterministic seed policy as the primary benchmark and greedily append the most E5-similar unused record. Normalize internal whitespace and join records with one ASCII space.",
+    "packing_model": "intfloat/e5-base-v2",
+    "packing_prefix": "passage: ",
+    "packing_revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+    "record_filter": "Corpus text only, excluding titles and metadata; 64--256 Qwen3-4B tokens; a positive qrel is required in the phase split."
+  },
+  "evaluation": {
+    "comparison": "Report RR minus observed-token LR, every same-Qwen passive control, and the BGE embedding boundary. Report all outcomes regardless of direction.",
+    "diagnostics": [
+      "predicted_chunks",
+      "count_mae",
+      "count_signed_bias",
+      "candidate_exact_join_recall"
+    ],
+    "inference": "10,000 domain-stratified paired stream-bootstrap replicates.",
+    "primary": [
+      "clean_unit_yield_90",
+      "partition_f1"
+    ]
+  },
+  "frozen_at": "2026-07-14",
+  "methods": [
+    "right_reset",
+    "observed_token_lr",
+    "residual_jump",
+    "local_hidden_distance",
+    "attention_isolation",
+    "embedding_boundary",
+    "passive_surprisal",
+    "sentence_192",
+    "fixed_192",
+    "random_seeded",
+    "candidate_gold_oracle"
+  ],
+  "protocol": "independent_adjacency_control_v1",
+  "purpose": "Test flattened-record recovery when semantic-neighbor construction is independent of the BGE model used by the strongest tested training-free boundary baseline.",
+  "runtime": {
+    "base_results_sha256": null,
+    "bootstrap_samples": 10000,
+    "calibration_sha256": null,
+    "condition": "flattened_original",
+    "corpus_sha256": "b573fc9cca94740a357c5dcb9cf445244d343a4a78eb5cdaf65a400be61819f1",
+    "device": "mps",
+    "dtype": "float16",
+    "phase": "calibration",
+    "stream_ids": [
+      "calibration_scifact_000",
+      "calibration_scifact_001",
+      "calibration_scifact_002",
+      "calibration_scifact_003",
+      "calibration_scifact_004",
+      "calibration_nfcorpus_000",
+      "calibration_nfcorpus_001",
+      "calibration_nfcorpus_002",
+      "calibration_nfcorpus_003",
+      "calibration_nfcorpus_004",
+      "calibration_fiqa_000",
+      "calibration_fiqa_001",
+      "calibration_fiqa_002",
+      "calibration_fiqa_003",
+      "calibration_fiqa_004"
+    ]
+  },
+  "same_qwen_passive_baselines": "Residual jump, symmetric 24-token local hidden-state distance, and 24-token attention isolation use Qwen3-4B layer 27, the same candidate mask, calibration, and segmentation policy as RR.",
+  "seed": 20260714,
+  "segmentation": "The same open-count dynamic program, 48--384 token hard limits, 192-token soft target, percentile utilities, and independently calibrated cut penalty used by the primary flattened-record benchmark. Record count is not supplied at inference time.",
+  "status": "Frozen before computing any E5-packed stream or RR score."
+}

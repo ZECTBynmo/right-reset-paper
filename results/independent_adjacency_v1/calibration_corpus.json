@@ -1,0 +1,1485 @@
+{
+  "condition": "flattened_original",
+  "flattening": "Exact source-record texts joined in their frozen order with one ASCII space; record joins are retained only as evaluation labels and supplied to no method.",
+  "render": null,
+  "source_sha256": "155c260d6bedcb98359be02713d55ae1c8b12e6a17611116988471fe1a0017fd",
+  "source_streams": "results/independent_adjacency_v1/calibration_streams.json",
+  "streams": [
+    {
+      "adjacent_similarities": [
+        0.8691462278366089,
+        0.8646915555000305,
+        0.8648324608802795,
+        0.8692191243171692
+      ],
+      "bge_adjacent_similarities": [
+        0.7681793570518494,
+        0.7770591974258423,
+        0.7609904408454895,
+        0.7734397649765015
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 762,
+        "original_words": 762,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "Histone levels are tightly regulated to prevent harmful effects such as genomic instability and hypersensitivity to DNA-damaging agents due to the accumulation of these highly basic proteins when DNA replication slows down or stops. Although chromosomal histones are stable, excess (non-chromatin bound) histones are rapidly degraded in a Rad53 (radiation sensitive 53) kinase-dependent manner in Saccharomyces cerevisiae. Here we demonstrate that excess histones associate with Rad53 in vivo and seem to undergo modifications such as tyrosine phosphorylation and polyubiquitylation, before their proteolysis by the proteasome. We have identified the Tyr 99 residue of histone H3 as being critical for the efficient ubiquitylation and degradation of this histone. We have also identified the ubiquitin conjugating enzymes (E2) Ubc4 and Ubc5, as well as the ubiquitin ligase (E3) Tom1 (temperature dependent organization in mitotic nucleus 1), as enzymes involved in the ubiquitylation of excess histones. Regulated histone proteolysis has major implications for the maintenance of epigenetic marks on chromatin, genomic stability and the packaging of sperm DNA.",
+        "Signaling pathways that respond to DNA damage are essential for the maintenance of genome stability and are linked to many diseases, including cancer. Here, a genome-wide siRNA screen was employed to identify additional genes involved in genome stabilization by monitoring phosphorylation of the histone variant H2AX, an early mark of DNA damage. We identified hundreds of genes whose downregulation led to elevated levels of H2AX phosphorylation (gammaH2AX) and revealed links to cellular complexes and to genes with unclassified functions. We demonstrate a widespread role for mRNA-processing factors in preventing DNA damage, which in some cases is caused by aberrant RNA-DNA structures. Furthermore, we connect increased gammaH2AX levels to the neurological disorder Charcot-Marie-Tooth (CMT) syndrome, and we find a role for several CMT proteins in the DNA-damage response. These data indicate that preservation of genome stability is mediated by a larger network of biological processes than previously appreciated.",
+        "The phosphatidylinositol-3-kinase-like kinase ATM (ataxia-telangiectasia mutated) has a central role in coordinating DNA damage responses, including cell-cycle checkpoint control, DNA repair and apoptosis. Mutations of ATM cause a spectrum of defects ranging from neurodegeneration to cancer predisposition. However, the mechanism by which DNA damage activates ATM is poorly understood. Here we show that Cdk5 (cyclin-dependent kinase 5), activated by DNA damage, directly phosphorylates ATM at Ser 794 in post-mitotic neurons. Phosphorylation at Ser 794 precedes, and is required for, ATM autophosphorylation at Ser 1981, and activates ATM kinase activity. The Cdk5-ATM signal regulates phosphorylation and function of the ATM targets p53 and H2AX. Interruption of the Cdk5-ATM pathway attenuates DNA-damage-induced neuronal cell cycle re-entry and expression of the p53 targets PUMA and Bax, protecting neurons from death. Thus, activation of Cdk5 by DNA damage serves as a critical signal to initiate the ATM response and regulate ATM-dependent cellular processes.",
+        "Developmental abnormalities, cancer, and premature aging each have been linked to defects in the DNA damage response (DDR). Mutations in the ATR checkpoint regulator cause developmental defects in mice (pregastrulation lethality) and humans (Seckel syndrome). Here we show that eliminating ATR in adult mice leads to defects in tissue homeostasis and the rapid appearance of age-related phenotypes, such as hair graying, alopecia, kyphosis, osteoporosis, thymic involution, fibrosis, and other abnormalities. Histological and genetic analyses indicate that ATR deletion causes acute cellular loss in tissues in which continuous cell proliferation is required for maintenance. Importantly, thymic involution, alopecia, and hair graying in ATR knockout mice were associated with dramatic reductions in tissue-specific stem and progenitor cells and exhaustion of tissue renewal and homeostatic capacity. In aggregate, these studies suggest that reduced regenerative capacity in adults via deletion of a developmentally essential DDR gene is sufficient to cause the premature appearance of age-related phenotypes.",
+        "Human cancers are characterized by the presence of oncogene-induced DNA replication stress (DRS), making them dependent on repair pathways such as break-induced replication (BIR) for damaged DNA replication forks. To better understand BIR, we performed a targeted siRNA screen for genes whose depletion inhibited G1 to S phase progression when oncogenic cyclin E was overexpressed. RAD52, a gene dispensable for normal development in mice, was among the top hits. In cells in which fork collapse was induced by oncogenes or chemicals, the Rad52 protein localized to DRS foci. Depletion of Rad52 by siRNA or knockout of the gene by CRISPR/Cas9 compromised restart of collapsed forks and led to DNA damage in cells experiencing DRS. Furthermore, in cancer-prone, heterozygous APC mutant mice, homozygous deletion of the Rad52 gene suppressed tumor growth and prolonged lifespan. We therefore propose that mammalian RAD52 facilitates repair of collapsed DNA replication forks in cancer cells."
+      ],
+      "queries": [
+        {
+          "query_id": "484",
+          "relevant_indices": [
+            0
+          ],
+          "text": "H4 G94P proteins induce chromatin assembly, which increases free histones."
+        },
+        {
+          "query_id": "455",
+          "relevant_indices": [
+            1
+          ],
+          "text": "Genes involved in pre-mRNA splicing have a significant impact on genome stability."
+        },
+        {
+          "query_id": "67",
+          "relevant_indices": [
+            2
+          ],
+          "text": "Activated Cdk5 phosphorylates the ATM protein in response to DNA damage."
+        },
+        {
+          "query_id": "326",
+          "relevant_indices": [
+            3
+          ],
+          "text": "Deletion of ATM and Rad3 related protein leads to acute tissue loss."
+        },
+        {
+          "query_id": "1003",
+          "relevant_indices": [
+            4
+          ],
+          "text": "RAD52 is involved in break-induced DNA replication (BIR)."
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1161
+        ],
+        [
+          1162,
+          2183
+        ],
+        [
+          2184,
+          3251
+        ],
+        [
+          3252,
+          4361
+        ],
+        [
+          4362,
+          5351
+        ]
+      ],
+      "record_ids": [
+        "14637235",
+        "12643937",
+        "21295300",
+        "40349336",
+        "14332945"
+      ],
+      "record_token_lengths": [
+        251,
+        195,
+        249,
+        215,
+        211
+      ],
+      "selection_adjacent_similarities": [
+        0.8691462278366089,
+        0.8646915555000305,
+        0.8648324608802795,
+        0.8692191243171692
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_scifact_000",
+      "text": "Histone levels are tightly regulated to prevent harmful effects such as genomic instability and hypersensitivity to DNA-damaging agents due to the accumulation of these highly basic proteins when DNA replication slows down or stops. Although chromosomal histones are stable, excess (non-chromatin bound) histones are rapidly degraded in a Rad53 (radiation sensitive 53) kinase-dependent manner in Saccharomyces cerevisiae. Here we demonstrate that excess histones associate with Rad53 in vivo and seem to undergo modifications such as tyrosine phosphorylation and polyubiquitylation, before their proteolysis by the proteasome. We have identified the Tyr 99 residue of histone H3 as being critical for the efficient ubiquitylation and degradation of this histone. We have also identified the ubiquitin conjugating enzymes (E2) Ubc4 and Ubc5, as well as the ubiquitin ligase (E3) Tom1 (temperature dependent organization in mitotic nucleus 1), as enzymes involved in the ubiquitylation of excess histones. Regulated histone proteolysis has major implications for the maintenance of epigenetic marks on chromatin, genomic stability and the packaging of sperm DNA. Signaling pathways that respond to DNA damage are essential for the maintenance of genome stability and are linked to many diseases, including cancer. Here, a genome-wide siRNA screen was employed to identify additional genes involved in genome stabilization by monitoring phosphorylation of the histone variant H2AX, an early mark of DNA damage. We identified hundreds of genes whose downregulation led to elevated levels of H2AX phosphorylation (gammaH2AX) and revealed links to cellular complexes and to genes with unclassified functions. We demonstrate a widespread role for mRNA-processing factors in preventing DNA damage, which in some cases is caused by aberrant RNA-DNA structures. Furthermore, we connect increased gammaH2AX levels to the neurological disorder Charcot-Marie-Tooth (CMT) syndrome, and we find a role for several CMT proteins in the DNA-damage response. These data indicate that preservation of genome stability is mediated by a larger network of biological processes than previously appreciated. The phosphatidylinositol-3-kinase-like kinase ATM (ataxia-telangiectasia mutated) has a central role in coordinating DNA damage responses, including cell-cycle checkpoint control, DNA repair and apoptosis. Mutations of ATM cause a spectrum of defects ranging from neurodegeneration to cancer predisposition. However, the mechanism by which DNA damage activates ATM is poorly understood. Here we show that Cdk5 (cyclin-dependent kinase 5), activated by DNA damage, directly phosphorylates ATM at Ser 794 in post-mitotic neurons. Phosphorylation at Ser 794 precedes, and is required for, ATM autophosphorylation at Ser 1981, and activates ATM kinase activity. The Cdk5-ATM signal regulates phosphorylation and function of the ATM targets p53 and H2AX. Interruption of the Cdk5-ATM pathway attenuates DNA-damage-induced neuronal cell cycle re-entry and expression of the p53 targets PUMA and Bax, protecting neurons from death. Thus, activation of Cdk5 by DNA damage serves as a critical signal to initiate the ATM response and regulate ATM-dependent cellular processes. Developmental abnormalities, cancer, and premature aging each have been linked to defects in the DNA damage response (DDR). Mutations in the ATR checkpoint regulator cause developmental defects in mice (pregastrulation lethality) and humans (Seckel syndrome). Here we show that eliminating ATR in adult mice leads to defects in tissue homeostasis and the rapid appearance of age-related phenotypes, such as hair graying, alopecia, kyphosis, osteoporosis, thymic involution, fibrosis, and other abnormalities. Histological and genetic analyses indicate that ATR deletion causes acute cellular loss in tissues in which continuous cell proliferation is required for maintenance. Importantly, thymic involution, alopecia, and hair graying in ATR knockout mice were associated with dramatic reductions in tissue-specific stem and progenitor cells and exhaustion of tissue renewal and homeostatic capacity. In aggregate, these studies suggest that reduced regenerative capacity in adults via deletion of a developmentally essential DDR gene is sufficient to cause the premature appearance of age-related phenotypes. Human cancers are characterized by the presence of oncogene-induced DNA replication stress (DRS), making them dependent on repair pathways such as break-induced replication (BIR) for damaged DNA replication forks. To better understand BIR, we performed a targeted siRNA screen for genes whose depletion inhibited G1 to S phase progression when oncogenic cyclin E was overexpressed. RAD52, a gene dispensable for normal development in mice, was among the top hits. In cells in which fork collapse was induced by oncogenes or chemicals, the Rad52 protein localized to DRS foci. Depletion of Rad52 by siRNA or knockout of the gene by CRISPR/Cas9 compromised restart of collapsed forks and led to DNA damage in cells experiencing DRS. Furthermore, in cancer-prone, heterozygous APC mutant mice, homozygous deletion of the Rad52 gene suppressed tumor growth and prolonged lifespan. We therefore propose that mammalian RAD52 facilitates repair of collapsed DNA replication forks in cancer cells."
+    },
+    {
+      "adjacent_similarities": [
+        0.9434797167778015,
+        0.9380543828010559
+      ],
+      "bge_adjacent_similarities": [
+        0.9248861074447632,
+        0.9111371040344238
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 380,
+        "original_words": 380,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "Calorie restriction slows aging and increases life span in many organisms. In yeast, a mechanistic explanation has been proposed whereby calorie restriction slows aging by activating Sir2. Here we report the identification of a Sir2-independent pathway responsible for a majority of the longevity benefit associated with calorie restriction. Deletion of FOB1 and overexpression of SIR2 have been previously found to increase life span by reducing the levels of toxic rDNA circles in aged mother cells. We find that combining calorie restriction with either of these genetic interventions dramatically enhances longevity, resulting in the longest-lived yeast strain reported thus far. Further, calorie restriction results in a greater life span extension in cells lacking both Sir2 and Fob1 than in cells where Sir2 is present. These findings indicate that Sir2 and calorie restriction act in parallel pathways to promote longevity in yeast and, perhaps, higher eukaryotes.",
+        "Calorie restriction extends life-span in a wide variety of organisms. Although it has been suggested that calorie restriction may work by reducing the levels of reactive oxygen species produced during respiration, the mechanism by which this regimen slows aging is uncertain. Here, we mimicked calorie restriction in yeast by physiological or genetic means and showed a substantial extension in life-span. This extension was not observed in strains mutant for SIR2 (which encodes the silencing protein Sir2p) or NPT1 (a gene in a pathway in the synthesis of NAD, the oxidized form of nicotinamide adenine dinucleotide). These findings suggest that the increased longevity induced by calorie restriction requires the activation of Sir2p by NAD.",
+        "Calorie restriction (CR) extends lifespan in a wide spectrum of organisms and is the only regimen known to lengthen the lifespan of mammals. We established a model of CR in budding yeast Saccharomyces cerevisiae. In this system, lifespan can be extended by limiting glucose or by reducing the activity of the glucose-sensing cyclic-AMP-dependent kinase (PKA). Lifespan extension in a mutant with reduced PKA activity requires Sir2 and NAD (nicotinamide adenine dinucleotide). In this study we explore how CR activates Sir2 to extend lifespan. Here we show that the shunting of carbon metabolism toward the mitochondrial tricarboxylic acid cycle and the concomitant increase in respiration play a central part in this process. We discuss how this metabolic strategy may apply to CR in animals."
+      ],
+      "queries": [
+        {
+          "query_id": "472",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text": "Glucose restriction to 0.05% reduces RLS (replicative life span) by 20-40% in S. cerevisiae."
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          972
+        ],
+        [
+          973,
+          1716
+        ],
+        [
+          1717,
+          2509
+        ]
+      ],
+      "record_ids": [
+        "7185591",
+        "26330861",
+        "4414481"
+      ],
+      "record_token_lengths": [
+        177,
+        148,
+        169
+      ],
+      "selection_adjacent_similarities": [
+        0.9434797167778015,
+        0.9380543828010559
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_scifact_001",
+      "text": "Calorie restriction slows aging and increases life span in many organisms. In yeast, a mechanistic explanation has been proposed whereby calorie restriction slows aging by activating Sir2. Here we report the identification of a Sir2-independent pathway responsible for a majority of the longevity benefit associated with calorie restriction. Deletion of FOB1 and overexpression of SIR2 have been previously found to increase life span by reducing the levels of toxic rDNA circles in aged mother cells. We find that combining calorie restriction with either of these genetic interventions dramatically enhances longevity, resulting in the longest-lived yeast strain reported thus far. Further, calorie restriction results in a greater life span extension in cells lacking both Sir2 and Fob1 than in cells where Sir2 is present. These findings indicate that Sir2 and calorie restriction act in parallel pathways to promote longevity in yeast and, perhaps, higher eukaryotes. Calorie restriction extends life-span in a wide variety of organisms. Although it has been suggested that calorie restriction may work by reducing the levels of reactive oxygen species produced during respiration, the mechanism by which this regimen slows aging is uncertain. Here, we mimicked calorie restriction in yeast by physiological or genetic means and showed a substantial extension in life-span. This extension was not observed in strains mutant for SIR2 (which encodes the silencing protein Sir2p) or NPT1 (a gene in a pathway in the synthesis of NAD, the oxidized form of nicotinamide adenine dinucleotide). These findings suggest that the increased longevity induced by calorie restriction requires the activation of Sir2p by NAD. Calorie restriction (CR) extends lifespan in a wide spectrum of organisms and is the only regimen known to lengthen the lifespan of mammals. We established a model of CR in budding yeast Saccharomyces cerevisiae. In this system, lifespan can be extended by limiting glucose or by reducing the activity of the glucose-sensing cyclic-AMP-dependent kinase (PKA). Lifespan extension in a mutant with reduced PKA activity requires Sir2 and NAD (nicotinamide adenine dinucleotide). In this study we explore how CR activates Sir2 to extend lifespan. Here we show that the shunting of carbon metabolism toward the mitochondrial tricarboxylic acid cycle and the concomitant increase in respiration play a central part in this process. We discuss how this metabolic strategy may apply to CR in animals."
+    },
+    {
+      "adjacent_similarities": [
+        0.8682044148445129,
+        0.8921511173248291,
+        0.8837723731994629
+      ],
+      "bge_adjacent_similarities": [
+        0.8061599731445312,
+        0.7530308365821838,
+        0.7947893738746643
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 635,
+        "original_words": 635,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "Hutchinson-Gilford progeria syndrome (HGPS) is a childhood premature aging disease caused by a spontaneous point mutation in lamin A (encoded by LMNA), one of the major architectural elements of the mammalian cell nucleus. The HGPS mutation activates an aberrant cryptic splice site in LMNA pre-mRNA, leading to synthesis of a truncated lamin A protein and concomitant reduction in wild-type lamin A. Fibroblasts from individuals with HGPS have severe morphological abnormalities in nuclear envelope structure. Here we show that the cellular disease phenotype is reversible in cells from individuals with HGPS. Introduction of wild-type lamin A protein does not rescue the cellular disease symptoms. The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site. Upon splicing correction, HGPS fibroblasts assume normal nuclear morphology, the aberrant nuclear distribution and cellular levels of lamina-associated proteins are rescued, defects in heterochromatin-specific histone modifications are corrected and proper expression of several misregulated genes is reestablished. Our results establish proof of principle for the correction of the premature aging phenotype in individuals with HGPS.",
+        "Reprogramming somatic cells to induced pluripotent stem cells (iPSCs) resets their identity back to an embryonic age and, thus, presents a significant hurdle for modeling late-onset disorders. In this study, we describe a strategy for inducing aging-related features in human iPSC-derived lineages and apply it to the modeling of Parkinson's disease (PD). Our approach involves expression of progerin, a truncated form of lamin A associated with premature aging. We found that expression of progerin in iPSC-derived fibroblasts and neurons induces multiple aging-related markers and characteristics, including dopamine-specific phenotypes such as neuromelanin accumulation. Induced aging in PD iPSC-derived dopamine neurons revealed disease phenotypes that require both aging and genetic susceptibility, such as pronounced dendrite degeneration, progressive loss of tyrosine hydroxylase (TH) expression, and enlarged mitochondria or Lewy-body-precursor inclusions. Thus, our study suggests that progerin-induced aging can be used to reveal late-onset age-related disease features in hiPSC-based disease models.",
+        "Induced pluripotent stem cells (iPSCs) are commonly generated by transduction of Oct4, Sox2, Klf4, and Myc (OSKM) into cells. Although iPSCs are pluripotent, they frequently exhibit high variation in terms of quality, as measured in mice by chimera contribution and tetraploid complementation. Reliably high-quality iPSCs will be needed for future therapeutic applications. Here, we show that one major determinant of iPSC quality is the combination of reprogramming factors used. Based on tetraploid complementation, we found that ectopic expression of Sall4, Nanog, Esrrb, and Lin28 (SNEL) in mouse embryonic fibroblasts (MEFs) generated high-quality iPSCs more efficiently than other combinations of factors including OSKM. Although differentially methylated regions, transcript number of master regulators, establishment of specific superenhancers, and global aneuploidy were comparable between high- and low-quality lines, aberrant gene expression, trisomy of chromosome 8, and abnormal H2A.X deposition were distinguishing features that could potentially also be applicable to human.",
+        "Pluripotent embryonic stem cells (ESCs) maintain self-renewal and the potential for rapid response to differentiation cues. Both ESC features are subject to epigenetic regulation. Here we show that the histone acetyltransferase Mof plays an essential role in the maintenance of ESC self-renewal and pluripotency. ESCs with Mof deletion lose characteristic morphology, alkaline phosphatase (AP) staining, and differentiation potential. They also have aberrant expression of the core transcription factors Nanog, Oct4, and Sox2. Importantly, the phenotypes of Mof null ESCs can be partially suppressed by Nanog overexpression, supporting the idea that Mof functions as an upstream regulator of Nanog in ESCs. Genome-wide ChIP-sequencing and transcriptome analyses further demonstrate that Mof is an integral component of the ESC core transcriptional network and that Mof primes genes for diverse developmental programs. Mof is also required for Wdr5 recruitment and H3K4 methylation at key regulatory loci, highlighting the complexity and interconnectivity of various chromatin regulators in ESCs."
+      ],
+      "queries": [
+        {
+          "query_id": "466",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Genomic sequences involved in alternative splicing responsible for Hutchinson-Gilford progeria syndrome (HGPS) are abundant in the ''progerinonly'' allele of Lmna knock-in models."
+        },
+        {
+          "query_id": "979",
+          "relevant_indices": [
+            1
+          ],
+          "text": "Progerin induces premature aging in stem cells."
+        },
+        {
+          "query_id": "369",
+          "relevant_indices": [
+            2
+          ],
+          "text": "Ectopic expression of Sall4, Nanog, Esrrb, and Lin28 generates induced pluripotent stem cells from mouse embryonic fibroblasts more efficiently than other factor combinations."
+        },
+        {
+          "query_id": "1258",
+          "relevant_indices": [
+            3
+          ],
+          "text": "The recruitment of Wdr5 to its target loci depends on Kat8."
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1330
+        ],
+        [
+          1331,
+          2441
+        ],
+        [
+          2442,
+          3531
+        ],
+        [
+          3532,
+          4627
+        ]
+      ],
+      "record_ids": [
+        "22544171",
+        "11659421",
+        "6826100",
+        "12040627"
+      ],
+      "record_token_lengths": [
+        254,
+        224,
+        243,
+        232
+      ],
+      "selection_adjacent_similarities": [
+        0.8682044148445129,
+        0.8921511173248291,
+        0.8837723731994629
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_scifact_002",
+      "text": "Hutchinson-Gilford progeria syndrome (HGPS) is a childhood premature aging disease caused by a spontaneous point mutation in lamin A (encoded by LMNA), one of the major architectural elements of the mammalian cell nucleus. The HGPS mutation activates an aberrant cryptic splice site in LMNA pre-mRNA, leading to synthesis of a truncated lamin A protein and concomitant reduction in wild-type lamin A. Fibroblasts from individuals with HGPS have severe morphological abnormalities in nuclear envelope structure. Here we show that the cellular disease phenotype is reversible in cells from individuals with HGPS. Introduction of wild-type lamin A protein does not rescue the cellular disease symptoms. The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site. Upon splicing correction, HGPS fibroblasts assume normal nuclear morphology, the aberrant nuclear distribution and cellular levels of lamina-associated proteins are rescued, defects in heterochromatin-specific histone modifications are corrected and proper expression of several misregulated genes is reestablished. Our results establish proof of principle for the correction of the premature aging phenotype in individuals with HGPS. Reprogramming somatic cells to induced pluripotent stem cells (iPSCs) resets their identity back to an embryonic age and, thus, presents a significant hurdle for modeling late-onset disorders. In this study, we describe a strategy for inducing aging-related features in human iPSC-derived lineages and apply it to the modeling of Parkinson's disease (PD). Our approach involves expression of progerin, a truncated form of lamin A associated with premature aging. We found that expression of progerin in iPSC-derived fibroblasts and neurons induces multiple aging-related markers and characteristics, including dopamine-specific phenotypes such as neuromelanin accumulation. Induced aging in PD iPSC-derived dopamine neurons revealed disease phenotypes that require both aging and genetic susceptibility, such as pronounced dendrite degeneration, progressive loss of tyrosine hydroxylase (TH) expression, and enlarged mitochondria or Lewy-body-precursor inclusions. Thus, our study suggests that progerin-induced aging can be used to reveal late-onset age-related disease features in hiPSC-based disease models. Induced pluripotent stem cells (iPSCs) are commonly generated by transduction of Oct4, Sox2, Klf4, and Myc (OSKM) into cells. Although iPSCs are pluripotent, they frequently exhibit high variation in terms of quality, as measured in mice by chimera contribution and tetraploid complementation. Reliably high-quality iPSCs will be needed for future therapeutic applications. Here, we show that one major determinant of iPSC quality is the combination of reprogramming factors used. Based on tetraploid complementation, we found that ectopic expression of Sall4, Nanog, Esrrb, and Lin28 (SNEL) in mouse embryonic fibroblasts (MEFs) generated high-quality iPSCs more efficiently than other combinations of factors including OSKM. Although differentially methylated regions, transcript number of master regulators, establishment of specific superenhancers, and global aneuploidy were comparable between high- and low-quality lines, aberrant gene expression, trisomy of chromosome 8, and abnormal H2A.X deposition were distinguishing features that could potentially also be applicable to human. Pluripotent embryonic stem cells (ESCs) maintain self-renewal and the potential for rapid response to differentiation cues. Both ESC features are subject to epigenetic regulation. Here we show that the histone acetyltransferase Mof plays an essential role in the maintenance of ESC self-renewal and pluripotency. ESCs with Mof deletion lose characteristic morphology, alkaline phosphatase (AP) staining, and differentiation potential. They also have aberrant expression of the core transcription factors Nanog, Oct4, and Sox2. Importantly, the phenotypes of Mof null ESCs can be partially suppressed by Nanog overexpression, supporting the idea that Mof functions as an upstream regulator of Nanog in ESCs. Genome-wide ChIP-sequencing and transcriptome analyses further demonstrate that Mof is an integral component of the ESC core transcriptional network and that Mof primes genes for diverse developmental programs. Mof is also required for Wdr5 recruitment and H3K4 methylation at key regulatory loci, highlighting the complexity and interconnectivity of various chromatin regulators in ESCs."
+    },
+    {
+      "adjacent_similarities": [
+        0.8821518421173096,
+        0.8568408489227295
+      ],
+      "bge_adjacent_similarities": [
+        0.8151824474334717,
+        0.7515175342559814
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 461,
+        "original_words": 461,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "Chemokines orchestrate immune cell trafficking by eliciting either directed or random migration and by activating integrins in order to induce cell adhesion. Analyzing dendritic cell (DC) migration, we showed that these distinct cellular responses depended on the mode of chemokine presentation within tissues. The surface-immobilized form of the chemokine CCL21, the heparan sulfate-anchoring ligand of the CC-chemokine receptor 7 (CCR7), caused random movement of DCs that was confined to the chemokine-presenting surface because it triggered integrin-mediated adhesion. Upon direct contact with CCL21, DCs truncated the anchoring residues of CCL21, thereby releasing it from the solid phase. Soluble CCL21 functionally resembles the second CCR7 ligand, CCL19, which lacks anchoring residues and forms soluble gradients. Both soluble CCR7 ligands triggered chemotactic movement, but not surface adhesion. Adhesive random migration and directional steering cooperate to produce dynamic but spatially restricted locomotion patterns closely resembling the cellular dynamics observed in secondary lymphoid organs.",
+        "To initiate adaptive immunity, dendritic cells (DCs) move from parenchymal tissues to lymphoid organs by migrating along stromal scaffolds that display the glycoprotein podoplanin (PDPN). PDPN is expressed by lymphatic endothelial and fibroblastic reticular cells and promotes blood-lymph separation during development by activating the C-type lectin receptor, CLEC-2, on platelets. Here, we describe a role for CLEC-2 in the morphodynamic behavior and motility of DCs. CLEC-2 deficiency in DCs impaired their entry into lymphatics and trafficking to and within lymph nodes, thereby reducing T cell priming. CLEC-2 engagement of PDPN was necessary for DCs to spread and migrate along stromal surfaces and sufficient to induce membrane protrusions. CLEC-2 activation triggered cell spreading via downregulation of RhoA activity and myosin light-chain phosphorylation and triggered F-actin-rich protrusions via Vav signaling and Rac1 activation. Thus, activation of CLEC-2 by PDPN rearranges the actin cytoskeleton in DCs to promote efficient motility along stromal surfaces.",
+        "To explore the mechanism by which herpes simplex virus (HSV)-2 infection is related to HIV-1 acquisition, we conducted in situ analysis of the cellular infiltrate from sequential biopsies of HSV-2 lesions from patients on and off antiviral therapy. CD4(+) and CD8(+) T cells and a mixed population of plasmacytoid and myeloid dendritic cells (DCs), including cells expressing the C-type lectin receptor DC-SIGN, persisted at sites of HSV-2 reactivation for months after healing, even with daily antiviral therapy. The CD4(+) T cells that persisted reacted to HSV-2 antigen, were enriched for expression of the chemokine receptor CCR5, and were contiguous to DCs expressing the interleukin-3 receptor CD123 or DC-SIGN. Ex vivo infection with a CCR5-tropic strain of HIV-1 revealed greater concentrations of integrated HIV-1 DNA in cells derived from healed genital lesion biopsies than in cells from control skin biopsies. The persistence and enrichment of HIV receptor-positive inflammatory cells in the genitalia help explain the inability of anti-HSV-2 therapy to reduce HIV acquisition."
+      ],
+      "queries": [
+        {
+          "query_id": "197",
+          "relevant_indices": [
+            0
+          ],
+          "text": "CCL19 is a ligand for CCR7."
+        },
+        {
+          "query_id": "1153",
+          "relevant_indices": [
+            1
+          ],
+          "text": "The C-type lectin receptor (CLEC-2) rearranges the actin cytoskeleton in dendritic cells to promote efficient motility along stromal surfaces."
+        },
+        {
+          "query_id": "934",
+          "relevant_indices": [
+            2
+          ],
+          "text": "Perigenital skin is not the primary site of HIV acquisition."
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1111
+        ],
+        [
+          1112,
+          2185
+        ],
+        [
+          2186,
+          3275
+        ]
+      ],
+      "record_ids": [
+        "2177022",
+        "7370282",
+        "8563659"
+      ],
+      "record_token_lengths": [
+        235,
+        250,
+        246
+      ],
+      "selection_adjacent_similarities": [
+        0.8821518421173096,
+        0.8568408489227295
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_scifact_003",
+      "text": "Chemokines orchestrate immune cell trafficking by eliciting either directed or random migration and by activating integrins in order to induce cell adhesion. Analyzing dendritic cell (DC) migration, we showed that these distinct cellular responses depended on the mode of chemokine presentation within tissues. The surface-immobilized form of the chemokine CCL21, the heparan sulfate-anchoring ligand of the CC-chemokine receptor 7 (CCR7), caused random movement of DCs that was confined to the chemokine-presenting surface because it triggered integrin-mediated adhesion. Upon direct contact with CCL21, DCs truncated the anchoring residues of CCL21, thereby releasing it from the solid phase. Soluble CCL21 functionally resembles the second CCR7 ligand, CCL19, which lacks anchoring residues and forms soluble gradients. Both soluble CCR7 ligands triggered chemotactic movement, but not surface adhesion. Adhesive random migration and directional steering cooperate to produce dynamic but spatially restricted locomotion patterns closely resembling the cellular dynamics observed in secondary lymphoid organs. To initiate adaptive immunity, dendritic cells (DCs) move from parenchymal tissues to lymphoid organs by migrating along stromal scaffolds that display the glycoprotein podoplanin (PDPN). PDPN is expressed by lymphatic endothelial and fibroblastic reticular cells and promotes blood-lymph separation during development by activating the C-type lectin receptor, CLEC-2, on platelets. Here, we describe a role for CLEC-2 in the morphodynamic behavior and motility of DCs. CLEC-2 deficiency in DCs impaired their entry into lymphatics and trafficking to and within lymph nodes, thereby reducing T cell priming. CLEC-2 engagement of PDPN was necessary for DCs to spread and migrate along stromal surfaces and sufficient to induce membrane protrusions. CLEC-2 activation triggered cell spreading via downregulation of RhoA activity and myosin light-chain phosphorylation and triggered F-actin-rich protrusions via Vav signaling and Rac1 activation. Thus, activation of CLEC-2 by PDPN rearranges the actin cytoskeleton in DCs to promote efficient motility along stromal surfaces. To explore the mechanism by which herpes simplex virus (HSV)-2 infection is related to HIV-1 acquisition, we conducted in situ analysis of the cellular infiltrate from sequential biopsies of HSV-2 lesions from patients on and off antiviral therapy. CD4(+) and CD8(+) T cells and a mixed population of plasmacytoid and myeloid dendritic cells (DCs), including cells expressing the C-type lectin receptor DC-SIGN, persisted at sites of HSV-2 reactivation for months after healing, even with daily antiviral therapy. The CD4(+) T cells that persisted reacted to HSV-2 antigen, were enriched for expression of the chemokine receptor CCR5, and were contiguous to DCs expressing the interleukin-3 receptor CD123 or DC-SIGN. Ex vivo infection with a CCR5-tropic strain of HIV-1 revealed greater concentrations of integrated HIV-1 DNA in cells derived from healed genital lesion biopsies than in cells from control skin biopsies. The persistence and enrichment of HIV receptor-positive inflammatory cells in the genitalia help explain the inability of anti-HSV-2 therapy to reduce HIV acquisition."
+    },
+    {
+      "adjacent_similarities": [
+        0.8505158424377441,
+        0.8559526205062866,
+        0.8415114283561707,
+        0.9091320633888245
+      ],
+      "bge_adjacent_similarities": [
+        0.7946561574935913,
+        0.7618917226791382,
+        0.6648101210594177,
+        0.8827839493751526
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 728,
+        "original_words": 728,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "Live attenuated simian immunodeficiency virus (SIV) vaccines (LAVs) remain the most efficacious of all vaccines in nonhuman primate models of HIV and AIDS, yet the basis of their robust protection remains poorly understood. Here we show that the degree of LAV-mediated protection against intravenous wild-type SIVmac239 challenge strongly correlates with the magnitude and function of SIV-specific, effector-differentiated T cells in the lymph node but not with the responses of such T cells in the blood or with other cellular, humoral and innate immune parameters. We found that maintenance of protective T cell responses is associated with persistent LAV replication in the lymph node, which occurs almost exclusively in follicular helper T cells. Thus, effective LAVs maintain lymphoid tissue-based, effector-differentiated, SIV-specific T cells that intercept and suppress early wild-type SIV amplification and, if present in sufficient frequencies, can completely control and perhaps clear infection, an observation that provides a rationale for the development of safe, persistent vectors that can elicit and maintain such responses.",
+        "HIV causes a chronic infection characterized by depletion of CD4(+) T lymphocytes and the development of opportunistic infections. Despite drugs that inhibit viral spread, HIV infection has been difficult to cure because of uncharacterized reservoirs of infected cells that are resistant to highly active antiretroviral therapy (HAART) and the immune response. Here we used CD34(+) cells from infected people as well as in vitro studies of wild-type HIV to show infection and killing of CD34(+) multipotent hematopoietic progenitor cells (HPCs). In some HPCs, we detected latent infection that stably persisted in cell culture until viral gene expression was activated by differentiation factors. A unique reporter HIV that directly detects latently infected cells in vitro confirmed the presence of distinct populations of active and latently infected HPCs. These findings have major implications for understanding HIV bone marrow pathology and the mechanisms by which HIV causes persistent infection.",
+        "Human cytomegalovirus (HCMV) is one of the largest known DNA viruses. It is ubiquitous, and following resolution of primary productive infection, it persists in the human host by establishing a lifelong latent infection in myeloid lineage cells such as monocytes and their progenitors. Most adults with HCMV infection are healthy but it can cause neurologic deficits in infants, and remains an important cause of morbidity and mortality in the immunosuppressed patient. Microarray-based studies of HCMV have provided useful information about genes that are transcriptionally active during both productive and latent phases of infection. This chapter describes how to study genes in HCMV using microarrays and two cell types (productively infected human foreskin fibroblasts, and latently infected primary human myeloid progenitor cells).",
+        "Mononuclear phagocytes, including monocytes, macrophages, and dendritic cells, contribute to tissue integrity as well as to innate and adaptive immune defense. Emerging evidence for labor division indicates that manipulation of these cells could bear therapeutic potential. However, specific ontogenies of individual populations and the overall functional organization of this cellular network are not well defined. Here we report a fate-mapping study of the murine monocyte and macrophage compartment taking advantage of constitutive and conditional CX(3)CR1 promoter-driven Cre recombinase expression. We have demonstrated that major tissue-resident macrophage populations, including liver Kupffer cells and lung alveolar, splenic, and peritoneal macrophages, are established prior to birth and maintain themselves subsequently during adulthood independent of replenishment by blood monocytes. Furthermore, we have established that short-lived Ly6C(+) monocytes constitute obligatory steady-state precursors of blood-resident Ly6C(-) cells and that the abundance of Ly6C(+) blood monocytes dynamically controls the circulation lifespan of their progeny.",
+        "Macrophages are distributed in tissues throughout the body and contribute to both homeostasis and disease. Recently, it has become evident that most adult tissue macrophages originate during embryonic development and not from circulating monocytes. Each tissue has its own composition of embryonically derived and adult-derived macrophages, but it is unclear whether macrophages of distinct origins are functionally interchangeable or have unique roles at steady state. This new understanding also prompts reconsideration of the function of circulating monocytes. Classical Ly6c(hi) monocytes patrol the extravascular space in resting organs, and Ly6c(lo) nonclassical monocytes patrol the vasculature. Inflammation triggers monocytes to differentiate into macrophages, but whether resident and newly recruited macrophages possess similar functions during inflammation is unclear. Here, we define the tools used for identifying the complex origin of tissue macrophages and discuss the relative contributions of tissue niche versus ontological origin to the regulation of macrophage functions during steady state and inflammation."
+      ],
+      "queries": [
+        {
+          "query_id": "694",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Lice attenuated SIV vaccines induce a stronger antigen-specific T cell response in lymph node cells."
+        },
+        {
+          "query_id": "43",
+          "relevant_indices": [
+            1
+          ],
+          "text": "A low percentage of hematopoietic progenitor cells are susceptible to HIV-1 infection ex vivo."
+        },
+        {
+          "query_id": "1224",
+          "relevant_indices": [
+            2
+          ],
+          "text": "The latent infection of myeloid cells with human cytomegalovirus induces a number of changes in gene expression."
+        },
+        {
+          "query_id": "88",
+          "relevant_indices": [
+            3,
+            4
+          ],
+          "text": "Adult tissue-resident macrophages possess a self-renewing capacity."
+        },
+        {
+          "query_id": "90",
+          "relevant_indices": [
+            4
+          ],
+          "text": "Adult tissue-resident macrophages stem from the embryonal yolk sac and fetal liver."
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1140
+        ],
+        [
+          1141,
+          2143
+        ],
+        [
+          2144,
+          2981
+        ],
+        [
+          2982,
+          4137
+        ],
+        [
+          4138,
+          5267
+        ]
+      ],
+      "record_ids": [
+        "1071991",
+        "7224723",
+        "21932050",
+        "7521113",
+        "22406695"
+      ],
+      "record_token_lengths": [
+        224,
+        194,
+        167,
+        223,
+        209
+      ],
+      "selection_adjacent_similarities": [
+        0.8505158424377441,
+        0.8559526205062866,
+        0.8415114283561707,
+        0.9091320633888245
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_scifact_004",
+      "text": "Live attenuated simian immunodeficiency virus (SIV) vaccines (LAVs) remain the most efficacious of all vaccines in nonhuman primate models of HIV and AIDS, yet the basis of their robust protection remains poorly understood. Here we show that the degree of LAV-mediated protection against intravenous wild-type SIVmac239 challenge strongly correlates with the magnitude and function of SIV-specific, effector-differentiated T cells in the lymph node but not with the responses of such T cells in the blood or with other cellular, humoral and innate immune parameters. We found that maintenance of protective T cell responses is associated with persistent LAV replication in the lymph node, which occurs almost exclusively in follicular helper T cells. Thus, effective LAVs maintain lymphoid tissue-based, effector-differentiated, SIV-specific T cells that intercept and suppress early wild-type SIV amplification and, if present in sufficient frequencies, can completely control and perhaps clear infection, an observation that provides a rationale for the development of safe, persistent vectors that can elicit and maintain such responses. HIV causes a chronic infection characterized by depletion of CD4(+) T lymphocytes and the development of opportunistic infections. Despite drugs that inhibit viral spread, HIV infection has been difficult to cure because of uncharacterized reservoirs of infected cells that are resistant to highly active antiretroviral therapy (HAART) and the immune response. Here we used CD34(+) cells from infected people as well as in vitro studies of wild-type HIV to show infection and killing of CD34(+) multipotent hematopoietic progenitor cells (HPCs). In some HPCs, we detected latent infection that stably persisted in cell culture until viral gene expression was activated by differentiation factors. A unique reporter HIV that directly detects latently infected cells in vitro confirmed the presence of distinct populations of active and latently infected HPCs. These findings have major implications for understanding HIV bone marrow pathology and the mechanisms by which HIV causes persistent infection. Human cytomegalovirus (HCMV) is one of the largest known DNA viruses. It is ubiquitous, and following resolution of primary productive infection, it persists in the human host by establishing a lifelong latent infection in myeloid lineage cells such as monocytes and their progenitors. Most adults with HCMV infection are healthy but it can cause neurologic deficits in infants, and remains an important cause of morbidity and mortality in the immunosuppressed patient. Microarray-based studies of HCMV have provided useful information about genes that are transcriptionally active during both productive and latent phases of infection. This chapter describes how to study genes in HCMV using microarrays and two cell types (productively infected human foreskin fibroblasts, and latently infected primary human myeloid progenitor cells). Mononuclear phagocytes, including monocytes, macrophages, and dendritic cells, contribute to tissue integrity as well as to innate and adaptive immune defense. Emerging evidence for labor division indicates that manipulation of these cells could bear therapeutic potential. However, specific ontogenies of individual populations and the overall functional organization of this cellular network are not well defined. Here we report a fate-mapping study of the murine monocyte and macrophage compartment taking advantage of constitutive and conditional CX(3)CR1 promoter-driven Cre recombinase expression. We have demonstrated that major tissue-resident macrophage populations, including liver Kupffer cells and lung alveolar, splenic, and peritoneal macrophages, are established prior to birth and maintain themselves subsequently during adulthood independent of replenishment by blood monocytes. Furthermore, we have established that short-lived Ly6C(+) monocytes constitute obligatory steady-state precursors of blood-resident Ly6C(-) cells and that the abundance of Ly6C(+) blood monocytes dynamically controls the circulation lifespan of their progeny. Macrophages are distributed in tissues throughout the body and contribute to both homeostasis and disease. Recently, it has become evident that most adult tissue macrophages originate during embryonic development and not from circulating monocytes. Each tissue has its own composition of embryonically derived and adult-derived macrophages, but it is unclear whether macrophages of distinct origins are functionally interchangeable or have unique roles at steady state. This new understanding also prompts reconsideration of the function of circulating monocytes. Classical Ly6c(hi) monocytes patrol the extravascular space in resting organs, and Ly6c(lo) nonclassical monocytes patrol the vasculature. Inflammation triggers monocytes to differentiate into macrophages, but whether resident and newly recruited macrophages possess similar functions during inflammation is unclear. Here, we define the tools used for identifying the complex origin of tissue macrophages and discuss the relative contributions of tissue niche versus ontological origin to the regulation of macrophage functions during steady state and inflammation."
+    },
+    {
+      "adjacent_similarities": [
+        0.8472293019294739,
+        0.9729256629943848,
+        0.8698530793190002,
+        0.8611913919448853
+      ],
+      "bge_adjacent_similarities": [
+        0.7324025630950928,
+        0.9535272717475891,
+        0.825446367263794,
+        0.718761682510376
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 893,
+        "original_words": 893,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "The global area covered with transgenic (genetically modified) crops has rapidly increased since their introduction in the mid-1990s. Most of these crops have been rendered herbicide resistant, for which it can be envisaged that the modification has an impact on the profile and level of herbicide residues within these crops. In this article, the four main categories of herbicide resistance, including resistance to acetolactate-synthase inhibitors, bromoxynil, glufosinate and glyphosate, are reviewed. The topics considered are the molecular mechanism underlying the herbicide resistance, the nature and levels of the residues formed and their impact on the residue definition and maximum residue limits (MRLs) defined by the Codex Alimentarius Commission and national authorities. No general conclusions can be drawn concerning the nature and level of residues, which has to be done on a case-by-case basis. International residue definitions and MRLs are still lacking for some herbicide-crop combinations, and harmonisation is therefore recommended. Copyright \u00a9 2011 Society of Chemical Industry.",
+        "The United States (US) Environmental Protection Agency (EPA) and other regulatory agencies around the world have registered glyphosate as a broad-spectrum herbicide for use on multiple food and non-food use crops. To examine potential health risks in humans, we searched and reviewed the literature to evaluate whether exposure to glyphosate is associated causally with non-cancer health risks in humans. We also reviewed biomonitoring studies of glyphosate to allow for a more comprehensive discussion of issues related to exposure assessment and misclassification. Cohort, case-control and cross-sectional studies on glyphosate and non-cancer outcomes evaluated a variety of endpoints, including non-cancer respiratory conditions, diabetes, myocardial infarction, reproductive and developmental outcomes, rheumatoid arthritis, thyroid disease, and Parkinson's disease. Our review found no evidence of a consistent pattern of positive associations indicating a causal relationship between any disease and exposure to glyphosate. Most reported associations were weak and not significantly different from 1.0. Because accurate exposure measurement is crucial for valid results, it is recommended that pesticide-specific exposure algorithms be developed and validated. Copyright \u00a9 2011 Elsevier Inc. All rights reserved.",
+        "The United States Environmental Protection Agency and other regulatory agencies around the world have registered glyphosate as a broad-spectrum herbicide for use on multiple food and non-food use crops. Glyphosate is widely considered by regulatory authorities and scientific bodies to have no carcinogenic potential, based primarily on results of carcinogenicity studies of rats and mice. To examine potential cancer risks in humans, we reviewed the epidemiologic literature to evaluate whether exposure to glyphosate is associated causally with cancer risk in humans. We also reviewed relevant methodological and biomonitoring studies of glyphosate. Seven cohort studies and fourteen case-control studies examined the association between glyphosate and one or more cancer outcomes. Our review found no consistent pattern of positive associations indicating a causal relationship between total cancer (in adults or children) or any site-specific cancer and exposure to glyphosate. Data from biomonitoring studies underscore the importance of exposure assessment in epidemiologic studies, and indicate that studies should incorporate not only duration and frequency of pesticide use, but also type of pesticide formulation. Because generic exposure assessments likely lead to exposure misclassification, it is recommended that exposure algorithms be validated with biomonitoring data. Copyright \u00a9 2012 Elsevier Inc. All rights reserved.",
+        "Roundup is a glyphosate-based herbicide used worldwide, including on most genetically modified plants that have been designed to tolerate it. Its residues may thus enter the food chain, and glyphosate is found as a contaminant in rivers. Some agricultural workers using glyphosate have pregnancy problems, but its mechanism of action in mammals is questioned. Here we show that glyphosate is toxic to human placental JEG3 cells within 18 hr with concentrations lower than those found with agricultural use, and this effect increases with concentration and time or in the presence of Roundup adjuvants. Surprisingly, Roundup is always more toxic than its active ingredient. We tested the effects of glyphosate and Roundup at lower nontoxic concentrations on aromatase, the enzyme responsible for estrogen synthesis. The glyphosate-based herbicide disrupts aromatase activity and mRNA levels and interacts with the active site of the purified enzyme, but the effects of glyphosate are facilitated by the Roundup formulation in microsomes or in cell culture. We conclude that endocrine and toxic effects of Roundup, not just glyphosate, can be observed in mammals. We suggest that the presence of Roundup adjuvants enhances glyphosate bioavailability and/or bioaccumulation.",
+        "INTRODUCTION: Glyphosate-surfactant herbicide (GlySH) is widely used as a non-selective herbicide. Most intoxicated cases are from ingestion, inhalation, and skin exposure. Intramuscular injection of GlySH has never been reported. We present a case of GlySH intoxication via intramuscular injection. CASE REPORT: A 42-year-old woman came to the emergency department complaining of painful swelling of left upper limb for 12 h. She had performed an intramuscular injection of 6 mL of GlySH over the lateral aspect of the left elbow 15 h previously. Physical examination disclosed painful swelling over left distal arm, elbow, and forearm with three needle punctures. CT scan revealed ill-defined areas of heterogeneous high density with marked swelling at subcutaneous tissue over posterior aspect of the elbow. DISCUSSION: The mechanism of toxicity of GlySH is complicated and surfactant was thought to play an important role in GlySH intoxication. Intramuscular GlySH poisoning is different from oral GlySH intoxication. Care should be taken when monitoring acute rhabdomyolysis and compartment syndrome, which may develop rapidly and contribute to the surfactant component of glyphosate formulation."
+      ],
+      "queries": [
+        {
+          "query_id": "PLAIN-1270",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "text": "glyphosate"
+        },
+        {
+          "query_id": "PLAIN-2524",
+          "relevant_indices": [
+            1,
+            2,
+            4
+          ],
+          "text": "Are GMOs Safe? The Case of Bt Corn"
+        },
+        {
+          "query_id": "PLAIN-2027",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "text": "Roundup"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1102
+        ],
+        [
+          1103,
+          2421
+        ],
+        [
+          2422,
+          3858
+        ],
+        [
+          3859,
+          5130
+        ],
+        [
+          5131,
+          6332
+        ]
+      ],
+      "record_ids": [
+        "MED-1746",
+        "MED-1730",
+        "MED-1728",
+        "MED-1741",
+        "MED-1733"
+      ],
+      "record_token_lengths": [
+        220,
+        237,
+        246,
+        254,
+        251
+      ],
+      "selection_adjacent_similarities": [
+        0.8472293019294739,
+        0.9729256629943848,
+        0.8698530793190002,
+        0.8611913919448853
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_nfcorpus_000",
+      "text": "The global area covered with transgenic (genetically modified) crops has rapidly increased since their introduction in the mid-1990s. Most of these crops have been rendered herbicide resistant, for which it can be envisaged that the modification has an impact on the profile and level of herbicide residues within these crops. In this article, the four main categories of herbicide resistance, including resistance to acetolactate-synthase inhibitors, bromoxynil, glufosinate and glyphosate, are reviewed. The topics considered are the molecular mechanism underlying the herbicide resistance, the nature and levels of the residues formed and their impact on the residue definition and maximum residue limits (MRLs) defined by the Codex Alimentarius Commission and national authorities. No general conclusions can be drawn concerning the nature and level of residues, which has to be done on a case-by-case basis. International residue definitions and MRLs are still lacking for some herbicide-crop combinations, and harmonisation is therefore recommended. Copyright \u00a9 2011 Society of Chemical Industry. The United States (US) Environmental Protection Agency (EPA) and other regulatory agencies around the world have registered glyphosate as a broad-spectrum herbicide for use on multiple food and non-food use crops. To examine potential health risks in humans, we searched and reviewed the literature to evaluate whether exposure to glyphosate is associated causally with non-cancer health risks in humans. We also reviewed biomonitoring studies of glyphosate to allow for a more comprehensive discussion of issues related to exposure assessment and misclassification. Cohort, case-control and cross-sectional studies on glyphosate and non-cancer outcomes evaluated a variety of endpoints, including non-cancer respiratory conditions, diabetes, myocardial infarction, reproductive and developmental outcomes, rheumatoid arthritis, thyroid disease, and Parkinson's disease. Our review found no evidence of a consistent pattern of positive associations indicating a causal relationship between any disease and exposure to glyphosate. Most reported associations were weak and not significantly different from 1.0. Because accurate exposure measurement is crucial for valid results, it is recommended that pesticide-specific exposure algorithms be developed and validated. Copyright \u00a9 2011 Elsevier Inc. All rights reserved. The United States Environmental Protection Agency and other regulatory agencies around the world have registered glyphosate as a broad-spectrum herbicide for use on multiple food and non-food use crops. Glyphosate is widely considered by regulatory authorities and scientific bodies to have no carcinogenic potential, based primarily on results of carcinogenicity studies of rats and mice. To examine potential cancer risks in humans, we reviewed the epidemiologic literature to evaluate whether exposure to glyphosate is associated causally with cancer risk in humans. We also reviewed relevant methodological and biomonitoring studies of glyphosate. Seven cohort studies and fourteen case-control studies examined the association between glyphosate and one or more cancer outcomes. Our review found no consistent pattern of positive associations indicating a causal relationship between total cancer (in adults or children) or any site-specific cancer and exposure to glyphosate. Data from biomonitoring studies underscore the importance of exposure assessment in epidemiologic studies, and indicate that studies should incorporate not only duration and frequency of pesticide use, but also type of pesticide formulation. Because generic exposure assessments likely lead to exposure misclassification, it is recommended that exposure algorithms be validated with biomonitoring data. Copyright \u00a9 2012 Elsevier Inc. All rights reserved. Roundup is a glyphosate-based herbicide used worldwide, including on most genetically modified plants that have been designed to tolerate it. Its residues may thus enter the food chain, and glyphosate is found as a contaminant in rivers. Some agricultural workers using glyphosate have pregnancy problems, but its mechanism of action in mammals is questioned. Here we show that glyphosate is toxic to human placental JEG3 cells within 18 hr with concentrations lower than those found with agricultural use, and this effect increases with concentration and time or in the presence of Roundup adjuvants. Surprisingly, Roundup is always more toxic than its active ingredient. We tested the effects of glyphosate and Roundup at lower nontoxic concentrations on aromatase, the enzyme responsible for estrogen synthesis. The glyphosate-based herbicide disrupts aromatase activity and mRNA levels and interacts with the active site of the purified enzyme, but the effects of glyphosate are facilitated by the Roundup formulation in microsomes or in cell culture. We conclude that endocrine and toxic effects of Roundup, not just glyphosate, can be observed in mammals. We suggest that the presence of Roundup adjuvants enhances glyphosate bioavailability and/or bioaccumulation. INTRODUCTION: Glyphosate-surfactant herbicide (GlySH) is widely used as a non-selective herbicide. Most intoxicated cases are from ingestion, inhalation, and skin exposure. Intramuscular injection of GlySH has never been reported. We present a case of GlySH intoxication via intramuscular injection. CASE REPORT: A 42-year-old woman came to the emergency department complaining of painful swelling of left upper limb for 12 h. She had performed an intramuscular injection of 6 mL of GlySH over the lateral aspect of the left elbow 15 h previously. Physical examination disclosed painful swelling over left distal arm, elbow, and forearm with three needle punctures. CT scan revealed ill-defined areas of heterogeneous high density with marked swelling at subcutaneous tissue over posterior aspect of the elbow. DISCUSSION: The mechanism of toxicity of GlySH is complicated and surfactant was thought to play an important role in GlySH intoxication. Intramuscular GlySH poisoning is different from oral GlySH intoxication. Care should be taken when monitoring acute rhabdomyolysis and compartment syndrome, which may develop rapidly and contribute to the surfactant component of glyphosate formulation."
+    },
+    {
+      "adjacent_similarities": [
+        0.8539912700653076,
+        0.8936352729797363,
+        0.8658192157745361,
+        0.8957297801971436
+      ],
+      "bge_adjacent_similarities": [
+        0.7531992793083191,
+        0.8193318843841553,
+        0.7675313353538513,
+        0.8045082092285156
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 678,
+        "original_words": 678,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "Nitrate, an inorganic anion abundant in vegetables, is converted in vivo to bioactive nitrogen oxides including NO. We recently demonstrated that dietary nitrate reduces oxygen cost during physical exercise, but the mechanism remains unknown. In a double-blind crossover trial we studied the effects of a dietary intervention with inorganic nitrate on basal mitochondrial function and whole-body oxygen consumption in healthy volunteers. Skeletal muscle mitochondria harvested after nitrate supplementation displayed an improvement in oxidative phosphorylation efficiency (P/O ratio) and a decrease in state 4 respiration with and without atractyloside and respiration without adenylates. The improved mitochondrial P/O ratio correlated to the reduction in oxygen cost during exercise. Mechanistically, nitrate reduced the expression of ATP/ADP translocase, a protein involved in proton conductance. We conclude that dietary nitrate has profound effects on basal mitochondrial function. These findings may have implications for exercise physiology- and lifestyle-related disorders that involve dysfunctional mitochondria. Copyright \u00a9 2011 Elsevier Inc. All rights reserved.",
+        "Vitamin C is an essential component of the diet and may reduce the adverse effects of exercise-induced reactive oxygen species, including muscle damage, immune dysfunction, and fatigue. However, reactive oxygen species may mediate beneficial training adaptations that vitamin C attenuates; indeed, from a total of 12 studies, vitamin C in doses >1 g\u00b7d(-1) impaired sport performance substantially in four of four studies, possibly by reducing mitochondrial biogenesis, while a further four studies demonstrated impairments that were not statistically significant. Doses of \u223c0.2 g\u00b7d(-1) of vitamin C consumed through five or more servings of fruit and vegetables may be sufficient to reduce oxidative stress and provide other health benefits without impairing training adaptations.",
+        "Prolonged exercise and heavy training are associated with depressed immune cell function. To maintain immune function, athletes should eat a well-balanced diet sufficient to meet their energy, carbohydrate, protein, and micronutrient requirements. Consuming carbohydrate during prolonged strenuous exercise attenuates rises in stress hormones and appears to limit the degree of exercise-induced immune depression. Recent evidence suggests that antioxidant vitamin supplementation may also reduce exercise stress and impairment of leukocyte functions. Further research is needed to evaluate the effects of other antioxidants and dietary immunostimulants such as probiotics and echinacea on exercise-induced immune impairment.",
+        "Oxidative stress is a natural physiological process that describes an imbalance between free radical production and the ability of the antioxidant defence system of the body to neutralize free radicals. Free radicals can be beneficial as they may promote wound healing and contribute to a healthy immune response. However, free radicals can have a detrimental impact when they interfere with the regulation of apoptosis and thus play a role in the promotion of some cancers and conditions such as cardiovascular disease. Antioxidants are molecules that reduce the damage associated with oxidative stress by counteracting free radicals. Regular exercise is a vital component of a healthy lifestyle, although it can increase oxidative stress. As a typical vegetarian diet comprises a wide range of antioxidant-rich foods, it is plausible that the consumption of these foods will result in an enhanced antioxidant system capable of reducing exercise-induced oxidative stress. In addition, a relationship between a vegetarian diet and lower risks of cardiovascular disease and some cancers has been established. This review explores the current available evidence linking exercise, vegetarians, antioxidants, and oxidative stress.",
+        "Much of the current literature regarding the biological effects of antioxidant nutrients has concentrated on their potential role in inhibiting or preventing tissue damage induced by free radical species produced during metabolism. Recent findings indicate that antioxidants may also have more subtle roles, regulating changes in gene expression induced by oxidizing free radical species. There is increasing evidence that free radicals act as signals for cell adaptation in a variety of cell types and the nature of the mechanisms by which free radical species influence gene expression is the subject of much current research. Processes such as these may be particularly important in tissues regularly exposed to varying amounts of oxidative stress as part of their normal physiological functions. Examples of such tissues include skin exposed to u.v. light and skeletal muscle subjected to repeated bouts of exercise."
+      ],
+      "queries": [
+        {
+          "query_id": "PLAIN-3039",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Priming the Proton Pump"
+        },
+        {
+          "query_id": "PLAIN-1498",
+          "relevant_indices": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "text": "lemon verbena"
+        },
+        {
+          "query_id": "PLAIN-2359",
+          "relevant_indices": [
+            3
+          ],
+          "text": "watercress"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1173
+        ],
+        [
+          1174,
+          1954
+        ],
+        [
+          1955,
+          2679
+        ],
+        [
+          2680,
+          3906
+        ],
+        [
+          3907,
+          4827
+        ]
+      ],
+      "record_ids": [
+        "MED-4508",
+        "MED-3157",
+        "MED-3164",
+        "MED-3451",
+        "MED-3165"
+      ],
+      "record_token_lengths": [
+        214,
+        149,
+        122,
+        205,
+        148
+      ],
+      "selection_adjacent_similarities": [
+        0.8539912700653076,
+        0.8936352729797363,
+        0.8658192157745361,
+        0.8957297801971436
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_nfcorpus_001",
+      "text": "Nitrate, an inorganic anion abundant in vegetables, is converted in vivo to bioactive nitrogen oxides including NO. We recently demonstrated that dietary nitrate reduces oxygen cost during physical exercise, but the mechanism remains unknown. In a double-blind crossover trial we studied the effects of a dietary intervention with inorganic nitrate on basal mitochondrial function and whole-body oxygen consumption in healthy volunteers. Skeletal muscle mitochondria harvested after nitrate supplementation displayed an improvement in oxidative phosphorylation efficiency (P/O ratio) and a decrease in state 4 respiration with and without atractyloside and respiration without adenylates. The improved mitochondrial P/O ratio correlated to the reduction in oxygen cost during exercise. Mechanistically, nitrate reduced the expression of ATP/ADP translocase, a protein involved in proton conductance. We conclude that dietary nitrate has profound effects on basal mitochondrial function. These findings may have implications for exercise physiology- and lifestyle-related disorders that involve dysfunctional mitochondria. Copyright \u00a9 2011 Elsevier Inc. All rights reserved. Vitamin C is an essential component of the diet and may reduce the adverse effects of exercise-induced reactive oxygen species, including muscle damage, immune dysfunction, and fatigue. However, reactive oxygen species may mediate beneficial training adaptations that vitamin C attenuates; indeed, from a total of 12 studies, vitamin C in doses >1 g\u00b7d(-1) impaired sport performance substantially in four of four studies, possibly by reducing mitochondrial biogenesis, while a further four studies demonstrated impairments that were not statistically significant. Doses of \u223c0.2 g\u00b7d(-1) of vitamin C consumed through five or more servings of fruit and vegetables may be sufficient to reduce oxidative stress and provide other health benefits without impairing training adaptations. Prolonged exercise and heavy training are associated with depressed immune cell function. To maintain immune function, athletes should eat a well-balanced diet sufficient to meet their energy, carbohydrate, protein, and micronutrient requirements. Consuming carbohydrate during prolonged strenuous exercise attenuates rises in stress hormones and appears to limit the degree of exercise-induced immune depression. Recent evidence suggests that antioxidant vitamin supplementation may also reduce exercise stress and impairment of leukocyte functions. Further research is needed to evaluate the effects of other antioxidants and dietary immunostimulants such as probiotics and echinacea on exercise-induced immune impairment. Oxidative stress is a natural physiological process that describes an imbalance between free radical production and the ability of the antioxidant defence system of the body to neutralize free radicals. Free radicals can be beneficial as they may promote wound healing and contribute to a healthy immune response. However, free radicals can have a detrimental impact when they interfere with the regulation of apoptosis and thus play a role in the promotion of some cancers and conditions such as cardiovascular disease. Antioxidants are molecules that reduce the damage associated with oxidative stress by counteracting free radicals. Regular exercise is a vital component of a healthy lifestyle, although it can increase oxidative stress. As a typical vegetarian diet comprises a wide range of antioxidant-rich foods, it is plausible that the consumption of these foods will result in an enhanced antioxidant system capable of reducing exercise-induced oxidative stress. In addition, a relationship between a vegetarian diet and lower risks of cardiovascular disease and some cancers has been established. This review explores the current available evidence linking exercise, vegetarians, antioxidants, and oxidative stress. Much of the current literature regarding the biological effects of antioxidant nutrients has concentrated on their potential role in inhibiting or preventing tissue damage induced by free radical species produced during metabolism. Recent findings indicate that antioxidants may also have more subtle roles, regulating changes in gene expression induced by oxidizing free radical species. There is increasing evidence that free radicals act as signals for cell adaptation in a variety of cell types and the nature of the mechanisms by which free radical species influence gene expression is the subject of much current research. Processes such as these may be particularly important in tissues regularly exposed to varying amounts of oxidative stress as part of their normal physiological functions. Examples of such tissues include skin exposed to u.v. light and skeletal muscle subjected to repeated bouts of exercise."
+    },
+    {
+      "adjacent_similarities": [
+        0.8532284498214722,
+        0.8204463720321655,
+        0.8574602007865906,
+        0.8619638085365295,
+        0.8402231931686401
+      ],
+      "bge_adjacent_similarities": [
+        0.7785626649856567,
+        0.6971922516822815,
+        0.7426159977912903,
+        0.8114162683486938,
+        0.7423462867736816
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 841,
+        "original_words": 841,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "2,4-Dinitrophenol (DNP) is reported to cause rapid loss of weight, but unfortunately is associated with an unacceptably high rate of significant adverse effects. DNP is sold mostly over the internet under a number of different names as a weight loss/slimming aid. It causes uncoupling of oxidative phosphorylation; the classic symptom complex associated with toxicity of phenol-based products such as DNP is a combination of hyperthermia, tachycardia, diaphoresis and tachypnoea, eventually leading to death. Fatalities related to exposure to DNP have been reported since the turn of the twentieth century. To date, there have been 62 published deaths in the medical literature attributed to DNP. In this review, we will describe the pattern and pathophysiology of DNP toxicity and summarise the previous fatalities associated with exposure to DNP.",
+        "In the early 1930s, the industrial chemical dinitrophenol found widespread favor as a weight-loss drug, due principally to the work of Maurice Tainter, a clinical pharmacologist from Stanford University. Unfortunately the compound's therapeutic index was razor thin and it was not until thousands of people suffered irreversible harm that mainstream physicians realized that dinitrophenol's risks outweighed its benefits and abandoned its use. Yet, it took passage of the Food, Drug, and Cosmetic Act in 1938 before federal regulators had the ability to stop patent medicine men from selling dinitrophenol to Americans lured by the promise of a drug that would safely melt one's fat away.",
+        "Weight loss supplements often contain powerful pharmacoactive ingredients with the potential to cause harm. Trials used to determine product safety and effectiveness, meanwhile, tend to be small, of short duration, and frequently lack financial conflict of interest disclosures. These factors could conspire to place consumers at risk, especially when published research cited in advertising cloaks products with the suggestion that their safety and effectiveness have been proven by science. Examples of current and former weight loss products backed by potentially conflicted or low quality research include Metabolife-356, Hydroxycut, Xenadrine and LeptiCore. Published research, especially in the field of weight loss supplements, needs better conflict of interest disclosure, and regulators should consider how research findings are used in marketing claims.",
+        "Liquid dietary supplements represent a fast growing market segment, including botanically-based beverages containing mangosteen, acai, and noni. These products often resemble fruit juice in packaging and appearance, but may contain pharmacologically active ingredients. While little is known about the human health effects or safety of consuming such products, manufacturers make extensive use of low-quality published research to promote their products. This report analyzes the science-based marketing claims of two of the most widely consumed mangosteen liquid dietary supplements, and compares them to the findings of the research being cited. The reviewer found that analyzed marketing claims overstate the significance of findings, and fail to disclose severe methodological weaknesses of the research they cite. If this trend extends to other related products that are similarly widely consumed, it may pose a public health threat by misleading consumers into assuming that product safety and effectiveness are backed by rigorous scientific data.",
+        "BACKGROUND: Many different dietary supplements are being sold in North America. The quality of the evidence supporting their efficacy covers a wide spectrum: Some are based on solid science (such as vitamin D and fish oil), whereas with most supplements there is little or no supporting evidence. Types of supplements commonly sold include exotic fruit juices (such as goji juice) and single herbs or mixture of herbs. Common claims made in support of particular supplements are that they are rich in antioxidants, induce detoxification, stimulate the immune system, and cause weight loss. Supplements are commonly sold through health food stores and by multilevel marketing. Sales may be promoted using bulk mail (\"junk mail\"), spam e-mails, and Web sites. A large part of marketing is based on claims that are blatantly dishonest. CONCLUSIONS: Whereas supplements for which good supporting evidence exists generally cost around $3-$4 per month, those that are heavily promoted for which there is little supporting evidence cost about $20-$60 per month. The major cause of this problem in the United States is weakness of the law. There is an urgent need for stricter regulation and for giving better advice to the general public.",
+        "It has long been appreciated that a healthy lifestyle plays a critical role in cardiovascular health. It is now apparent that the same is true in the development of benign prostatic hyperplasia (BPH). Prospective cohort data originating from recently published randomized trials on the medical treatment of BPH and prevention of prostate cancer have been invaluable. A growing body of evidence suggests that exercise and the intake of specific macronutrients and micronutrients through regular diet play a beneficial role. Most strikingly, the magnitude of these effects is similar to medical therapies using alpha-blockers and 5-alpha-reductase inhibitors. The use of supplements for prostate disease is a multibillion dollar business in the United States, and supplements are more commonly prescribed than medical therapy in many countries. In contrast to consumption of micronutrients through regular diet, supplemental intake of micronutrients and phytotherapies currently lack evidence to support their efficacy."
+      ],
+      "queries": [
+        {
+          "query_id": "PLAIN-3467",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text": "Brown Fat: Losing Weight Through Thermogenesis"
+        },
+        {
+          "query_id": "PLAIN-526",
+          "relevant_indices": [
+            2,
+            3
+          ],
+          "text": "aloe vera"
+        },
+        {
+          "query_id": "PLAIN-3208",
+          "relevant_indices": [
+            4
+          ],
+          "text": "Can Folic Acid Be Harmful?"
+        },
+        {
+          "query_id": "PLAIN-3307",
+          "relevant_indices": [
+            5
+          ],
+          "text": "Soy Hormones & Male Infertility"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          848
+        ],
+        [
+          849,
+          1537
+        ],
+        [
+          1538,
+          2401
+        ],
+        [
+          2402,
+          3455
+        ],
+        [
+          3456,
+          4687
+        ],
+        [
+          4688,
+          5705
+        ]
+      ],
+      "record_ids": [
+        "MED-5316",
+        "MED-5311",
+        "MED-3487",
+        "MED-3490",
+        "MED-4366",
+        "MED-4234"
+      ],
+      "record_token_lengths": [
+        185,
+        143,
+        153,
+        177,
+        235,
+        186
+      ],
+      "selection_adjacent_similarities": [
+        0.8532284498214722,
+        0.8204463720321655,
+        0.8574602007865906,
+        0.8619638085365295,
+        0.8402231931686401
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_nfcorpus_002",
+      "text": "2,4-Dinitrophenol (DNP) is reported to cause rapid loss of weight, but unfortunately is associated with an unacceptably high rate of significant adverse effects. DNP is sold mostly over the internet under a number of different names as a weight loss/slimming aid. It causes uncoupling of oxidative phosphorylation; the classic symptom complex associated with toxicity of phenol-based products such as DNP is a combination of hyperthermia, tachycardia, diaphoresis and tachypnoea, eventually leading to death. Fatalities related to exposure to DNP have been reported since the turn of the twentieth century. To date, there have been 62 published deaths in the medical literature attributed to DNP. In this review, we will describe the pattern and pathophysiology of DNP toxicity and summarise the previous fatalities associated with exposure to DNP. In the early 1930s, the industrial chemical dinitrophenol found widespread favor as a weight-loss drug, due principally to the work of Maurice Tainter, a clinical pharmacologist from Stanford University. Unfortunately the compound's therapeutic index was razor thin and it was not until thousands of people suffered irreversible harm that mainstream physicians realized that dinitrophenol's risks outweighed its benefits and abandoned its use. Yet, it took passage of the Food, Drug, and Cosmetic Act in 1938 before federal regulators had the ability to stop patent medicine men from selling dinitrophenol to Americans lured by the promise of a drug that would safely melt one's fat away. Weight loss supplements often contain powerful pharmacoactive ingredients with the potential to cause harm. Trials used to determine product safety and effectiveness, meanwhile, tend to be small, of short duration, and frequently lack financial conflict of interest disclosures. These factors could conspire to place consumers at risk, especially when published research cited in advertising cloaks products with the suggestion that their safety and effectiveness have been proven by science. Examples of current and former weight loss products backed by potentially conflicted or low quality research include Metabolife-356, Hydroxycut, Xenadrine and LeptiCore. Published research, especially in the field of weight loss supplements, needs better conflict of interest disclosure, and regulators should consider how research findings are used in marketing claims. Liquid dietary supplements represent a fast growing market segment, including botanically-based beverages containing mangosteen, acai, and noni. These products often resemble fruit juice in packaging and appearance, but may contain pharmacologically active ingredients. While little is known about the human health effects or safety of consuming such products, manufacturers make extensive use of low-quality published research to promote their products. This report analyzes the science-based marketing claims of two of the most widely consumed mangosteen liquid dietary supplements, and compares them to the findings of the research being cited. The reviewer found that analyzed marketing claims overstate the significance of findings, and fail to disclose severe methodological weaknesses of the research they cite. If this trend extends to other related products that are similarly widely consumed, it may pose a public health threat by misleading consumers into assuming that product safety and effectiveness are backed by rigorous scientific data. BACKGROUND: Many different dietary supplements are being sold in North America. The quality of the evidence supporting their efficacy covers a wide spectrum: Some are based on solid science (such as vitamin D and fish oil), whereas with most supplements there is little or no supporting evidence. Types of supplements commonly sold include exotic fruit juices (such as goji juice) and single herbs or mixture of herbs. Common claims made in support of particular supplements are that they are rich in antioxidants, induce detoxification, stimulate the immune system, and cause weight loss. Supplements are commonly sold through health food stores and by multilevel marketing. Sales may be promoted using bulk mail (\"junk mail\"), spam e-mails, and Web sites. A large part of marketing is based on claims that are blatantly dishonest. CONCLUSIONS: Whereas supplements for which good supporting evidence exists generally cost around $3-$4 per month, those that are heavily promoted for which there is little supporting evidence cost about $20-$60 per month. The major cause of this problem in the United States is weakness of the law. There is an urgent need for stricter regulation and for giving better advice to the general public. It has long been appreciated that a healthy lifestyle plays a critical role in cardiovascular health. It is now apparent that the same is true in the development of benign prostatic hyperplasia (BPH). Prospective cohort data originating from recently published randomized trials on the medical treatment of BPH and prevention of prostate cancer have been invaluable. A growing body of evidence suggests that exercise and the intake of specific macronutrients and micronutrients through regular diet play a beneficial role. Most strikingly, the magnitude of these effects is similar to medical therapies using alpha-blockers and 5-alpha-reductase inhibitors. The use of supplements for prostate disease is a multibillion dollar business in the United States, and supplements are more commonly prescribed than medical therapy in many countries. In contrast to consumption of micronutrients through regular diet, supplemental intake of micronutrients and phytotherapies currently lack evidence to support their efficacy."
+    },
+    {
+      "adjacent_similarities": [
+        0.8421880006790161,
+        0.9191645383834839,
+        0.8471500873565674,
+        0.8505328893661499
+      ],
+      "bge_adjacent_similarities": [
+        0.7063594460487366,
+        0.8751531839370728,
+        0.7162529230117798,
+        0.7232024073600769
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 472,
+        "original_words": 472,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "Hepatotoxic effect related to Ganoderma lucidum (Lingzhi) mushroom powder was first described in a patient from Hong Kong in 2004. In 2005, the authors experienced a case of fatal fulminant hepatitis associated with such a preparation. Both patients had taken other therapeutic agents and traditionally boiled Lingzhi without any toxic effect. After switching to taking Lingzhi in powder form for 1-2 months, the hepatotoxic episode occurred in both patients. The toxic role of Lingzhi powder needs close monitoring in the future, especially in combination with other drugs.",
+        "The use of over-the-counter supplements is commonplace in today's health conscious society. We present an unusual case of intrahepatic cholestasis caused by vitamin A intoxication. The patient consumed one Herbalife shake with two multivitamin tablets of the same brand for 12 years. When calculated this equated to more than the recommended daily allowance for vitamin A consumption. Deranged liver function tests were consistent with a cholestatic process. Liver biopsy was obtained and revealed features pathognomonic of vitamin A toxicity, without the usual fibrosis. When the supplements were ceased, his jaundice and alkaline phosphatase completely normalized. This case highlights the importance of health care providers documenting non-prescribed dietary supplements and considering them in the etiology of cholestatic liver disease. Copyright 2009 Elsevier Inc. All rights reserved.",
+        "The growing popularity and availability of over-the-counter (OTC) health products, including vitamins, raises serious concern about vitamin toxicity. We report a case of cirrhosis in a patient with habitual daily ingestion of an OTC dietary supplement that contained 13,000 microg vitamin A and was associated with marked clinical improvement after discontinuation. This case highlights the potential for liver damage that may be associated with long-term intake of OTC vitamin supplements, and indicates the need for medical supervision of such products.",
+        "The use of nutritional supplements in the general population and in cancer patients has become very popular. These supplements are not perceived as medications and are presumed to be safe by cancer patients, who may however be at risk for hypercalcemia. We note that many of our patients who have developed symptomatic hypercalcemia were taking vitamin D, calcium, or shark cartilage supplements. We report eight cases of hypercalcemia in cancer patients seen at the Cleveland Clinic Foundation in whom these nutritional supplements may have contributed to the prevalence or severity of hypercalcemia.",
+        "Deficiency of vitamin D is usually caused by dietary deficiency and/or lack of exposure to sunlight in dark skinned individuals living at northern latitudes. Simple vitamin D deficiency is commonly treated by prescribing a vitamin D containing calcium supplement. This report presents a patient who rejected this approach and instead, after researching alternative treatment options independently, opted to self-treat by consuming UVB-irradiated mushrooms. The beneficial effect of this on the patient's plasma biochemical markers is shown. Further research into the beneficial effect of consuming UVB-irradiated mushrooms is required."
+      ],
+      "queries": [
+        {
+          "query_id": "PLAIN-376",
+          "relevant_indices": [
+            0
+          ],
+          "text": "What are the benefits of reishi mushrooms (Ganoderma lucidum)?"
+        },
+        {
+          "query_id": "PLAIN-2335",
+          "relevant_indices": [
+            1
+          ],
+          "text": "visual disturbance"
+        },
+        {
+          "query_id": "PLAIN-3295",
+          "relevant_indices": [
+            2
+          ],
+          "text": "Is Cod Liver Oil Good For You?"
+        },
+        {
+          "query_id": "PLAIN-1035",
+          "relevant_indices": [
+            3
+          ],
+          "text": "dizziness"
+        },
+        {
+          "query_id": "PLAIN-3256",
+          "relevant_indices": [
+            4
+          ],
+          "text": "Update on Vitamin E"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          574
+        ],
+        [
+          575,
+          1466
+        ],
+        [
+          1467,
+          2022
+        ],
+        [
+          2023,
+          2624
+        ],
+        [
+          2625,
+          3260
+        ]
+      ],
+      "record_ids": [
+        "MED-864",
+        "MED-4873",
+        "MED-4930",
+        "MED-4373",
+        "MED-3985"
+      ],
+      "record_token_lengths": [
+        127,
+        174,
+        104,
+        109,
+        112
+      ],
+      "selection_adjacent_similarities": [
+        0.8421880006790161,
+        0.9191645383834839,
+        0.8471500873565674,
+        0.8505328893661499
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_nfcorpus_003",
+      "text": "Hepatotoxic effect related to Ganoderma lucidum (Lingzhi) mushroom powder was first described in a patient from Hong Kong in 2004. In 2005, the authors experienced a case of fatal fulminant hepatitis associated with such a preparation. Both patients had taken other therapeutic agents and traditionally boiled Lingzhi without any toxic effect. After switching to taking Lingzhi in powder form for 1-2 months, the hepatotoxic episode occurred in both patients. The toxic role of Lingzhi powder needs close monitoring in the future, especially in combination with other drugs. The use of over-the-counter supplements is commonplace in today's health conscious society. We present an unusual case of intrahepatic cholestasis caused by vitamin A intoxication. The patient consumed one Herbalife shake with two multivitamin tablets of the same brand for 12 years. When calculated this equated to more than the recommended daily allowance for vitamin A consumption. Deranged liver function tests were consistent with a cholestatic process. Liver biopsy was obtained and revealed features pathognomonic of vitamin A toxicity, without the usual fibrosis. When the supplements were ceased, his jaundice and alkaline phosphatase completely normalized. This case highlights the importance of health care providers documenting non-prescribed dietary supplements and considering them in the etiology of cholestatic liver disease. Copyright 2009 Elsevier Inc. All rights reserved. The growing popularity and availability of over-the-counter (OTC) health products, including vitamins, raises serious concern about vitamin toxicity. We report a case of cirrhosis in a patient with habitual daily ingestion of an OTC dietary supplement that contained 13,000 microg vitamin A and was associated with marked clinical improvement after discontinuation. This case highlights the potential for liver damage that may be associated with long-term intake of OTC vitamin supplements, and indicates the need for medical supervision of such products. The use of nutritional supplements in the general population and in cancer patients has become very popular. These supplements are not perceived as medications and are presumed to be safe by cancer patients, who may however be at risk for hypercalcemia. We note that many of our patients who have developed symptomatic hypercalcemia were taking vitamin D, calcium, or shark cartilage supplements. We report eight cases of hypercalcemia in cancer patients seen at the Cleveland Clinic Foundation in whom these nutritional supplements may have contributed to the prevalence or severity of hypercalcemia. Deficiency of vitamin D is usually caused by dietary deficiency and/or lack of exposure to sunlight in dark skinned individuals living at northern latitudes. Simple vitamin D deficiency is commonly treated by prescribing a vitamin D containing calcium supplement. This report presents a patient who rejected this approach and instead, after researching alternative treatment options independently, opted to self-treat by consuming UVB-irradiated mushrooms. The beneficial effect of this on the patient's plasma biochemical markers is shown. Further research into the beneficial effect of consuming UVB-irradiated mushrooms is required."
+    },
+    {
+      "adjacent_similarities": [
+        0.8714581727981567,
+        0.890476644039154,
+        0.8878271579742432
+      ],
+      "bge_adjacent_similarities": [
+        0.8063575029373169,
+        0.8699055910110474,
+        0.8924087285995483
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 598,
+        "original_words": 598,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "To identify protective dietary predictors amongst long-lived elderly people (N= 785), the \"Food Habits in Later Life \"(FHILL) study was undertaken among five cohorts in Japan, Sweden, Greece and Australia. Between 1988 and 1991, baseline data on food intakes were collected. There were 785 participants aged 70 and over that were followed up to seven years. Based on an alternative Cox Proportional Hazard model adjusted to age at enrollment (in 5-year intervals), gender and smoking, the legume food group showed 7-8% reduction in mortality hazard ratio for every 20g increase in daily intake with or without controlling for ethnicity (RR 0.92; 95% CI 0.85-0.99 and RR 0.93; 95% CI 0.87-0.99, respectively). Other food groups were not found to be consistently significant in predicting survival amongst the FHILL cohorts.",
+        "Breast cancer incidence was monitored in a cohort of 20,341 California Seventh-day Adventist women who completed a detailed lifestyle questionnaire in 1976, and who were followed for 6 years. There were 215 histologically confirmed primary breast cancer detected among some 115,000 person-years of follow-up. Mean age at diagnosis was 66 years, indicating a primarily postmenopausal case series. Established risk factors for breast cancer showed strong relationships to risk in these data. Age at first live birth, maternal history of breast cancer, age at menopause, educational attainment, and obesity were all significantly related to risk. However, increasing consumption of high fat animal products was not associated with increased risk of breast cancer in a consistent fashion. Nor were childhood and early teenage dietary habits (vegetarian versus nonvegetarian) related to subsequent, adult risk of developing breast cancer. Also, a derived index of percent of calories from animal fat in the adult years was not significantly related to risk. These results persisted after simultaneously controlling for other, potentially confounding variables, utilizing Cox proportional hazard regression models.",
+        "To examine whether meat intake modifies breast-cancer risk, a case-control study was conducted in Uruguay. Dietary patterns were assessed in detail (for cases, before diagnosis or symptoms occurred) using a food frequency questionnaire involving 64 food items, which allowed total energy intake to be calculated. Nutrient residuals were calculated through regression analysis. After adjustment for potential confounders (which included family history of breast cancer, menopausal status, body-mass index, total energy and total alcohol intake), an increased risk associated with consumption of total meat intake, red meat intake, total fat and saturated fat intake was observed. The strongest effect was observed for red meat intake (OR 4.2, 95% CL 2.3-7.7) for consumption in the upper quartile, after controlling for protein and fat intake. This suggests an independent effect for meat. Since experimental studies have shown a strong effect of heterocyclic amines in rat mammary carcinogenesis, further studies should be performed in human epidemiology, perhaps using biomarkers of heterocyclic amine exposure.",
+        "We conducted a combined analysis of the original data to evaluate the consistency of 12 case-control studies of diet and breast cancer. Our analysis shows a consistent, statistically significant, positive association between breast cancer risk and saturated fat intake in postmenopausal women (relative risk for highest vs. lowest quintile, 1.46; P less than .0001). A consistent protective effect for a number of markers of fruit and vegetable intake was demonstrated; vitamin C intake had the most consistent and statistically significant inverse association with breast cancer risk (relative risk for highest vs. lowest quintile, 0.69; P less than .0001). If these dietary associations represent causality, the attributable risk (i.e., the percentage of breast cancers that might be prevented by dietary modification) in the North American population is estimated to be 24% for postmenopausal women and 16% for premenopausal women."
+      ],
+      "queries": [
+        {
+          "query_id": "PLAIN-2337",
+          "relevant_indices": [
+            0
+          ],
+          "text": "vitamin B1"
+        },
+        {
+          "query_id": "PLAIN-2821",
+          "relevant_indices": [
+            1
+          ],
+          "text": "98% of American Diets Potassium Deficient"
+        },
+        {
+          "query_id": "PLAIN-2806",
+          "relevant_indices": [
+            2
+          ],
+          "text": "Estrogenic Cooked Meat Carcinogens"
+        },
+        {
+          "query_id": "PLAIN-2773",
+          "relevant_indices": [
+            1,
+            3
+          ],
+          "text": "Fiber vs. Breast Cancer"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          822
+        ],
+        [
+          823,
+          2031
+        ],
+        [
+          2032,
+          3144
+        ],
+        [
+          3145,
+          4079
+        ]
+      ],
+      "record_ids": [
+        "MED-3140",
+        "MED-4643",
+        "MED-4069",
+        "MED-3862"
+      ],
+      "record_token_lengths": [
+        214,
+        232,
+        221,
+        195
+      ],
+      "selection_adjacent_similarities": [
+        0.8714581727981567,
+        0.890476644039154,
+        0.8878271579742432
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_nfcorpus_004",
+      "text": "To identify protective dietary predictors amongst long-lived elderly people (N= 785), the \"Food Habits in Later Life \"(FHILL) study was undertaken among five cohorts in Japan, Sweden, Greece and Australia. Between 1988 and 1991, baseline data on food intakes were collected. There were 785 participants aged 70 and over that were followed up to seven years. Based on an alternative Cox Proportional Hazard model adjusted to age at enrollment (in 5-year intervals), gender and smoking, the legume food group showed 7-8% reduction in mortality hazard ratio for every 20g increase in daily intake with or without controlling for ethnicity (RR 0.92; 95% CI 0.85-0.99 and RR 0.93; 95% CI 0.87-0.99, respectively). Other food groups were not found to be consistently significant in predicting survival amongst the FHILL cohorts. Breast cancer incidence was monitored in a cohort of 20,341 California Seventh-day Adventist women who completed a detailed lifestyle questionnaire in 1976, and who were followed for 6 years. There were 215 histologically confirmed primary breast cancer detected among some 115,000 person-years of follow-up. Mean age at diagnosis was 66 years, indicating a primarily postmenopausal case series. Established risk factors for breast cancer showed strong relationships to risk in these data. Age at first live birth, maternal history of breast cancer, age at menopause, educational attainment, and obesity were all significantly related to risk. However, increasing consumption of high fat animal products was not associated with increased risk of breast cancer in a consistent fashion. Nor were childhood and early teenage dietary habits (vegetarian versus nonvegetarian) related to subsequent, adult risk of developing breast cancer. Also, a derived index of percent of calories from animal fat in the adult years was not significantly related to risk. These results persisted after simultaneously controlling for other, potentially confounding variables, utilizing Cox proportional hazard regression models. To examine whether meat intake modifies breast-cancer risk, a case-control study was conducted in Uruguay. Dietary patterns were assessed in detail (for cases, before diagnosis or symptoms occurred) using a food frequency questionnaire involving 64 food items, which allowed total energy intake to be calculated. Nutrient residuals were calculated through regression analysis. After adjustment for potential confounders (which included family history of breast cancer, menopausal status, body-mass index, total energy and total alcohol intake), an increased risk associated with consumption of total meat intake, red meat intake, total fat and saturated fat intake was observed. The strongest effect was observed for red meat intake (OR 4.2, 95% CL 2.3-7.7) for consumption in the upper quartile, after controlling for protein and fat intake. This suggests an independent effect for meat. Since experimental studies have shown a strong effect of heterocyclic amines in rat mammary carcinogenesis, further studies should be performed in human epidemiology, perhaps using biomarkers of heterocyclic amine exposure. We conducted a combined analysis of the original data to evaluate the consistency of 12 case-control studies of diet and breast cancer. Our analysis shows a consistent, statistically significant, positive association between breast cancer risk and saturated fat intake in postmenopausal women (relative risk for highest vs. lowest quintile, 1.46; P less than .0001). A consistent protective effect for a number of markers of fruit and vegetable intake was demonstrated; vitamin C intake had the most consistent and statistically significant inverse association with breast cancer risk (relative risk for highest vs. lowest quintile, 0.69; P less than .0001). If these dietary associations represent causality, the attributable risk (i.e., the percentage of breast cancers that might be prevented by dietary modification) in the North American population is estimated to be 24% for postmenopausal women and 16% for premenopausal women."
+    },
+    {
+      "adjacent_similarities": [
+        0.8888174295425415,
+        0.8884772062301636,
+        0.8854968547821045,
+        0.9007037878036499,
+        0.8924371004104614
+      ],
+      "bge_adjacent_similarities": [
+        0.7939831614494324,
+        0.7807581424713135,
+        0.7359963655471802,
+        0.7862712144851685,
+        0.8365671038627625
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 875,
+        "original_words": 875,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "You will find lots of rules of thumb but there is no universal truth to how much you should save. There are factors you DO need to consider though: you should start as early as possible to set money aside for retirement. You should then use a retirement calculator to at least get an understanding of the amount you need to set aside each month to achieve the desired retirement income; your default should be not to spend money and only spend money when you must. Leisure, travel and eating out should come last after you have saved up; you should have funds for different terms. For example, my wife and I have an emergency fund for unexpected expenses or losses in income. The rule of thumb here generally is to have 3-6 months of salary saved up. A longer term fund should be created for larger expenses like buying a car or preparing the cashdown on a property. Finally, the retirement fund which should cover your needs after you have retired.",
+        "There is no rule of thumb (although some may suggest there is). Everybody will have different goals, investment preferences and risk tolerances. You need to figure this out by yourself by either education yourself in the type of investments you are interested in or by engaging (and paying for) a financial advisor. You should not be taking advice from others unless it is specifically geared for your goals, investment DNA and risk tolerance. The only advice I would give you is to have a plan (whether you develop it yourself or pay a financial advisor to develop one). Also, don't have all your savings sitting in cash, as long-term you will fall behind the eight ball in real returns (allowing for inflation).",
+        "\"One common rule of thumb: you can probably get 4% or better returns on your investments ('\"\"typical market rate of return is 8%, derate to allow for inflation and off years). Figure out what kind of income you will want in retirement and divide by 0.04 to get the savings you need to accumulate to support that. This doesn't allow for the fact that your needs are also going to increase with inflation; you can make a guess at that and use an inflated needs estimate. Not sophisticated, not precise, but it's a quick and dirty ballpark estimate. And sometimes it's surprisingly close to what a proper model would say.\"",
+        "\"When you invest in a property, you pay money to purchase the property. You didn't have to spend the money on the property though - you could have invested it in the stock market instead, and expected to make a 4% annualized real rate of return or thereabouts. So if you want to know whether something's a \"\"good investment\"\", ask whether your annual net income will be more or less than 4% of the money you put into it, and whether it is more or less risky than the stock market, and try to judge accordingly. Predicting the net income, though, is a can of worms, doubly so when some of your expenses aren't dollar-denominated (e.g. the time you spend dealing with the property personally) and others need to be amortized over an unpredictable period of time (how long will that furnace repair really last?). Moreover your annualized capital gain and rental income is also unpredictable; rent increases in a given area cannot be expected to conform to a predetermined mathematical formula. Ultimately it is impossible to predict in the general case - if it were possible we probably would have skipped that last housing bubble, so no single simple formula exists.\"",
+        "\"Forget the math's specifics for a moment: here's some principles. Additional housing for a renter gives you returns in the form of money. Additional housing for yourself pays its returns in the form of \"\"here is a nice house, live in it\"\". Which do you need more of? If you don't need the money, get a nicer house for yourself. If you need (or want) the money, get a modest house for yourself and either use the other house as a rental property, or invest the proceeds of its sale in the stock market. But under normal circumstances (++) don't expect that buying more house for yourself is a good way to increase how much money you have. It's not. (++ the exception being during situations where land/housing value rises quickly, and when that rise is not part of a housing bubble which later collapses. Generally long-term housing values tend to be relatively stable; the real returns are from the rent, or what economists call imputed rent when you're occupying it yourself.)\"",
+        "\"A house is a funny kind of investment. Normally when you invest, you do it to make money. The return on a house, though, isn't principally real money, it's the imputed rent - money that you would have needed to pay to rent the house. The thing about this imputed rent is that you consume it right away. Getting a bigger house and putting more money into it doesn't save you any money, it's just a way to consume more \"\"house\"\" - so, unlike regular investing, it's not really responsible and doesn't contribute to your financial well-being.\""
+      ],
+      "queries": [
+        {
+          "query_id": "5069",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Guide to save money in all-time life"
+        },
+        {
+          "query_id": "10733",
+          "relevant_indices": [
+            1
+          ],
+          "text": "Long term saving: Shares, Savings Account or Fund"
+        },
+        {
+          "query_id": "8693",
+          "relevant_indices": [
+            2
+          ],
+          "text": "How much money do I need to have saved up for retirement?"
+        },
+        {
+          "query_id": "9639",
+          "relevant_indices": [
+            3
+          ],
+          "text": "Is there a formula to use to analyse whether an investment property is a good investment?"
+        },
+        {
+          "query_id": "2170",
+          "relevant_indices": [
+            4
+          ],
+          "text": "2 houses 450k each or one 800k?"
+        },
+        {
+          "query_id": "4528",
+          "relevant_indices": [
+            5
+          ],
+          "text": "Why do some people say a house \u201cnot an investment\u201d?"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          949
+        ],
+        [
+          950,
+          1663
+        ],
+        [
+          1664,
+          2283
+        ],
+        [
+          2284,
+          3449
+        ],
+        [
+          3450,
+          4429
+        ],
+        [
+          4430,
+          4971
+        ]
+      ],
+      "record_ids": [
+        "489480",
+        "234979",
+        "136862",
+        "268553",
+        "513991",
+        "332846"
+      ],
+      "record_token_lengths": [
+        190,
+        141,
+        134,
+        238,
+        207,
+        120
+      ],
+      "selection_adjacent_similarities": [
+        0.8888174295425415,
+        0.8884772062301636,
+        0.8854968547821045,
+        0.9007037878036499,
+        0.8924371004104614
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_fiqa_000",
+      "text": "You will find lots of rules of thumb but there is no universal truth to how much you should save. There are factors you DO need to consider though: you should start as early as possible to set money aside for retirement. You should then use a retirement calculator to at least get an understanding of the amount you need to set aside each month to achieve the desired retirement income; your default should be not to spend money and only spend money when you must. Leisure, travel and eating out should come last after you have saved up; you should have funds for different terms. For example, my wife and I have an emergency fund for unexpected expenses or losses in income. The rule of thumb here generally is to have 3-6 months of salary saved up. A longer term fund should be created for larger expenses like buying a car or preparing the cashdown on a property. Finally, the retirement fund which should cover your needs after you have retired. There is no rule of thumb (although some may suggest there is). Everybody will have different goals, investment preferences and risk tolerances. You need to figure this out by yourself by either education yourself in the type of investments you are interested in or by engaging (and paying for) a financial advisor. You should not be taking advice from others unless it is specifically geared for your goals, investment DNA and risk tolerance. The only advice I would give you is to have a plan (whether you develop it yourself or pay a financial advisor to develop one). Also, don't have all your savings sitting in cash, as long-term you will fall behind the eight ball in real returns (allowing for inflation). \"One common rule of thumb: you can probably get 4% or better returns on your investments ('\"\"typical market rate of return is 8%, derate to allow for inflation and off years). Figure out what kind of income you will want in retirement and divide by 0.04 to get the savings you need to accumulate to support that. This doesn't allow for the fact that your needs are also going to increase with inflation; you can make a guess at that and use an inflated needs estimate. Not sophisticated, not precise, but it's a quick and dirty ballpark estimate. And sometimes it's surprisingly close to what a proper model would say.\" \"When you invest in a property, you pay money to purchase the property. You didn't have to spend the money on the property though - you could have invested it in the stock market instead, and expected to make a 4% annualized real rate of return or thereabouts. So if you want to know whether something's a \"\"good investment\"\", ask whether your annual net income will be more or less than 4% of the money you put into it, and whether it is more or less risky than the stock market, and try to judge accordingly. Predicting the net income, though, is a can of worms, doubly so when some of your expenses aren't dollar-denominated (e.g. the time you spend dealing with the property personally) and others need to be amortized over an unpredictable period of time (how long will that furnace repair really last?). Moreover your annualized capital gain and rental income is also unpredictable; rent increases in a given area cannot be expected to conform to a predetermined mathematical formula. Ultimately it is impossible to predict in the general case - if it were possible we probably would have skipped that last housing bubble, so no single simple formula exists.\" \"Forget the math's specifics for a moment: here's some principles. Additional housing for a renter gives you returns in the form of money. Additional housing for yourself pays its returns in the form of \"\"here is a nice house, live in it\"\". Which do you need more of? If you don't need the money, get a nicer house for yourself. If you need (or want) the money, get a modest house for yourself and either use the other house as a rental property, or invest the proceeds of its sale in the stock market. But under normal circumstances (++) don't expect that buying more house for yourself is a good way to increase how much money you have. It's not. (++ the exception being during situations where land/housing value rises quickly, and when that rise is not part of a housing bubble which later collapses. Generally long-term housing values tend to be relatively stable; the real returns are from the rent, or what economists call imputed rent when you're occupying it yourself.)\" \"A house is a funny kind of investment. Normally when you invest, you do it to make money. The return on a house, though, isn't principally real money, it's the imputed rent - money that you would have needed to pay to rent the house. The thing about this imputed rent is that you consume it right away. Getting a bigger house and putting more money into it doesn't save you any money, it's just a way to consume more \"\"house\"\" - so, unlike regular investing, it's not really responsible and doesn't contribute to your financial well-being.\""
+    },
+    {
+      "adjacent_similarities": [
+        0.8874082565307617,
+        0.8877045512199402
+      ],
+      "bge_adjacent_similarities": [
+        0.8327471613883972,
+        0.8251686096191406
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 227,
+        "original_words": 227,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "I think you need to go to a local bank and ask. The key thing is paper trail. For any mortgage I've gotten on a new purchase, the bank needs to see where the down payment came from and how it got to the seller. In this case, it can go either way. If the value is truly 100% to the 80% you are looking to finance, and the paper trail is legit, this may work just fine. The issue others seem to have is that simply buying at a 20% discount is not a legit way to finance the 80%. Here, it appears to me that the 20% came from you in installments, via the rent.",
+        "You put 20% down and already owe the 80% or $80k, so you don't have the ability to borrow $100k or even $20k for that matter. As LittleAdv stated, the banks have really tightened their lending criteria. Borrowing out more than 80% carries a high premium if you can get it at all. In your example, you want the property to increase in value by at least 10% to borrow $10K.",
+        "Banks and lenders have become a bit more conservative since the housing crisis. 80% is a typical limit. The reason is to minimize the lender's risk if declining property values would put the borrower upside-down on the loan. http://www.bankrate.com/finance/home-equity/how-much-equity-can-you-cash-out-of-home.aspx"
+      ],
+      "queries": [
+        {
+          "query_id": "5432",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Can my rent to own equity be used as a downpayment?"
+        },
+        {
+          "query_id": "10009",
+          "relevant_indices": [
+            1
+          ],
+          "text": "When can you use existing real estate as collateral to buy more?"
+        },
+        {
+          "query_id": "2488",
+          "relevant_indices": [
+            2
+          ],
+          "text": "Why will the bank only loan us 80% of the value of our fully paid for home?"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          557
+        ],
+        [
+          558,
+          929
+        ],
+        [
+          930,
+          1244
+        ]
+      ],
+      "record_ids": [
+        "451421",
+        "141876",
+        "392970"
+      ],
+      "record_token_lengths": [
+        147,
+        106,
+        71
+      ],
+      "selection_adjacent_similarities": [
+        0.8874082565307617,
+        0.8877045512199402
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_fiqa_001",
+      "text": "I think you need to go to a local bank and ask. The key thing is paper trail. For any mortgage I've gotten on a new purchase, the bank needs to see where the down payment came from and how it got to the seller. In this case, it can go either way. If the value is truly 100% to the 80% you are looking to finance, and the paper trail is legit, this may work just fine. The issue others seem to have is that simply buying at a 20% discount is not a legit way to finance the 80%. Here, it appears to me that the 20% came from you in installments, via the rent. You put 20% down and already owe the 80% or $80k, so you don't have the ability to borrow $100k or even $20k for that matter. As LittleAdv stated, the banks have really tightened their lending criteria. Borrowing out more than 80% carries a high premium if you can get it at all. In your example, you want the property to increase in value by at least 10% to borrow $10K. Banks and lenders have become a bit more conservative since the housing crisis. 80% is a typical limit. The reason is to minimize the lender's risk if declining property values would put the borrower upside-down on the loan. http://www.bankrate.com/finance/home-equity/how-much-equity-can-you-cash-out-of-home.aspx"
+    },
+    {
+      "adjacent_similarities": [
+        0.8488385677337646,
+        0.8609736561775208
+      ],
+      "bge_adjacent_similarities": [
+        0.6821248531341553,
+        0.7485660314559937
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 415,
+        "original_words": 415,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "The request to block the money is made by the Party who sells the product. Based on this request the Bank blocks the funds. Subsequently the Party who sold the product makes a charge against this block. Just to give an easy example; So in the online train booking there are multiple messages sent between the Bank and SNCF. Something has gone wrong. It looks like the message from Bank sending back the Block reference number to SNCF has not reached. So as per Bank there is a Block and as per SNCF there is no block. Keep chasing SNCF to issue a letter so that you can send it to the Bank and get the Block removed. Typically the Blocks by the Bank are for a period of 30 days and if there is no charge against that block it automatically gets reversed.",
+        "\"Having worked in the financial industry, I can say 9:10 times a card is blocked, it is not actually the financial industry, but a credit/credit card monitoring service like \"\"Falcon\"\" for VISA. If you have not added travel notes or similar, they will decline large, our of country purchases as a way to protect you, from what is most likely fraud. Imagine if you were living in Sweden and making regular steady purchases, then all of a sudden, without warning your card was used in Spain. This would look suspicious on paper, even it was obvious to you. This is less to do with your financial institution, and more to do with increased fraud prevention. Call your bank. They will help you.\"",
+        "Most merchants (also in Europe) are reasonable, and typically are willing to work with you. credit card companies ask if you tried to work with the merchant first, so although they do not enforce it, it should be the first try. I recommend to give it a try and contact them first. If it doesn't work, you can always go to the credit card company and have the charge reversed. None of this has any effect on your credit score (except if you do nothing and then don't pay your credit card bill). For the future: when a transaction supposedly 'doesn't go through', have them write this on the receipt and give it to you. Only then pay cash. I am travelling 100+ days a year in Europe, using my US credit cards all the time, and there were never any issues - this is not a common problem."
+      ],
+      "queries": [
+        {
+          "query_id": "5034",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Who performs the blocking on a Visa card?"
+        },
+        {
+          "query_id": "3734",
+          "relevant_indices": [
+            1
+          ],
+          "text": "My bank often blocks my card during purchases - what is the most reliable bank card? (UK)"
+        },
+        {
+          "query_id": "3572",
+          "relevant_indices": [
+            2
+          ],
+          "text": "Dispute credit card transaction with merchant or credit card company?"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          754
+        ],
+        [
+          755,
+          1446
+        ],
+        [
+          1447,
+          2231
+        ]
+      ],
+      "record_ids": [
+        "291793",
+        "51583",
+        "46433"
+      ],
+      "record_token_lengths": [
+        161,
+        150,
+        176
+      ],
+      "selection_adjacent_similarities": [
+        0.8488385677337646,
+        0.8609736561775208
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_fiqa_002",
+      "text": "The request to block the money is made by the Party who sells the product. Based on this request the Bank blocks the funds. Subsequently the Party who sold the product makes a charge against this block. Just to give an easy example; So in the online train booking there are multiple messages sent between the Bank and SNCF. Something has gone wrong. It looks like the message from Bank sending back the Block reference number to SNCF has not reached. So as per Bank there is a Block and as per SNCF there is no block. Keep chasing SNCF to issue a letter so that you can send it to the Bank and get the Block removed. Typically the Blocks by the Bank are for a period of 30 days and if there is no charge against that block it automatically gets reversed. \"Having worked in the financial industry, I can say 9:10 times a card is blocked, it is not actually the financial industry, but a credit/credit card monitoring service like \"\"Falcon\"\" for VISA. If you have not added travel notes or similar, they will decline large, our of country purchases as a way to protect you, from what is most likely fraud. Imagine if you were living in Sweden and making regular steady purchases, then all of a sudden, without warning your card was used in Spain. This would look suspicious on paper, even it was obvious to you. This is less to do with your financial institution, and more to do with increased fraud prevention. Call your bank. They will help you.\" Most merchants (also in Europe) are reasonable, and typically are willing to work with you. credit card companies ask if you tried to work with the merchant first, so although they do not enforce it, it should be the first try. I recommend to give it a try and contact them first. If it doesn't work, you can always go to the credit card company and have the charge reversed. None of this has any effect on your credit score (except if you do nothing and then don't pay your credit card bill). For the future: when a transaction supposedly 'doesn't go through', have them write this on the receipt and give it to you. Only then pay cash. I am travelling 100+ days a year in Europe, using my US credit cards all the time, and there were never any issues - this is not a common problem."
+    },
+    {
+      "adjacent_similarities": [
+        0.9136056900024414,
+        0.9186466932296753
+      ],
+      "bge_adjacent_similarities": [
+        0.8427214026451111,
+        0.8065319657325745
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 459,
+        "original_words": 459,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "You might be confusing two different things. An advantage of investing over a long term is the compounding of returns. Those returns can be interest, dividends, or capital gains. The mix between them depends on what you invest it and how you invest in it. This advantage applies whether your investment is in a taxable brokerage account or in a tax-advantaged 401K or IRA. So, start investing early so that you have longer for this compounding of returns to happen. The second thing is the tax deferral you get from 401(k) or IRAs. If you invest in a ordinary taxable account, then you have to pay taxes on your interest and dividends for the year in which they occur. You also have to pay taxes on any capital gains which you realize during the year. These yearly tax payments are then money that you don't get the benefit of compounding on. With 401(k) and IRAs, you don't have to pay taxes during these intermediate years.",
+        "The advantage of an IRA (or 401k) is you get taxed effectively one time on your income, whereas you get taxed effectively multiple times on some of the money in a taxable account. You have to consider it from the perspective of time value of money -- the concept that an amount of money now is the same value as a greater amount of money in the future. And in fact, if you put your money in an investment, the principal at the start can be considered the same value as the principal + earnings at the end. In both Traditional and Roth IRA, you pay taxes on the entire value of money once (remember that the principal when depositing is the same value as the principal + earnings when withdrawing). The only difference is when (year deposited or year withdrawn), so the main difference between the two is the tax rate when depositing vs. tax rate when withdrawing. I'll give you an example to demonstrate. We will assume you invest $1000 of pre-tax wages, it grows at 5% per year, there's a 25% flat tax now and in the future, you withdraw it after 20 years, and withdrawals are not subject to any penalty.",
+        "You can contribute to a Traditional IRA instead of a Roth. The main difference is a contribution to a Roth is made with after tax money but at retirement you can withdraw the money tax free. With a Traditional IRA your contribution is tax-deductible but at retirement the withdrawal is not tax free. This is why most people prefer a Roth if they can contribute. You can also contribute to your work's 401k plan assuming they have one. And you can always save for retirement in a regular account."
+      ],
+      "queries": [
+        {
+          "query_id": "5923",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Do my 401k/Roth accounts benefit from compounding?"
+        },
+        {
+          "query_id": "9933",
+          "relevant_indices": [
+            1
+          ],
+          "text": "Why invest in IRA while a low-cost index fund is much simpler?"
+        },
+        {
+          "query_id": "9717",
+          "relevant_indices": [
+            2
+          ],
+          "text": "If I make over 120k a year, what are my options for retirement plans?"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          925
+        ],
+        [
+          926,
+          2031
+        ],
+        [
+          2032,
+          2527
+        ]
+      ],
+      "record_ids": [
+        "396097",
+        "419160",
+        "1219"
+      ],
+      "record_token_lengths": [
+        206,
+        246,
+        103
+      ],
+      "selection_adjacent_similarities": [
+        0.9136056900024414,
+        0.9186466932296753
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_fiqa_003",
+      "text": "You might be confusing two different things. An advantage of investing over a long term is the compounding of returns. Those returns can be interest, dividends, or capital gains. The mix between them depends on what you invest it and how you invest in it. This advantage applies whether your investment is in a taxable brokerage account or in a tax-advantaged 401K or IRA. So, start investing early so that you have longer for this compounding of returns to happen. The second thing is the tax deferral you get from 401(k) or IRAs. If you invest in a ordinary taxable account, then you have to pay taxes on your interest and dividends for the year in which they occur. You also have to pay taxes on any capital gains which you realize during the year. These yearly tax payments are then money that you don't get the benefit of compounding on. With 401(k) and IRAs, you don't have to pay taxes during these intermediate years. The advantage of an IRA (or 401k) is you get taxed effectively one time on your income, whereas you get taxed effectively multiple times on some of the money in a taxable account. You have to consider it from the perspective of time value of money -- the concept that an amount of money now is the same value as a greater amount of money in the future. And in fact, if you put your money in an investment, the principal at the start can be considered the same value as the principal + earnings at the end. In both Traditional and Roth IRA, you pay taxes on the entire value of money once (remember that the principal when depositing is the same value as the principal + earnings when withdrawing). The only difference is when (year deposited or year withdrawn), so the main difference between the two is the tax rate when depositing vs. tax rate when withdrawing. I'll give you an example to demonstrate. We will assume you invest $1000 of pre-tax wages, it grows at 5% per year, there's a 25% flat tax now and in the future, you withdraw it after 20 years, and withdrawals are not subject to any penalty. You can contribute to a Traditional IRA instead of a Roth. The main difference is a contribution to a Roth is made with after tax money but at retirement you can withdraw the money tax free. With a Traditional IRA your contribution is tax-deductible but at retirement the withdrawal is not tax free. This is why most people prefer a Roth if they can contribute. You can also contribute to your work's 401k plan assuming they have one. And you can always save for retirement in a regular account."
+    },
+    {
+      "adjacent_similarities": [
+        0.8641843199729919,
+        0.8841607570648193,
+        0.874945878982544,
+        0.8638902902603149
+      ],
+      "bge_adjacent_similarities": [
+        0.7832117080688477,
+        0.8009512424468994,
+        0.8414185047149658,
+        0.793433427810669
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 590,
+        "original_words": 590,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "ocr_record_texts": [
+        "I'm the equivalent of the FED at ROBLOX. I run a virtual economy there worth millions of dollars. Even though we are in the business of printing our own money, we've seen much more stability in our currency than in the USD. It actually appreciates over time. I don't think it would make a good investment though, nor would any of the online virtual currencies that I am aware of.",
+        "\"This is somewhat of a non-answer but I'm not sure you'll ever find a satisfying answer to this question, because the premises on which the question is based on are flawed. Money itself does not \"\"exist physically,\"\" at least not in the same sense that a product you buy does. It simply does not make sense to say that you \"\"physically own money.\"\" You can build a product out of atoms, but you cannot build a money out of atoms. If you could, then you could print your own money. Actually, you can try to print your own money, but nobody would knowingly accept it and thus is it functionally nonequivalent to real money. The paper has no intrinsic value. Its value is derived from the fact that other people perceive it as valuable and nowhere else. Ergo paper money is no different than electronic money. It is for this reason that, if I were you, I would be okay with online Forex trading.\"",
+        "\"With Forex trading - physical currency is not involved. You're playing with the live exchange rates, and it is not designed for purchasing/selling physical currency. Most Forex trading is based on leveraging, thus you're not only buying money that you're not going to physically receive - you're also paying with money that you do not physically have. The \"\"investment\"\" is in fact a speculation, and is akin to gambling, which, if I remember correctly, is strictly forbidden under the Islam rules. That said, the positions you have - are yours, and technically you can demand the physical currency to be delivered to you. No broker will allow online trading on these conditions, though, similarly to the stocks - almost no broker allows using physical certificates for stocks trading anymore.\"",
+        "\"I think you need to define what you mean by \"\"buy currency online using some online forex trading platform\"\" ... In large Fx trades, real money [you mean actual electronic money, as there is not paper that travels these days]... The Fx market is quite wide with all kinds of trades. There are quite a few Fx transactions that are meant for delivery. You have to pay in the currency for full amount and you get the funds electronicall credited to you in other currency [ofcouse you have an account in the other currency or you have an obligation to pay]. This type of transaction is valid in Ismalic Banking. The practise of derivaties based on this or forward contracts on this is not allowed.\"",
+        "\"FX trading platforms are not used for exchanging money, they are used for trading currencies. \"\"I know there are cheaper services like transferwise, charging about 0.5 %, but there is little/no control over the exchange rate, you just get the rate at the time of execution.\"\" With FX trading you don't have control of the exchange rate either, just like the share market, FX markets are determined by supply and demand of one currency over an other. So an individual does not have control over the exchange rate but will just get the rate at the time of the trade being executed.\""
+      ],
+      "queries": [
+        {
+          "query_id": "2248",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Do you know of any online monetary systems?"
+        },
+        {
+          "query_id": "11092",
+          "relevant_indices": [
+            1,
+            2,
+            3
+          ],
+          "text": "Is real (physical) money traded during online trading?"
+        },
+        {
+          "query_id": "975",
+          "relevant_indices": [
+            4
+          ],
+          "text": "Using a FOREX platform to actually change money"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          379
+        ],
+        [
+          380,
+          1273
+        ],
+        [
+          1274,
+          2069
+        ],
+        [
+          2070,
+          2765
+        ],
+        [
+          2766,
+          3347
+        ]
+      ],
+      "record_ids": [
+        "116082",
+        "83638",
+        "374410",
+        "478724",
+        "533613"
+      ],
+      "record_token_lengths": [
+        85,
+        193,
+        153,
+        148,
+        120
+      ],
+      "selection_adjacent_similarities": [
+        0.8641843199729919,
+        0.8841607570648193,
+        0.874945878982544,
+        0.8638902902603149
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_fiqa_004",
+      "text": "I'm the equivalent of the FED at ROBLOX. I run a virtual economy there worth millions of dollars. Even though we are in the business of printing our own money, we've seen much more stability in our currency than in the USD. It actually appreciates over time. I don't think it would make a good investment though, nor would any of the online virtual currencies that I am aware of. \"This is somewhat of a non-answer but I'm not sure you'll ever find a satisfying answer to this question, because the premises on which the question is based on are flawed. Money itself does not \"\"exist physically,\"\" at least not in the same sense that a product you buy does. It simply does not make sense to say that you \"\"physically own money.\"\" You can build a product out of atoms, but you cannot build a money out of atoms. If you could, then you could print your own money. Actually, you can try to print your own money, but nobody would knowingly accept it and thus is it functionally nonequivalent to real money. The paper has no intrinsic value. Its value is derived from the fact that other people perceive it as valuable and nowhere else. Ergo paper money is no different than electronic money. It is for this reason that, if I were you, I would be okay with online Forex trading.\" \"With Forex trading - physical currency is not involved. You're playing with the live exchange rates, and it is not designed for purchasing/selling physical currency. Most Forex trading is based on leveraging, thus you're not only buying money that you're not going to physically receive - you're also paying with money that you do not physically have. The \"\"investment\"\" is in fact a speculation, and is akin to gambling, which, if I remember correctly, is strictly forbidden under the Islam rules. That said, the positions you have - are yours, and technically you can demand the physical currency to be delivered to you. No broker will allow online trading on these conditions, though, similarly to the stocks - almost no broker allows using physical certificates for stocks trading anymore.\" \"I think you need to define what you mean by \"\"buy currency online using some online forex trading platform\"\" ... In large Fx trades, real money [you mean actual electronic money, as there is not paper that travels these days]... The Fx market is quite wide with all kinds of trades. There are quite a few Fx transactions that are meant for delivery. You have to pay in the currency for full amount and you get the funds electronicall credited to you in other currency [ofcouse you have an account in the other currency or you have an obligation to pay]. This type of transaction is valid in Ismalic Banking. The practise of derivaties based on this or forward contracts on this is not allowed.\" \"FX trading platforms are not used for exchanging money, they are used for trading currencies. \"\"I know there are cheaper services like transferwise, charging about 0.5 %, but there is little/no control over the exchange rate, you just get the rate at the time of execution.\"\" With FX trading you don't have control of the exchange rate either, just like the share market, FX markets are determined by supply and demand of one currency over an other. So an individual does not have control over the exchange rate but will just get the rate at the time of the trade being executed.\""
+    }
+  ]
+}

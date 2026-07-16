@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Right Reset, please cite this paper."
+title: "Right Reset: Chunking by Prefix Removal"
+type: software
+authors:
+  - family-names: Vegeto
+    given-names: Mike
+date-released: 2026-07-15
+version: 0.2.0
+repository-code: "https://github.com/ZECTBynmo/right-reset-paper"
+url: "https://github.com/ZECTBynmo/right-reset-paper"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Right Reset: Chunking by Prefix Removal"
+  authors:
+    - family-names: Vegeto
+      given-names: Mike
+  year: 2026

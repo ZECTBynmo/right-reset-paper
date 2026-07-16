@@ -1,0 +1,25 @@
+{
+  "bge_diagnostic_model": "BAAI/bge-base-en-v1.5",
+  "bge_diagnostic_revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+  "calibration_streams": 15,
+  "evaluation_streams": 60,
+  "files": {
+    "calibration_corpus.json": "b573fc9cca94740a357c5dcb9cf445244d343a4a78eb5cdaf65a400be61819f1",
+    "calibration_streams.json": "155c260d6bedcb98359be02713d55ae1c8b12e6a17611116988471fe1a0017fd",
+    "evaluation_corpus.json": "2759e1d644d07b6398ddf1c5e3a8a953537c10d93ce9d9b5799db7866afcdd52",
+    "evaluation_streams.json": "8f417b6e93eefcb9f7299b5836bf4c2e579082199a6e51f52193e56d3c6f0b4a"
+  },
+  "mean_diagnostic_bge_similarity": 0.7806440119008372,
+  "mean_selection_e5_similarity": 0.8681603264539761,
+  "packing_model": "intfloat/e5-base-v2",
+  "packing_revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+  "protocol_sha256": "64b967558055837c42004a3150c34d0f64495a45e808cd5a2ffbc5a3be48f9a5",
+  "record_audit": {
+    "calibration_occurrences": 65,
+    "calibration_unique": 65,
+    "cross_phase_overlap": 0,
+    "evaluation_occurrences": 276,
+    "evaluation_unique": 276,
+    "passed": true
+  }
+}

@@ -1,0 +1,1101 @@
+{
+  "environment": {
+    "device": "mps",
+    "dtype": "float16",
+    "platform": "macOS-14.1-arm64-arm-64bit",
+    "processor": "arm",
+    "python": "3.11.15",
+    "torch": "2.13.0"
+  },
+  "inputs": {
+    "calibration_sha256": "0a4e20536cfa78750a34a05148ad0ff48c7432019e531c7b84165897ebe75d4a",
+    "corpus_sha256": "7c9900820686a8ce7b7efb64702d92746e4d75296dce7a8226d23d44b65a5ba9",
+    "cut_penalty": 0.95,
+    "warmup_corpus_sha256": "72055f9786e37e505c14d0cc0ae02e8d0f592b1958f392fdce7bf222a4165d29"
+  },
+  "protocol": {
+    "frozen_at": "2026-07-14",
+    "model": {
+      "device": "Apple MPS",
+      "dtype": "float16",
+      "layer": 27,
+      "name": "Qwen/Qwen3-4B-Base",
+      "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539"
+    },
+    "protocol": "qwen3_application_runtime_v1",
+    "purpose": "Measure the wall-clock cost of the actual RR scorer used in the primary flattened-record application, rather than extrapolating from the Qwen2.5 efficiency study.",
+    "reporting_policy": "Report the frozen measurement without excluding slow streams or subtracting serialization-independent overhead after inspection.",
+    "status": "Frozen before collecting Qwen3-4B application timing measurements.",
+    "timing": {
+      "memory": "Report maximum observed MPS driver allocation and process maximum RSS; these are implementation and hardware specific.",
+      "model_load": "Reported separately and excluded from warm-scorer throughput.",
+      "phases": [
+        "tokenization_and_candidates",
+        "full_context_hidden_states",
+        "reset_scoring",
+        "dynamic_program"
+      ],
+      "primary_reports": [
+        "source_tokens_per_second",
+        "candidates_per_second",
+        "seconds_per_million_source_tokens",
+        "median_stream_seconds"
+      ],
+      "synchronization": "Synchronize MPS before and after every timed accelerator phase."
+    },
+    "workload": {
+      "candidate_policy": "Sentence-ending word boundaries plus the nearest word boundary to each 8-token grid anchor, requiring a complete 24-token right window.",
+      "corpus": "All 60 held-out streams from the primary 180-DPI OCR flattened-record condition.",
+      "repetitions": "One full pass over all 60 streams; per-stream timings expose workload variation.",
+      "rr": "24-token reset window, skip first token, preserved absolute positions, reset batch size 8.",
+      "segmentation": "The calibrated primary-condition RR penalty and the deployed 48--384 open-count dynamic program.",
+      "warmup": "One complete primary calibration stream, excluded from every reported timing."
+    }
+  },
+  "protocol_sha256": "d95da283918b99a3ee98ab0afa12dd05bafd6bbfb76b445e74acdc9cef843dd4",
+  "streams": [
+    {
+      "candidates": 185,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.001321416988503188,
+      "full_context_hidden_states_seconds": 1.4212534159887582,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10552606720,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 7,
+      "reset_scoring_seconds": 5.598952167027164,
+      "stream_id": "evaluation_scifact_000",
+      "tokenization_and_candidates_seconds": 0.00811158400028944,
+      "tokens": 1241,
+      "warm_scorer_seconds": 7.029638584004715
+    },
+    {
+      "candidates": 86,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0003755830111913383,
+      "full_context_hidden_states_seconds": 0.7046508750063367,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10556817408,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.6100798749830574,
+      "stream_id": "evaluation_scifact_001",
+      "tokenization_and_candidates_seconds": 0.0026636249967850745,
+      "tokens": 607,
+      "warm_scorer_seconds": 3.3177699579973705
+    },
+    {
+      "candidates": 83,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0003743330016732216,
+      "full_context_hidden_states_seconds": 0.6387471670168452,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10556850176,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.510661333973985,
+      "stream_id": "evaluation_scifact_002",
+      "tokenization_and_candidates_seconds": 0.0028512919670902193,
+      "tokens": 575,
+      "warm_scorer_seconds": 3.152634125959594
+    },
+    {
+      "candidates": 167,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0013365410268306732,
+      "full_context_hidden_states_seconds": 1.2612622079905123,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10554769408,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 6,
+      "reset_scoring_seconds": 5.01750549999997,
+      "stream_id": "evaluation_scifact_003",
+      "tokenization_and_candidates_seconds": 0.007447584008332342,
+      "tokens": 1109,
+      "warm_scorer_seconds": 6.2875518330256455
+    },
+    {
+      "candidates": 192,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.001389874960295856,
+      "full_context_hidden_states_seconds": 1.404559166985564,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10554785792,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 5,
+      "reset_scoring_seconds": 5.716628333029803,
+      "stream_id": "evaluation_scifact_004",
+      "tokenization_and_candidates_seconds": 0.009608415944967419,
+      "tokens": 1262,
+      "warm_scorer_seconds": 7.13218579092063
+    },
+    {
+      "candidates": 160,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0009915839764289558,
+      "full_context_hidden_states_seconds": 1.1867411250132136,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10605133824,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 5,
+      "reset_scoring_seconds": 4.763738957990427,
+      "stream_id": "evaluation_scifact_005",
+      "tokenization_and_candidates_seconds": 0.006878624961245805,
+      "tokens": 1059,
+      "warm_scorer_seconds": 5.958350291941315
+    },
+    {
+      "candidates": 155,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0010372079559601843,
+      "full_context_hidden_states_seconds": 1.173670249991119,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10605166592,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 4.643187334004324,
+      "stream_id": "evaluation_scifact_006",
+      "tokenization_and_candidates_seconds": 0.00557866704184562,
+      "tokens": 1027,
+      "warm_scorer_seconds": 5.823473458993249
+    },
+    {
+      "candidates": 82,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0003497090074233711,
+      "full_context_hidden_states_seconds": 0.6297861670027487,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10561142784,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.4871772920014337,
+      "stream_id": "evaluation_scifact_007",
+      "tokenization_and_candidates_seconds": 0.002978083968628198,
+      "tokens": 528,
+      "warm_scorer_seconds": 3.120291251980234
+    },
+    {
+      "candidates": 133,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.000743041979148984,
+      "full_context_hidden_states_seconds": 1.0425985000329092,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10605215744,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 3.999197707977146,
+      "stream_id": "evaluation_scifact_008",
+      "tokenization_and_candidates_seconds": 0.005067542020697147,
+      "tokens": 919,
+      "warm_scorer_seconds": 5.047606792009901
+    },
+    {
+      "candidates": 125,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.00076374999480322,
+      "full_context_hidden_states_seconds": 0.9618722079903819,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10611523584,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 3.7293777499580756,
+      "stream_id": "evaluation_scifact_009",
+      "tokenization_and_candidates_seconds": 0.004639499995391816,
+      "tokens": 862,
+      "warm_scorer_seconds": 4.6966532079386525
+    },
+    {
+      "candidates": 119,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0006285419804044068,
+      "full_context_hidden_states_seconds": 0.955162541999016,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10561224704,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 3.565784083039034,
+      "stream_id": "evaluation_scifact_010",
+      "tokenization_and_candidates_seconds": 0.0037929590325802565,
+      "tokens": 843,
+      "warm_scorer_seconds": 4.525368126051035
+    },
+    {
+      "candidates": 90,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.00042275001760572195,
+      "full_context_hidden_states_seconds": 0.7136045410297811,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10561241088,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 2.701233542000409,
+      "stream_id": "evaluation_scifact_011",
+      "tokenization_and_candidates_seconds": 0.0030011250055395067,
+      "tokens": 630,
+      "warm_scorer_seconds": 3.4182619580533355
+    },
+    {
+      "candidates": 137,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0007943750242702663,
+      "full_context_hidden_states_seconds": 1.0514976249542087,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10605297664,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 5,
+      "reset_scoring_seconds": 4.112235874985345,
+      "stream_id": "evaluation_scifact_012",
+      "tokenization_and_candidates_seconds": 0.00494383298791945,
+      "tokens": 956,
+      "warm_scorer_seconds": 5.169471707951743
+    },
+    {
+      "candidates": 191,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0013614999479614198,
+      "full_context_hidden_states_seconds": 1.4107580840354785,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10554982400,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 8,
+      "reset_scoring_seconds": 5.713192416005768,
+      "stream_id": "evaluation_scifact_013",
+      "tokenization_and_candidates_seconds": 0.008151041984092444,
+      "tokens": 1272,
+      "warm_scorer_seconds": 7.1334630419733
+    },
+    {
+      "candidates": 66,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.00027054199017584324,
+      "full_context_hidden_states_seconds": 0.5746420829673298,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10567581696,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 1.9956529579940252,
+      "stream_id": "evaluation_scifact_014",
+      "tokenization_and_candidates_seconds": 0.002793332969304174,
+      "tokens": 504,
+      "warm_scorer_seconds": 2.573358915920835
+    },
+    {
+      "candidates": 83,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.00037458300357684493,
+      "full_context_hidden_states_seconds": 0.635862042021472,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10569695232,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.5194968330324627,
+      "stream_id": "evaluation_scifact_015",
+      "tokenization_and_candidates_seconds": 0.0029756660223938525,
+      "tokens": 565,
+      "warm_scorer_seconds": 3.1587091240799055
+    },
+    {
+      "candidates": 203,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0014139579725451767,
+      "full_context_hidden_states_seconds": 1.5425685829832219,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10563420160,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 6,
+      "reset_scoring_seconds": 6.103714291995857,
+      "stream_id": "evaluation_scifact_016",
+      "tokenization_and_candidates_seconds": 0.009362250042613596,
+      "tokens": 1368,
+      "warm_scorer_seconds": 7.6570590829942375
+    },
+    {
+      "candidates": 179,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0011697500012814999,
+      "full_context_hidden_states_seconds": 1.4030769999953918,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10563436544,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 6,
+      "reset_scoring_seconds": 5.403078207978979,
+      "stream_id": "evaluation_scifact_017",
+      "tokenization_and_candidates_seconds": 0.007839290949050337,
+      "tokens": 1229,
+      "warm_scorer_seconds": 6.815164248924702
+    },
+    {
+      "candidates": 175,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.0011605839827097952,
+      "full_context_hidden_states_seconds": 1.3403791669989005,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10563452928,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 6,
+      "reset_scoring_seconds": 5.264454209012911,
+      "stream_id": "evaluation_scifact_018",
+      "tokenization_and_candidates_seconds": 0.007131333986762911,
+      "tokens": 1192,
+      "warm_scorer_seconds": 6.613125293981284
+    },
+    {
+      "candidates": 184,
+      "domain": "scifact",
+      "dynamic_program_seconds": 0.001262917008716613,
+      "full_context_hidden_states_seconds": 1.3936162499594502,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10563469312,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 7,
+      "reset_scoring_seconds": 5.4763189170043916,
+      "stream_id": "evaluation_scifact_019",
+      "tokenization_and_candidates_seconds": 0.007404709002003074,
+      "tokens": 1217,
+      "warm_scorer_seconds": 6.8786027929745615
+    },
+    {
+      "candidates": 82,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.00035445799585431814,
+      "full_context_hidden_states_seconds": 0.631047209026292,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10569777152,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.4680544160073623,
+      "stream_id": "evaluation_nfcorpus_000",
+      "tokenization_and_candidates_seconds": 0.0027680829516611993,
+      "tokens": 519,
+      "warm_scorer_seconds": 3.10222416598117
+    },
+    {
+      "candidates": 106,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0006012090016156435,
+      "full_context_hidden_states_seconds": 0.7711303749820217,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10569793536,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 3.182564665970858,
+      "stream_id": "evaluation_nfcorpus_001",
+      "tokenization_and_candidates_seconds": 0.0034942920319736004,
+      "tokens": 692,
+      "warm_scorer_seconds": 3.957790541986469
+    },
+    {
+      "candidates": 169,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0011584999738261104,
+      "full_context_hidden_states_seconds": 1.2453579580178484,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10563518464,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 5.075968625023961,
+      "stream_id": "evaluation_nfcorpus_002",
+      "tokenization_and_candidates_seconds": 0.007840041012968868,
+      "tokens": 1102,
+      "warm_scorer_seconds": 6.3303251240286045
+    },
+    {
+      "candidates": 101,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.00048758299089968204,
+      "full_context_hidden_states_seconds": 0.7653382919961587,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10569826304,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 5,
+      "reset_scoring_seconds": 3.020232540962752,
+      "stream_id": "evaluation_nfcorpus_003",
+      "tokenization_and_candidates_seconds": 0.003974041028413922,
+      "tokens": 671,
+      "warm_scorer_seconds": 3.790032456978224
+    },
+    {
+      "candidates": 142,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0008452500333078206,
+      "full_context_hidden_states_seconds": 1.1053380829980597,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10613882880,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 6,
+      "reset_scoring_seconds": 4.273355666955467,
+      "stream_id": "evaluation_nfcorpus_004",
+      "tokenization_and_candidates_seconds": 0.005279749981127679,
+      "tokens": 974,
+      "warm_scorer_seconds": 5.3848187499679625
+    },
+    {
+      "candidates": 128,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0007252080249600112,
+      "full_context_hidden_states_seconds": 0.9476869170321152,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10620174336,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 7,
+      "reset_scoring_seconds": 3.8024684169795364,
+      "stream_id": "evaluation_nfcorpus_005",
+      "tokenization_and_candidates_seconds": 0.004889792005997151,
+      "tokens": 862,
+      "warm_scorer_seconds": 4.755770334042609
+    },
+    {
+      "candidates": 71,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.00028899998869746923,
+      "full_context_hidden_states_seconds": 0.5738897499977611,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10569859072,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 2,
+      "reset_scoring_seconds": 2.134741500020027,
+      "stream_id": "evaluation_nfcorpus_006",
+      "tokenization_and_candidates_seconds": 0.0023881670203991234,
+      "tokens": 482,
+      "warm_scorer_seconds": 2.711308417026885
+    },
+    {
+      "candidates": 129,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0007531250012107193,
+      "full_context_hidden_states_seconds": 1.031852375017479,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10620223488,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 5,
+      "reset_scoring_seconds": 3.86424366600113,
+      "stream_id": "evaluation_nfcorpus_007",
+      "tokenization_and_candidates_seconds": 0.004818207991775125,
+      "tokens": 908,
+      "warm_scorer_seconds": 4.901667374011595
+    },
+    {
+      "candidates": 195,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0013547910493798554,
+      "full_context_hidden_states_seconds": 1.4062491250224411,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10563616768,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 7,
+      "reset_scoring_seconds": 5.900844583986327,
+      "stream_id": "evaluation_nfcorpus_008",
+      "tokenization_and_candidates_seconds": 0.00885929202195257,
+      "tokens": 1273,
+      "warm_scorer_seconds": 7.317307792080101
+    },
+    {
+      "candidates": 139,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0008290000259876251,
+      "full_context_hidden_states_seconds": 1.033849833009299,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10614095872,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 6,
+      "reset_scoring_seconds": 4.185882917023264,
+      "stream_id": "evaluation_nfcorpus_009",
+      "tokenization_and_candidates_seconds": 0.005211458948906511,
+      "tokens": 904,
+      "warm_scorer_seconds": 5.225773209007457
+    },
+    {
+      "candidates": 118,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0006353750359266996,
+      "full_context_hidden_states_seconds": 0.8489512910018675,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10570088448,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 3.539162875036709,
+      "stream_id": "evaluation_nfcorpus_010",
+      "tokenization_and_candidates_seconds": 0.0045679170289076865,
+      "tokens": 767,
+      "warm_scorer_seconds": 4.393317458103411
+    },
+    {
+      "candidates": 149,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0008985410095192492,
+      "full_context_hidden_states_seconds": 1.049562749976758,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10614145024,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 5,
+      "reset_scoring_seconds": 4.44319458300015,
+      "stream_id": "evaluation_nfcorpus_011",
+      "tokenization_and_candidates_seconds": 0.005804874992463738,
+      "tokens": 960,
+      "warm_scorer_seconds": 5.4994607489788905
+    },
+    {
+      "candidates": 141,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0008396669873036444,
+      "full_context_hidden_states_seconds": 1.1113286670297384,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10614161408,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 6,
+      "reset_scoring_seconds": 4.22512270900188,
+      "stream_id": "evaluation_nfcorpus_012",
+      "tokenization_and_candidates_seconds": 0.005259290977846831,
+      "tokens": 998,
+      "warm_scorer_seconds": 5.342550333996769
+    },
+    {
+      "candidates": 90,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.00043708301382139325,
+      "full_context_hidden_states_seconds": 0.7084162079845555,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10570137600,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.7080287499702536,
+      "stream_id": "evaluation_nfcorpus_013",
+      "tokenization_and_candidates_seconds": 0.003832707996480167,
+      "tokens": 606,
+      "warm_scorer_seconds": 3.4207147489651106
+    },
+    {
+      "candidates": 133,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0008398339850828052,
+      "full_context_hidden_states_seconds": 1.0345163749880157,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10620485632,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 6,
+      "reset_scoring_seconds": 3.9643919590162113,
+      "stream_id": "evaluation_nfcorpus_014",
+      "tokenization_and_candidates_seconds": 0.004578166001010686,
+      "tokens": 897,
+      "warm_scorer_seconds": 5.004326333990321
+    },
+    {
+      "candidates": 122,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0006987499655224383,
+      "full_context_hidden_states_seconds": 0.9092462919652462,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10563878912,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 5,
+      "reset_scoring_seconds": 3.6519476670073345,
+      "stream_id": "evaluation_nfcorpus_015",
+      "tokenization_and_candidates_seconds": 0.00431074999505654,
+      "tokens": 811,
+      "warm_scorer_seconds": 4.56620345893316
+    },
+    {
+      "candidates": 71,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.00028208299772813916,
+      "full_context_hidden_states_seconds": 0.5813189169857651,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10568089600,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.1340455830213614,
+      "stream_id": "evaluation_nfcorpus_016",
+      "tokenization_and_candidates_seconds": 0.0023866250412538648,
+      "tokens": 511,
+      "warm_scorer_seconds": 2.7180332080461085
+    },
+    {
+      "candidates": 79,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0003689999575726688,
+      "full_context_hidden_states_seconds": 0.6418332920293324,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10570219520,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.3765820410335436,
+      "stream_id": "evaluation_nfcorpus_017",
+      "tokenization_and_candidates_seconds": 0.002311666961759329,
+      "tokens": 551,
+      "warm_scorer_seconds": 3.021095999982208
+    },
+    {
+      "candidates": 143,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0008691669791005552,
+      "full_context_hidden_states_seconds": 1.0508512500091456,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10614276096,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 6,
+      "reset_scoring_seconds": 4.275359167018905,
+      "stream_id": "evaluation_nfcorpus_018",
+      "tokenization_and_candidates_seconds": 0.005460917018353939,
+      "tokens": 958,
+      "warm_scorer_seconds": 5.332540501025505
+    },
+    {
+      "candidates": 152,
+      "domain": "nfcorpus",
+      "dynamic_program_seconds": 0.0009270000155083835,
+      "full_context_hidden_states_seconds": 1.1150847090175375,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10614292480,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 5,
+      "reset_scoring_seconds": 4.54106579197105,
+      "stream_id": "evaluation_nfcorpus_019",
+      "tokenization_and_candidates_seconds": 0.005903790995944291,
+      "tokens": 1021,
+      "warm_scorer_seconds": 5.66298129200004
+    },
+    {
+      "candidates": 63,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.00023066700669005513,
+      "full_context_hidden_states_seconds": 0.505296042014379,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10568187904,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 2,
+      "reset_scoring_seconds": 1.908722750027664,
+      "stream_id": "evaluation_fiqa_000",
+      "tokenization_and_candidates_seconds": 0.002139582997187972,
+      "tokens": 411,
+      "warm_scorer_seconds": 2.416389042045921
+    },
+    {
+      "candidates": 85,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.00039245898369699717,
+      "full_context_hidden_states_seconds": 0.6384624589700252,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10570317824,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 2.550741749990266,
+      "stream_id": "evaluation_fiqa_001",
+      "tokenization_and_candidates_seconds": 0.003035500005353242,
+      "tokens": 561,
+      "warm_scorer_seconds": 3.1926321679493412
+    },
+    {
+      "candidates": 107,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0005381249939091504,
+      "full_context_hidden_states_seconds": 0.8380764169851318,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10570350592,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 3.238182917004451,
+      "stream_id": "evaluation_fiqa_002",
+      "tokenization_and_candidates_seconds": 0.0034976250026375055,
+      "tokens": 724,
+      "warm_scorer_seconds": 4.08029508398613
+    },
+    {
+      "candidates": 118,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0006399169797077775,
+      "full_context_hidden_states_seconds": 0.8441910000401549,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10570366976,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 3.5657610410125926,
+      "stream_id": "evaluation_fiqa_003",
+      "tokenization_and_candidates_seconds": 0.0045765829854644835,
+      "tokens": 732,
+      "warm_scorer_seconds": 4.41516854101792
+    },
+    {
+      "candidates": 91,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.00043287500739097595,
+      "full_context_hidden_states_seconds": 0.6385646669659764,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10570399744,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.77135370898759,
+      "stream_id": "evaluation_fiqa_004",
+      "tokenization_and_candidates_seconds": 0.0029170000343583524,
+      "tokens": 576,
+      "warm_scorer_seconds": 3.4132682509953156
+    },
+    {
+      "candidates": 160,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0010657500242814422,
+      "full_context_hidden_states_seconds": 1.1072582500055432,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10614456320,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 5,
+      "reset_scoring_seconds": 4.764524083992001,
+      "stream_id": "evaluation_fiqa_005",
+      "tokenization_and_candidates_seconds": 0.007087542035151273,
+      "tokens": 972,
+      "warm_scorer_seconds": 5.879935626056977
+    },
+    {
+      "candidates": 130,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0008645420311950147,
+      "full_context_hidden_states_seconds": 0.9759987079887651,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10620764160,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 3.9153307499946095,
+      "stream_id": "evaluation_fiqa_006",
+      "tokenization_and_candidates_seconds": 0.005113249993883073,
+      "tokens": 886,
+      "warm_scorer_seconds": 4.897307250008453
+    },
+    {
+      "candidates": 86,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.00038654200034216046,
+      "full_context_hidden_states_seconds": 0.634082542033866,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10570448896,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.5958296669996344,
+      "stream_id": "evaluation_fiqa_007",
+      "tokenization_and_candidates_seconds": 0.003246125008445233,
+      "tokens": 530,
+      "warm_scorer_seconds": 3.233544876042288
+    },
+    {
+      "candidates": 194,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.001642625022213906,
+      "full_context_hidden_states_seconds": 1.2556418330059387,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10564190208,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 5,
+      "reset_scoring_seconds": 5.825409958022647,
+      "stream_id": "evaluation_fiqa_008",
+      "tokenization_and_candidates_seconds": 0.009452458005398512,
+      "tokens": 1119,
+      "warm_scorer_seconds": 7.092146874056198
+    },
+    {
+      "candidates": 169,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0011264999629929662,
+      "full_context_hidden_states_seconds": 1.179877958027646,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10564206592,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 6,
+      "reset_scoring_seconds": 5.0908534580376,
+      "stream_id": "evaluation_fiqa_009",
+      "tokenization_and_candidates_seconds": 0.006684207997750491,
+      "tokens": 1046,
+      "warm_scorer_seconds": 6.278542124025989
+    },
+    {
+      "candidates": 120,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.000696083006914705,
+      "full_context_hidden_states_seconds": 0.8416437919950113,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10570514432,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 3.576017999963369,
+      "stream_id": "evaluation_fiqa_010",
+      "tokenization_and_candidates_seconds": 0.004349707975052297,
+      "tokens": 750,
+      "warm_scorer_seconds": 4.4227075829403475
+    },
+    {
+      "candidates": 98,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.00048583297757431865,
+      "full_context_hidden_states_seconds": 0.7035228330059908,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10570530816,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.9600157919921912,
+      "stream_id": "evaluation_fiqa_011",
+      "tokenization_and_candidates_seconds": 0.003521125006955117,
+      "tokens": 577,
+      "warm_scorer_seconds": 3.6675455829827115
+    },
+    {
+      "candidates": 98,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0005016669747419655,
+      "full_context_hidden_states_seconds": 0.713627582998015,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10570547200,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 3,
+      "reset_scoring_seconds": 2.9562279579695314,
+      "stream_id": "evaluation_fiqa_012",
+      "tokenization_and_candidates_seconds": 0.003401916997972876,
+      "tokens": 626,
+      "warm_scorer_seconds": 3.6737591249402612
+    },
+    {
+      "candidates": 155,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0009682499803602695,
+      "full_context_hidden_states_seconds": 1.0317351249977946,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10614587392,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 5,
+      "reset_scoring_seconds": 4.6690284999785945,
+      "stream_id": "evaluation_fiqa_013",
+      "tokenization_and_candidates_seconds": 0.006299417000263929,
+      "tokens": 960,
+      "warm_scorer_seconds": 5.708031291957013
+    },
+    {
+      "candidates": 58,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0001936669577844441,
+      "full_context_hidden_states_seconds": 0.4530579580459744,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10566385664,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 2,
+      "reset_scoring_seconds": 1.7618158329860307,
+      "stream_id": "evaluation_fiqa_014",
+      "tokenization_and_candidates_seconds": 0.0017578330007381737,
+      "tokens": 383,
+      "warm_scorer_seconds": 2.2168252909905277
+    },
+    {
+      "candidates": 164,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0011258329614065588,
+      "full_context_hidden_states_seconds": 1.1126833750167862,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10616733696,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 4.940349958953448,
+      "stream_id": "evaluation_fiqa_015",
+      "tokenization_and_candidates_seconds": 0.00713245797669515,
+      "tokens": 1001,
+      "warm_scorer_seconds": 6.0612916249083355
+    },
+    {
+      "candidates": 131,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0007825830252841115,
+      "full_context_hidden_states_seconds": 0.9666004580212757,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10572709888,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 3.952111667022109,
+      "stream_id": "evaluation_fiqa_016",
+      "tokenization_and_candidates_seconds": 0.005069207982160151,
+      "tokens": 850,
+      "warm_scorer_seconds": 4.924563916050829
+    },
+    {
+      "candidates": 145,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0008803749806247652,
+      "full_context_hidden_states_seconds": 1.0428303339867853,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10616766464,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 4.365238624974154,
+      "stream_id": "evaluation_fiqa_017",
+      "tokenization_and_candidates_seconds": 0.0062814580160193145,
+      "tokens": 920,
+      "warm_scorer_seconds": 5.415230791957583
+    },
+    {
+      "candidates": 154,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0009731670143082738,
+      "full_context_hidden_states_seconds": 1.1184322080225684,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10616782848,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 6,
+      "reset_scoring_seconds": 4.625087832973804,
+      "stream_id": "evaluation_fiqa_018",
+      "tokenization_and_candidates_seconds": 0.00638462498318404,
+      "tokens": 982,
+      "warm_scorer_seconds": 5.750877832993865
+    },
+    {
+      "candidates": 120,
+      "domain": "fiqa",
+      "dynamic_program_seconds": 0.0006590830162167549,
+      "full_context_hidden_states_seconds": 0.9001107499934733,
+      "memory": {
+        "current_bytes": 8044936704,
+        "driver_bytes": 10566467584,
+        "process_max_rss_bytes": 16635297792
+      },
+      "predicted_chunks": 4,
+      "reset_scoring_seconds": 3.57636750000529,
+      "stream_id": "evaluation_fiqa_019",
+      "tokenization_and_candidates_seconds": 0.004006665956694633,
+      "tokens": 780,
+      "warm_scorer_seconds": 4.481143998971675
+    }
+  ],
+  "summary": {
+    "candidate_density_per_source_token": 0.15154079263253178,
+    "candidates": 7701,
+    "candidates_per_second": 26.631560111469376,
+    "max_observed_driver_bytes": 10620764160,
+    "measured_warm_scorer_seconds": 289.1681887116865,
+    "median_stream_seconds": 4.899487312010024,
+    "model_load_seconds": 5.6688178749755025,
+    "p10_stream_seconds": 3.0292088165821043,
+    "p90_stream_seconds": 7.0145350049017,
+    "phase_seconds": {
+      "dynamic_program_seconds": 0.046323709771968424,
+      "full_context_hidden_states_seconds": 57.51085296017118,
+      "reset_scoring_seconds": 231.30789745989023,
+      "tokenization_and_candidates_seconds": 0.3031145818531513
+    },
+    "process_max_rss_bytes": 16635297792,
+    "seconds_per_million_source_tokens": 5690.270941628686,
+    "source_tokens": 50818,
+    "source_tokens_per_second": 175.7385562582328,
+    "streams": 60,
+    "workload_wall_seconds": 289.1954607089865
+  }
+}

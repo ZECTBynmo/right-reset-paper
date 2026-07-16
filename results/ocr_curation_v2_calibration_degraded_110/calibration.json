@@ -1,0 +1,15 @@
+{
+  "condition": "degraded_110dpi",
+  "penalties": {
+    "embedding_boundary": 0.95,
+    "fixed_192": 0.0,
+    "observed_token_lr": 0.925,
+    "oracle_records": 0.0,
+    "passive_surprisal": 0.975,
+    "random_seeded": 0.95,
+    "right_reset": 0.9,
+    "sentence_192": 0.0
+  },
+  "protocol_sha256": "6130549f924125333e3ec0a137b6afd6c5df921361dd81f9743b17279d2072c4",
+  "streams": 15
+}

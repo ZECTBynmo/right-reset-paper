@@ -1,0 +1,108 @@
+{
+  "clean_unit_yield_90": {
+    "baseline": "embedding_boundary",
+    "baseline_method_means": {
+      "attention_isolation": 0.10111111111111111,
+      "embedding_boundary": 0.26916666666666667,
+      "fixed_192": 0.1761111111111111,
+      "local_hidden_distance": 0.16805555555555557,
+      "passive_surprisal": 0.14944444444444444,
+      "residual_jump": 0.15527777777777776,
+      "sentence_192": 0.14388888888888887
+    },
+    "bins": [
+      {
+        "baseline": "embedding_boundary",
+        "bin": 1,
+        "ci_high": 0.18666666666666668,
+        "ci_low": -0.11166666666666669,
+        "delta_mean": 0.041666666666666664,
+        "metric": "clean_unit_yield_90",
+        "similarity_max": 0.7658425271511078,
+        "similarity_mean": 0.741996121754249,
+        "similarity_min": 0.681914746761322,
+        "streams": 20
+      },
+      {
+        "baseline": "embedding_boundary",
+        "bin": 2,
+        "ci_high": 0.42668749999999966,
+        "ci_low": 0.16831250000000003,
+        "delta_mean": 0.30083333333333334,
+        "metric": "clean_unit_yield_90",
+        "similarity_max": 0.8106169700622559,
+        "similarity_mean": 0.7953486241896947,
+        "similarity_min": 0.7658775448799133,
+        "streams": 20
+      },
+      {
+        "baseline": "embedding_boundary",
+        "bin": 3,
+        "ci_high": 0.42416666666666664,
+        "ci_low": 0.2033125,
+        "delta_mean": 0.31,
+        "metric": "clean_unit_yield_90",
+        "similarity_max": 0.8805718570947647,
+        "similarity_mean": 0.8335253115495046,
+        "similarity_min": 0.8117581963539123,
+        "streams": 20
+      }
+    ],
+    "domain_fixed_effect_slope": 3.369234828405801,
+    "slope_ci_high": 6.711803329347104,
+    "slope_ci_low": 0.3714403298887974
+  },
+  "partition_f1": {
+    "baseline": "embedding_boundary",
+    "baseline_method_means": {
+      "attention_isolation": 0.7784618955069366,
+      "embedding_boundary": 0.8293293534520491,
+      "fixed_192": 0.788260656080488,
+      "local_hidden_distance": 0.7847042839366902,
+      "passive_surprisal": 0.7977015202053007,
+      "residual_jump": 0.7917065737324052,
+      "sentence_192": 0.7989917364132866
+    },
+    "bins": [
+      {
+        "baseline": "embedding_boundary",
+        "bin": 1,
+        "ci_high": 0.04325105145122111,
+        "ci_low": -0.003724720757869163,
+        "delta_mean": 0.02039542738227289,
+        "metric": "partition_f1",
+        "similarity_max": 0.7658425271511078,
+        "similarity_mean": 0.741996121754249,
+        "similarity_min": 0.681914746761322,
+        "streams": 20
+      },
+      {
+        "baseline": "embedding_boundary",
+        "bin": 2,
+        "ci_high": 0.11596120452748059,
+        "ci_low": 0.059817060432829555,
+        "delta_mean": 0.08859682000010125,
+        "metric": "partition_f1",
+        "similarity_max": 0.8106169700622559,
+        "similarity_mean": 0.7953486241896947,
+        "similarity_min": 0.7658775448799133,
+        "streams": 20
+      },
+      {
+        "baseline": "embedding_boundary",
+        "bin": 3,
+        "ci_high": 0.12565958069443064,
+        "ci_low": 0.06775767961395443,
+        "delta_mean": 0.09713781609671375,
+        "metric": "partition_f1",
+        "similarity_max": 0.8805718570947647,
+        "similarity_mean": 0.8335253115495046,
+        "similarity_min": 0.8117581963539123,
+        "streams": 20
+      }
+    ],
+    "domain_fixed_effect_slope": 0.6531961010066367,
+    "slope_ci_high": 1.1272326034357023,
+    "slope_ci_low": 0.1246556976494503
+  }
+}

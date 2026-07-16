@@ -1,0 +1,481 @@
+{
+  "assessment": {
+    "best_comparator": "output_nll_invariance",
+    "best_comparator_value": 0.3249913913324011,
+    "fraction_of_oracle_margin": 0.8008298837596955,
+    "output_kl_oracle_upper_bound": 0.5177464067848813,
+    "paired_delta": 0.08963540343013537,
+    "passes_frozen_criteria": true,
+    "positive_margin_sources": 9,
+    "primary_metric": "mean per-document native output-KL atom separation margin",
+    "required_positive_sources": 8,
+    "right_reset": 0.4146267947625365,
+    "right_reset_ci": [
+      0.3817649131823342,
+      0.450437258545469
+    ],
+    "right_reset_nll_ci": [
+      0.32158958531029425,
+      0.48271272666223775
+    ],
+    "right_reset_nll_margin": 0.4010729780296911,
+    "selection_adjusted_delta_ci": [
+      0.025921807530596308,
+      0.1428553086674848
+    ],
+    "source_deltas": {
+      "common_sense": 0.17541667025196095,
+      "dracula": 0.14175678856778118,
+      "jekyll": 0.1644578830477441,
+      "moby_dick": -0.07317201013481894,
+      "origin": -0.04891985613965533,
+      "pride": 0.1641165135511865,
+      "prince": 0.033799657086993395,
+      "republic": 0.14618802578885548,
+      "rust_ownership": 0.10307495885117113
+    },
+    "source_margins": {
+      "common_sense": 0.3825910356924808,
+      "dracula": 0.4188641723917832,
+      "jekyll": 0.4495236317869144,
+      "moby_dick": 0.3363486822261367,
+      "origin": 0.4375299819987455,
+      "pride": 0.4128624593464978,
+      "prince": 0.5254227660423102,
+      "republic": 0.35134281068468337,
+      "rust_ownership": 0.4171556126932765
+    }
+  },
+  "config": {
+    "baseline_window": 8,
+    "batch_size": 8,
+    "bootstrap_samples": 10000,
+    "cache_dir": "data/causal_atoms",
+    "chunks_per_source": 2,
+    "device": "mps",
+    "dtype": "float16",
+    "edge_mode": "all",
+    "excluded_seed": 20260710,
+    "layer_depth": 0.75,
+    "length_penalty": 0.1,
+    "local_files_only": true,
+    "max_atom_tokens": 144,
+    "max_sources": 9,
+    "max_tokens": 288,
+    "min_tokens": 48,
+    "model": "Qwen/Qwen2.5-0.5B",
+    "model_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "output_dir": "results/native_v3_controls/target_96",
+    "rr_position_mode": "preserve",
+    "seed": 20260711,
+    "skip": 1,
+    "target_tokens": 96,
+    "window": 24
+  },
+  "document_metadata": [
+    {
+      "atom_count": 3,
+      "candidate_edges": 212,
+      "doc_id": "pride:0",
+      "kind": "fiction",
+      "mean_edge_kl": 1.0007578679975473,
+      "mean_edge_nll_delta": 0.8159805324701768,
+      "source": "pride",
+      "tokens": 283
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 209,
+      "doc_id": "pride:1",
+      "kind": "fiction",
+      "mean_edge_kl": 0.9078452879447115,
+      "mean_edge_nll_delta": 0.822583307988906,
+      "source": "pride",
+      "tokens": 280
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 217,
+      "doc_id": "moby_dick:0",
+      "kind": "fiction",
+      "mean_edge_kl": 0.8134980715364905,
+      "mean_edge_nll_delta": 0.8909940627588105,
+      "source": "moby_dick",
+      "tokens": 288
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 217,
+      "doc_id": "moby_dick:1",
+      "kind": "fiction",
+      "mean_edge_kl": 0.9877323384658532,
+      "mean_edge_nll_delta": 0.9993850383478375,
+      "source": "moby_dick",
+      "tokens": 288
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 212,
+      "doc_id": "dracula:0",
+      "kind": "fiction",
+      "mean_edge_kl": 0.9883448489994373,
+      "mean_edge_nll_delta": 1.0513428265474878,
+      "source": "dracula",
+      "tokens": 283
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 217,
+      "doc_id": "dracula:1",
+      "kind": "fiction",
+      "mean_edge_kl": 0.7698473173627106,
+      "mean_edge_nll_delta": 0.7188455197994473,
+      "source": "dracula",
+      "tokens": 288
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 217,
+      "doc_id": "jekyll:0",
+      "kind": "fiction",
+      "mean_edge_kl": 1.4435396841319474,
+      "mean_edge_nll_delta": 1.312559996195103,
+      "source": "jekyll",
+      "tokens": 288
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 209,
+      "doc_id": "jekyll:1",
+      "kind": "fiction",
+      "mean_edge_kl": 0.983120363437388,
+      "mean_edge_nll_delta": 0.908271285335413,
+      "source": "jekyll",
+      "tokens": 280
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 217,
+      "doc_id": "origin:0",
+      "kind": "scientific",
+      "mean_edge_kl": 1.128689520919378,
+      "mean_edge_nll_delta": 1.2024329146756554,
+      "source": "origin",
+      "tokens": 288
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 214,
+      "doc_id": "origin:1",
+      "kind": "scientific",
+      "mean_edge_kl": 1.498086023832036,
+      "mean_edge_nll_delta": 1.5439060893014214,
+      "source": "origin",
+      "tokens": 285
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 217,
+      "doc_id": "prince:0",
+      "kind": "argumentative",
+      "mean_edge_kl": 1.247675057517768,
+      "mean_edge_nll_delta": 1.2209663058755584,
+      "source": "prince",
+      "tokens": 288
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 217,
+      "doc_id": "prince:1",
+      "kind": "argumentative",
+      "mean_edge_kl": 1.3273451708703548,
+      "mean_edge_nll_delta": 1.3811840877207298,
+      "source": "prince",
+      "tokens": 288
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 217,
+      "doc_id": "republic:0",
+      "kind": "dialogue",
+      "mean_edge_kl": 1.0006892009539539,
+      "mean_edge_nll_delta": 0.8345053062521024,
+      "source": "republic",
+      "tokens": 288
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 208,
+      "doc_id": "republic:1",
+      "kind": "dialogue",
+      "mean_edge_kl": 0.8826649929755009,
+      "mean_edge_nll_delta": 0.7649266219769533,
+      "source": "republic",
+      "tokens": 279
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 217,
+      "doc_id": "common_sense:0",
+      "kind": "argumentative",
+      "mean_edge_kl": 0.8954814977360211,
+      "mean_edge_nll_delta": 0.9304003273973817,
+      "source": "common_sense",
+      "tokens": 288
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 207,
+      "doc_id": "common_sense:1",
+      "kind": "argumentative",
+      "mean_edge_kl": 0.9692359260026959,
+      "mean_edge_nll_delta": 1.0141990271167478,
+      "source": "common_sense",
+      "tokens": 278
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 217,
+      "doc_id": "rust_ownership:0",
+      "kind": "technical",
+      "mean_edge_kl": 1.9318806844922254,
+      "mean_edge_nll_delta": 1.9255775073156929,
+      "source": "rust_ownership",
+      "tokens": 288
+    },
+    {
+      "atom_count": 3,
+      "candidate_edges": 217,
+      "doc_id": "rust_ownership:1",
+      "kind": "technical",
+      "mean_edge_kl": 1.1788279493832918,
+      "mean_edge_nll_delta": 1.1763379178975584,
+      "source": "rust_ownership",
+      "tokens": 288
+    }
+  ],
+  "documents": 18,
+  "format": "right_reset_native_atoms.v1",
+  "method_summary": [
+    {
+      "documents": 18,
+      "kl_ci_high": 0.450437258545469,
+      "kl_ci_low": 0.3817649131823342,
+      "mean_kl_margin": 0.4146267947625365,
+      "mean_nll_margin": 0.4010729780296911,
+      "mean_selected_kl": 0.6978626234663857,
+      "mean_selected_nll_delta": 0.6868043194214503,
+      "method": "right_reset",
+      "nll_ci_high": 0.48271272666223775,
+      "nll_ci_low": 0.32158958531029425
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.5717458996802933,
+      "kl_ci_low": 0.4654933368038646,
+      "mean_kl_margin": 0.5177464067848813,
+      "mean_nll_margin": 0.47522488207302455,
+      "mean_selected_kl": 0.5957052070233557,
+      "mean_selected_nll_delta": 0.6133235808875825,
+      "method": "output_kl_oracle",
+      "nll_ci_high": 0.5856460642282544,
+      "nll_ci_low": 0.36539893172288657
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.3952962680716803,
+      "kl_ci_low": 0.25993865309639774,
+      "mean_kl_margin": 0.3249913913324011,
+      "mean_nll_margin": 0.7447316654630797,
+      "mean_selected_kl": 0.7866533348957697,
+      "mean_selected_nll_delta": 0.34633852370704216,
+      "method": "output_nll_invariance",
+      "nll_ci_high": 0.8123117322790423,
+      "nll_ci_low": 0.6796542428055729
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.17416770024557332,
+      "kl_ci_low": 0.018229111401589827,
+      "mean_kl_margin": 0.09801060755520671,
+      "mean_nll_margin": 0.1871707641233779,
+      "mean_selected_kl": 1.0115289472871356,
+      "mean_selected_nll_delta": 0.8986994350949923,
+      "method": "attention_isolation",
+      "nll_ci_high": 0.2824902012371756,
+      "nll_ci_low": 0.08738242975414552
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.07306888678812422,
+      "kl_ci_low": -0.06467416217734256,
+      "mean_kl_margin": 0.012651072911129244,
+      "mean_nll_margin": -0.018502079925266597,
+      "mean_selected_kl": 1.0960877024465137,
+      "mean_selected_nll_delta": 1.1024519391357899,
+      "method": "boundary_surprisal",
+      "nll_ci_high": 0.08752941229446881,
+      "nll_ci_low": -0.13285065351574765
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.19327660441617558,
+      "kl_ci_low": 0.013381845723196499,
+      "mean_kl_margin": 0.11169792447521096,
+      "mean_nll_margin": 0.24536849759674226,
+      "mean_selected_kl": 0.9979674319426218,
+      "mean_selected_nll_delta": 0.8410429441266589,
+      "method": "window_surprisal",
+      "nll_ci_high": 0.294330649131518,
+      "nll_ci_low": 0.194527504802901
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.2885006014762873,
+      "kl_ci_low": 0.17217517060624377,
+      "mean_kl_margin": 0.22740769502627634,
+      "mean_nll_margin": 0.30387309665500484,
+      "mean_selected_kl": 0.8833423372772005,
+      "mean_selected_nll_delta": 0.7830884589089288,
+      "method": "ppl_minimum",
+      "nll_ci_high": 0.38609106488122014,
+      "nll_ci_low": 0.22039541113038089
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.18846829810902666,
+      "kl_ci_low": -0.040065807505603034,
+      "mean_kl_margin": 0.07736940005205738,
+      "mean_nll_margin": 0.042838267538055017,
+      "mean_selected_kl": 1.031982748872704,
+      "mean_selected_nll_delta": 1.0417007017466757,
+      "method": "residual_jump",
+      "nll_ci_high": 0.17191259721095342,
+      "nll_ci_low": -0.10034917340948243
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.12614312178044929,
+      "kl_ci_low": -0.06587133625542542,
+      "mean_kl_margin": 0.03461758904597922,
+      "mean_nll_margin": 0.03559154578057065,
+      "mean_selected_kl": 1.074335200091203,
+      "mean_selected_nll_delta": 1.0488834126542013,
+      "method": "embedding_jump",
+      "nll_ci_high": 0.16140651876145992,
+      "nll_ci_low": -0.09331861342567761
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.09152840234310694,
+      "kl_ci_low": -0.030037258912089845,
+      "mean_kl_margin": 0.029784189340951735,
+      "mean_nll_margin": 0.02939890557976341,
+      "mean_selected_kl": 1.0791227991382282,
+      "mean_selected_nll_delta": 1.0550013532241185,
+      "method": "punctuation",
+      "nll_ci_high": 0.12349903189691765,
+      "nll_ci_low": -0.08246760568241475
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.2509202530653058,
+      "kl_ci_low": 0.14173830796041192,
+      "mean_kl_margin": 0.1957252240617534,
+      "mean_nll_margin": 0.30315893118984455,
+      "mean_selected_kl": 0.9147328039010366,
+      "mean_selected_nll_delta": 0.7837960422039032,
+      "method": "sentence",
+      "nll_ci_high": 0.3939442318108698,
+      "nll_ci_low": 0.211030508761583
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.20362599687013191,
+      "kl_ci_low": 0.04198685797271645,
+      "mean_kl_margin": 0.1243270182368113,
+      "mean_nll_margin": 0.08921500471091613,
+      "mean_selected_kl": 0.9854575544595718,
+      "mean_selected_nll_delta": 0.9957336982091268,
+      "method": "fixed_grid",
+      "nll_ci_high": 0.190654494835611,
+      "nll_ci_low": -0.01392311741017532
+    },
+    {
+      "documents": 18,
+      "kl_ci_high": 0.00599569757430856,
+      "kl_ci_low": -0.11387366371521271,
+      "mean_kl_margin": -0.05545164869046101,
+      "mean_nll_margin": -0.09262432145537135,
+      "mean_selected_kl": 1.163560005525748,
+      "mean_selected_nll_delta": 1.1759020611643791,
+      "method": "random_seeded",
+      "nll_ci_high": 0.010191313945852523,
+      "nll_ci_low": -0.20317834788559294
+    }
+  ],
+  "model": {
+    "dtype": "float16",
+    "layer": 18,
+    "name": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+  },
+  "seconds": 82.80734504200518,
+  "source_manifest": [
+    {
+      "kind": "fiction",
+      "name": "pride",
+      "sha256": "fac78769cb556d540fc0376317703d8c82e38417eb8d06a978a8f3e1897fa59d",
+      "url": "https://www.gutenberg.org/files/1342/1342-0.txt"
+    },
+    {
+      "kind": "fiction",
+      "name": "moby_dick",
+      "sha256": "cea0eb4248849d5d9b7278360d68645dc87c59635e2b193254d60d45143d8bb4",
+      "url": "https://www.gutenberg.org/files/2701/2701-0.txt"
+    },
+    {
+      "kind": "fiction",
+      "name": "dracula",
+      "sha256": "837d6f54f7cfea9de6d32645b886e2cb122c59a9076e2d87ecf7ba8b837f60b9",
+      "url": "https://www.gutenberg.org/files/345/345-0.txt"
+    },
+    {
+      "kind": "fiction",
+      "name": "jekyll",
+      "sha256": "2ad5d8b0e455ef3b6af750af31475f9c5d1a560c4bbc60f4db34fcd91ccc9c11",
+      "url": "https://www.gutenberg.org/files/43/43-0.txt"
+    },
+    {
+      "kind": "scientific",
+      "name": "origin",
+      "sha256": "db8390da7ebf9da3be210de4feebe9c7446d0441455fd3a91c1432e979b9427a",
+      "url": "https://www.gutenberg.org/files/1228/1228-0.txt"
+    },
+    {
+      "kind": "argumentative",
+      "name": "prince",
+      "sha256": "6eb37c7f2f60f1f3ef483c07d6ebcba4923063880247897c0bd8f643854da7a9",
+      "url": "https://www.gutenberg.org/files/1232/1232-0.txt"
+    },
+    {
+      "kind": "dialogue",
+      "name": "republic",
+      "sha256": "b41dc46f1fafaf9dcb262cb5fff58b12b72f1aa8ba0822b7f248bcd87e62f02c",
+      "url": "https://www.gutenberg.org/files/1497/1497-0.txt"
+    },
+    {
+      "kind": "argumentative",
+      "name": "common_sense",
+      "sha256": "7ff82431fe9a43f2a5b9f49fda4f7e0ffa1fdfdba18c8189d493335ef12831dd",
+      "url": "https://www.gutenberg.org/files/147/147-0.txt"
+    },
+    {
+      "kind": "technical",
+      "name": "rust_ownership",
+      "sha256": "99a5cb05f3da552ad2fba2c404d1da4ecd0b8e3147d5bfbb847592f26f2059c2",
+      "url": "https://raw.githubusercontent.com/rust-lang/book/8cc0cb138998ee0502504ca1247b51de9161197c/src/ch04-01-what-is-ownership.md"
+    }
+  ],
+  "sources": 9
+}

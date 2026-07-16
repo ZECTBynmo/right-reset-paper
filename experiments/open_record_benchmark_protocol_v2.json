@@ -1,0 +1,43 @@
+{
+  "protocol": "open_record_benchmark_v2",
+  "frozen_at": "2026-07-12",
+  "supersedes": "v1 calibration only; no v1 evaluation streams were scored",
+  "change_reason": "The v1 calibration revealed that applying an open cut penalty to binary sentence and periodic grid scores caused severe over-segmentation. V2 replaces those two adaptations with their natural fixed-target forms before any held-out scoring.",
+  "purpose": "Test unknown-count segmentation after record separators are lost, using real multi-domain retrieval corpora and relevance judgments. Update the paper only if the frozen gates pass after audit.",
+  "datasets": [
+    {"name": "BEIR SciFact", "domain": "scientific fact checking", "archive": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip", "md5": "5f7d1de60b170fc8027bb7898e2efca1"},
+    {"name": "BEIR NFCorpus", "domain": "biomedical retrieval", "archive": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip", "md5": "a89dba18a62ef92f7d323ec890a0d38d"},
+    {"name": "BEIR FiQA-2018", "domain": "financial question answering", "archive": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/fiqa.zip", "md5": "17918ed23cd04fb15047f73e6c3bd9d9"}
+  ],
+  "construction": {
+    "calibration_split": "train qrels",
+    "evaluation_split": "test qrels",
+    "calibration_streams_per_domain": 5,
+    "evaluation_streams_per_domain": 20,
+    "records_per_stream": "Deterministically sampled from 3--6; never supplied to segmentation methods.",
+    "record_filter": "Corpus text only, excluding titles and metadata; 64--256 Qwen3-4B tokens; positive qrel required in the phase split.",
+    "packing": "Choose deterministic seeds and greedily append the most BGE-similar unused record within domain. Normalize internal whitespace and join records with one ordinary space. Calibration record IDs are excluded from evaluation.",
+    "queries": "Retain each selected record's most specific positive-qrel query, preferring fewer relevant corpus records. Queries and qrels are invisible to chunkers."
+  },
+  "chunking_model": {"model": "Qwen/Qwen3-4B-Base", "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539", "layer": 27, "right_window_tokens": 24, "skip_first": 1, "position_mode": "preserve"},
+  "candidate_edges": "Sentence-ending word boundaries plus the nearest word boundary to each 8-token grid anchor; require a complete 24-token right window.",
+  "methods": ["right_reset", "observed_token_lr", "embedding_boundary", "passive_surprisal", "sentence_192", "fixed_192", "random_seeded", "oracle_records"],
+  "segmentation": {
+    "right_reset_observed_token_lr_embedding_passive_random": "Open dynamic program: sum rank-calibrated boundary utilities minus lambda per cut and a soft length penalty; 48--384 hard token lengths, 192 target, 0.02 length penalty.",
+    "lambda_grid": "{0.00, 0.025, ..., 1.00}; one global lambda per adaptive method maximizes pooled calibration exact-boundary F1, ties choosing larger lambda.",
+    "fixed_192": "Contiguous 192-token chunks; merge a final remainder below 48 tokens.",
+    "sentence_192": "Greedily choose the sentence end nearest 192 tokens from the current start, with 48--384 bounds; use the nearest label-blind grid candidate only if no sentence end is feasible.",
+    "known_chunk_count": false
+  },
+  "embedding": {"model": "BAAI/bge-base-en-v1.5", "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a", "uses": "Semantic-neighbor packing, embedding-boundary baseline, and dense retrieval."},
+  "evaluation": {
+    "primary": "Macro exact boundary F1 by stream.",
+    "secondary": ["One-to-one boundary F1 within 8 tokens", "absolute chunk-count error", "macro record reconstruction F1", "BGE and BM25 relevant-token recall, precision, F1, and hit rate under a 384-token budget"],
+    "budget_packing": "Traverse chunks in rank order, add if the chunk fits in the remaining 384-token budget, otherwise skip.",
+    "inference": "10,000-replicate stratified stream-cluster bootstrap, resampling streams within domain.",
+    "framework_gate": "The stronger counterfactual method in each replicate exceeds the strongest non-counterfactual non-random method on exact boundary F1 with selection-adjusted 95% interval above zero; point difference positive in all domains.",
+    "rr_gate": "RR exact boundary F1 exceeds the strongest conventional point estimate overall and in every domain.",
+    "operational_gate": "For both BGE and BM25, the stronger counterfactual method has retrieval F1 at least as high as the strongest conventional point estimate; at least one retriever has selection-adjusted 95% interval above zero.",
+    "paper_policy": "Update only if framework and operational gates pass, implementation audit passes, and limitations are explicit. Claim RR-specific superiority only if the RR gate passes."
+  }
+}

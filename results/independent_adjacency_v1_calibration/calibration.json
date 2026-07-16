@@ -1,0 +1,18 @@
+{
+  "condition": "flattened_original",
+  "penalties": {
+    "attention_isolation": 0.9,
+    "candidate_gold_oracle": 0.0,
+    "embedding_boundary": 0.95,
+    "fixed_192": 0.0,
+    "local_hidden_distance": 0.825,
+    "observed_token_lr": 0.925,
+    "passive_surprisal": 0.925,
+    "random_seeded": 0.975,
+    "residual_jump": 0.975,
+    "right_reset": 0.95,
+    "sentence_192": 0.0
+  },
+  "protocol_sha256": "346311b0be941df94bf55f456077a1270fb96f63b46d68c5e4f707da8c92044a",
+  "streams": 15
+}

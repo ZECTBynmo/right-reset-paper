@@ -1,0 +1,109 @@
+{
+  "disclosure": "The earlier coupled 12/24/36-token sweep showed rising oracle fraction. Version 1 of this matrix was interrupted after five documents were scored but before results were summarized or inspected, when an audit found that the percentile-calibrated target reference was not a literal upper bound. Version 2 changes only the oracle: it minimizes raw KL under the hard count/length constraints with no soft length penalty. RR scores, documents, windows, candidate edges, and all non-oracle segmentations remain frozen.",
+  "inference": "10,000-replicate source-cluster bootstrap for every matrix cell",
+  "model": {
+    "layer_depth": 0.75,
+    "name": "Qwen/Qwen3.5-4B-Base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b"
+  },
+  "protocol": "right_reset_window_matrix.v2",
+  "purpose": "Separate the effect of RR scoring-window length from the output-KL evaluation horizon using a common candidate-edge set.",
+  "sampling": {
+    "chunks_per_source": 1,
+    "excluded_seed": 20260710,
+    "max_tokens": 384,
+    "seed": 20260718,
+    "sources": [
+      {
+        "kind": "fiction",
+        "name": "pride",
+        "sha256": "fac78769cb556d540fc0376317703d8c82e38417eb8d06a978a8f3e1897fa59d",
+        "url": "https://www.gutenberg.org/files/1342/1342-0.txt"
+      },
+      {
+        "kind": "fiction",
+        "name": "moby_dick",
+        "sha256": "cea0eb4248849d5d9b7278360d68645dc87c59635e2b193254d60d45143d8bb4",
+        "url": "https://www.gutenberg.org/files/2701/2701-0.txt"
+      },
+      {
+        "kind": "fiction",
+        "name": "dracula",
+        "sha256": "837d6f54f7cfea9de6d32645b886e2cb122c59a9076e2d87ecf7ba8b837f60b9",
+        "url": "https://www.gutenberg.org/files/345/345-0.txt"
+      },
+      {
+        "kind": "fiction",
+        "name": "jekyll",
+        "sha256": "2ad5d8b0e455ef3b6af750af31475f9c5d1a560c4bbc60f4db34fcd91ccc9c11",
+        "url": "https://www.gutenberg.org/files/43/43-0.txt"
+      },
+      {
+        "kind": "scientific",
+        "name": "origin",
+        "sha256": "db8390da7ebf9da3be210de4feebe9c7446d0441455fd3a91c1432e979b9427a",
+        "url": "https://www.gutenberg.org/files/1228/1228-0.txt"
+      },
+      {
+        "kind": "argumentative",
+        "name": "prince",
+        "sha256": "6eb37c7f2f60f1f3ef483c07d6ebcba4923063880247897c0bd8f643854da7a9",
+        "url": "https://www.gutenberg.org/files/1232/1232-0.txt"
+      },
+      {
+        "kind": "dialogue",
+        "name": "republic",
+        "sha256": "b41dc46f1fafaf9dcb262cb5fff58b12b72f1aa8ba0822b7f248bcd87e62f02c",
+        "url": "https://www.gutenberg.org/files/1497/1497-0.txt"
+      },
+      {
+        "kind": "argumentative",
+        "name": "common_sense",
+        "sha256": "7ff82431fe9a43f2a5b9f49fda4f7e0ffa1fdfdba18c8189d493335ef12831dd",
+        "url": "https://www.gutenberg.org/files/147/147-0.txt"
+      },
+      {
+        "kind": "technical",
+        "name": "rust_ownership",
+        "sha256": "99a5cb05f3da552ad2fba2c404d1da4ecd0b8e3147d5bfbb847592f26f2059c2",
+        "url": "https://raw.githubusercontent.com/rust-lang/book/8cc0cb138998ee0502504ca1247b51de9161197c/src/ch04-01-what-is-ownership.md"
+      },
+      {
+        "kind": "technical",
+        "name": "pytorch_autograd",
+        "sha256": "7d05550d446c77ec0818e9910d086da955a28a292dc8b76fcc89089a5b39efe3",
+        "url": "https://raw.githubusercontent.com/pytorch/tutorials/8e14c2a355fe79268016e2be53a11797285ef428/beginner_source/basics/autogradqs_tutorial.py"
+      }
+    ]
+  },
+  "segmentation": {
+    "common_valid_edge_mask": true,
+    "fixed_count": true,
+    "length_penalty": 0.1,
+    "max_atom_tokens": 144,
+    "min_tokens": 48,
+    "target_tokens": 96,
+    "within_document_percentiles": true
+  },
+  "status": "frozen_before_model_scoring",
+  "windows": {
+    "common_eligibility": 96,
+    "evaluation": [
+      12,
+      24,
+      36,
+      48,
+      64,
+      96
+    ],
+    "score": [
+      12,
+      24,
+      36,
+      48,
+      64,
+      96
+    ],
+    "skip": 1
+  }
+}

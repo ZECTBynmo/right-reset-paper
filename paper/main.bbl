@@ -1,0 +1,243 @@
+\begin{thebibliography}{26}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[{Beijing Academy of Artificial Intelligence}(2023)]{bgebasecard}
+{Beijing Academy of Artificial Intelligence}.
+\newblock {BGE-base-en-v1.5} model card.
+\newblock Hugging Face model repository, 2023.
+\newblock URL \url{https://huggingface.co/BAAI/bge-base-en-v1.5}.
+
+\bibitem[Biderman et~al.(2023)Biderman, Schoelkopf, Anthony, Bradley, O'Brien,
+  Hallahan, Khan, Purohit, Prashanth, Raff, Skowron, Sutawika, and Van
+  Der~Wal]{biderman2023pythia}
+Stella Biderman, Hailey Schoelkopf, Quentin~Gregory Anthony, Herbie Bradley,
+  Kyle O'Brien, Eric Hallahan, Mohammad~Aflah Khan, Shivanshu Purohit,
+  Usvsn~Sai Prashanth, Edward Raff, Aviya Skowron, Lintang Sutawika, and Oskar
+  Van Der~Wal.
+\newblock Pythia: A suite for analyzing large language models across training
+  and scaling.
+\newblock In \emph{Proceedings of the 40th International Conference on Machine
+  Learning}, volume 202 of \emph{Proceedings of Machine Learning Research},
+  pages 2397--2430, 2023.
+\newblock URL \url{https://proceedings.mlr.press/v202/biderman23a.html}.
+
+\bibitem[Duarte et~al.(2024)Duarte, Marques, Gra{\c{c}}a, Freire, Li, and
+  Oliveira]{duarte2024lumberchunker}
+Andr{\'e}~V. Duarte, Jo{\~a}o Marques, Miguel Gra{\c{c}}a, Miguel Freire, Lei
+  Li, and Arlindo~L. Oliveira.
+\newblock Lumberchunker: Long-form narrative document segmentation.
+\newblock \emph{arXiv preprint arXiv:2406.17526}, 2024.
+\newblock \doi{10.48550/arXiv.2406.17526}.
+\newblock URL \url{https://arxiv.org/abs/2406.17526}.
+
+\bibitem[Feng et~al.(2021)Feng, Feng, Qin, Qin, and Liu]{feng2021language}
+Xiachong Feng, Xiaocheng Feng, Libo Qin, Bing Qin, and Ting Liu.
+\newblock Language model as an annotator: Exploring {D}ialo{GPT} for dialogue
+  summarization.
+\newblock In \emph{Proceedings of the 59th Annual Meeting of the Association
+  for Computational Linguistics and the 11th International Joint Conference on
+  Natural Language Processing (Volume 1: Long Papers)}, pages 1479--1491, 2021.
+\newblock \doi{10.18653/v1/2021.acl-long.117}.
+\newblock URL \url{https://aclanthology.org/2021.acl-long.117/}.
+
+\bibitem[{Google DeepMind}(2026)]{gemma4card}
+{Google DeepMind}.
+\newblock {Gemma 4} model card.
+\newblock Google AI for Developers, 2026.
+\newblock URL \url{https://ai.google.dev/gemma/docs/core/model_card_4}.
+
+\bibitem[G{\"u}nther et~al.(2024)G{\"u}nther, Mohr, Williams, Wang, and
+  Xiao]{gunther2024latechunking}
+Michael G{\"u}nther, Isabelle Mohr, Daniel~James Williams, Bo~Wang, and Han
+  Xiao.
+\newblock Late chunking: Contextual chunk embeddings using long-context
+  embedding models.
+\newblock \emph{arXiv preprint arXiv:2409.04701}, 2024.
+\newblock \doi{10.48550/arXiv.2409.04701}.
+\newblock URL \url{https://arxiv.org/abs/2409.04701}.
+
+\bibitem[Hearst(1997)]{hearst1997texttiling}
+Marti~A. Hearst.
+\newblock Texttiling: Segmenting text into multi-paragraph subtopic passages.
+\newblock \emph{Computational Linguistics}, 23\penalty0 (1):\penalty0 33--64,
+  1997.
+\newblock URL \url{https://aclanthology.org/J97-1003/}.
+
+\bibitem[Hronsky and Keuleers(2024)]{hronsky2024tokenization}
+Rastislav Hronsky and Emmanuel Keuleers.
+\newblock Tokenization via language modeling: the role of preceding text.
+\newblock In \emph{Proceedings of the Second Workshop on Computation and
+  Written Language (CAWL) @ LREC-COLING 2024}, pages 23--35. ELRA and ICCL,
+  2024.
+\newblock URL \url{https://aclanthology.org/2024.cawl-1.4/}.
+
+\bibitem[Khandelwal et~al.(2018)Khandelwal, He, Qi, and
+  Jurafsky]{khandelwal2018sharp}
+Urvashi Khandelwal, He~He, Peng Qi, and Dan Jurafsky.
+\newblock Sharp nearby, fuzzy far away: How neural language models use context.
+\newblock In \emph{Proceedings of the 56th Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, pages 284--294, 2018.
+\newblock \doi{10.18653/v1/P18-1027}.
+\newblock URL \url{https://aclanthology.org/P18-1027/}.
+
+\bibitem[Koshorek et~al.(2018)Koshorek, Cohen, Mor, Rotman, and
+  Berant]{koshorek2018segmentation}
+Omri Koshorek, Adir Cohen, Noam Mor, Michael Rotman, and Jonathan Berant.
+\newblock Text segmentation as a supervised learning task.
+\newblock In \emph{Proceedings of NAACL-HLT}, pages 469--473, 2018.
+\newblock \doi{10.18653/v1/N18-2075}.
+\newblock URL \url{https://aclanthology.org/N18-2075/}.
+
+\bibitem[Kullback and Leibler(1951)]{kullback1951information}
+Solomon Kullback and Richard~A. Leibler.
+\newblock On information and sufficiency.
+\newblock \emph{The Annals of Mathematical Statistics}, 22\penalty0
+  (1):\penalty0 79--86, 1951.
+\newblock \doi{10.1214/aoms/1177729694}.
+
+\bibitem[Li et~al.(2026)Li, Shen, Jeoung, Chen, Li, Zhu, Wang, Ioannidis, and
+  Rangwala]{li2026boundrl}
+Haoyuan Li, Zhengyuan Shen, Sullam Jeoung, Yueyan Chen, Jiayu Li, Qi~Zhu, Shuai
+  Wang, Vassilis~N. Ioannidis, and Huzefa Rangwala.
+\newblock {BoundRL}: Efficient token-level structured text segmentation through
+  reinforced boundary generation.
+\newblock In \emph{Findings of the Association for Computational Linguistics:
+  ACL 2026}, pages 34706--34726. Association for Computational Linguistics,
+  2026.
+\newblock \doi{10.18653/v1/2026.findings-acl.1733}.
+\newblock URL \url{https://aclanthology.org/2026.findings-acl.1733/}.
+
+\bibitem[Liu et~al.(2019)Liu, Gardner, Belinkov, Peters, and
+  Smith]{liu2019linguistic}
+Nelson~F. Liu, Matt Gardner, Yonatan Belinkov, Matthew~E. Peters, and Noah~A.
+  Smith.
+\newblock Linguistic knowledge and transferability of contextual
+  representations.
+\newblock In \emph{Proceedings of NAACL-HLT}, pages 1073--1094, 2019.
+\newblock \doi{10.18653/v1/N19-1112}.
+\newblock URL \url{https://aclanthology.org/N19-1112/}.
+
+\bibitem[O'Connor and Andreas(2021)]{oconnor2021context}
+Joe O'Connor and Jacob Andreas.
+\newblock What context features can transformer language models use?
+\newblock In \emph{Proceedings of the 59th Annual Meeting of the Association
+  for Computational Linguistics and the 11th International Joint Conference on
+  Natural Language Processing (Volume 1: Long Papers)}, pages 851--864, 2021.
+\newblock \doi{10.18653/v1/2021.acl-long.70}.
+\newblock URL \url{https://aclanthology.org/2021.acl-long.70/}.
+
+\bibitem[{Qwen Team}(2026)]{qwen35base}
+{Qwen Team}.
+\newblock {Qwen3.5-9B-Base} model card.
+\newblock Hugging Face model repository, 2026.
+\newblock URL \url{https://huggingface.co/Qwen/Qwen3.5-9B-Base}.
+
+\bibitem[Radford et~al.(2019)Radford, Wu, Child, Luan, Amodei, and
+  Sutskever]{radford2019gpt2}
+Alec Radford, Jeffrey Wu, Rewon Child, David Luan, Dario Amodei, and Ilya
+  Sutskever.
+\newblock Language models are unsupervised multitask learners.
+\newblock Technical report, OpenAI, 2019.
+\newblock URL
+  \url{https://cdn.openai.com/better-language-models/language-models.pdf}.
+
+\bibitem[Tenney et~al.(2019)Tenney, Das, and Pavlick]{tenney2019bert}
+Ian Tenney, Dipanjan Das, and Ellie Pavlick.
+\newblock {BERT} rediscovers the classical {NLP} pipeline.
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics}, pages 4593--4601, 2019.
+\newblock \doi{10.18653/v1/P19-1452}.
+\newblock URL \url{https://aclanthology.org/P19-1452/}.
+
+\bibitem[Thakur et~al.(2021)Thakur, Reimers, R{\"u}ckl{\'e}, Srivastava, and
+  Gurevych]{thakur2021beir}
+Nandan Thakur, Nils Reimers, Andreas R{\"u}ckl{\'e}, Abhishek Srivastava, and
+  Iryna Gurevych.
+\newblock {BEIR}: A heterogeneous benchmark for zero-shot evaluation of
+  information retrieval models.
+\newblock In \emph{Proceedings of the Neural Information Processing Systems
+  Track on Datasets and Benchmarks}, 2021.
+\newblock URL \url{https://openreview.net/forum?id=wCu6T5xFjeJ}.
+
+\bibitem[Utiyama and Isahara(2001)]{utiyama2001statistical}
+Masao Utiyama and Hitoshi Isahara.
+\newblock A statistical model for domain-independent text segmentation.
+\newblock In \emph{Proceedings of the 39th Annual Meeting of the Association
+  for Computational Linguistics}, pages 499--506, 2001.
+\newblock \doi{10.3115/1073012.1073076}.
+\newblock URL \url{https://aclanthology.org/P01-1064/}.
+
+\bibitem[Vig et~al.(2020)Vig, Gehrmann, Belinkov, Qian, Nevo, Singer, and
+  Shieber]{vig2020causal}
+Jesse Vig, Sebastian Gehrmann, Yonatan Belinkov, Sharon Qian, Daniel Nevo,
+  Yaron Singer, and Stuart Shieber.
+\newblock Investigating gender bias in language models using causal mediation
+  analysis.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~33, 2020.
+\newblock URL
+  \url{https://proceedings.neurips.cc/paper_files/paper/2020/hash/92650b2e92217715fe312e6fa7b90d82-Abstract.html}.
+
+\bibitem[Wang et~al.(2017)Wang, Wang, Huang, Mohamed, Zhou, and
+  Deng]{wang2017segmentations}
+Chong Wang, Yining Wang, Po-Sen Huang, Abdelrahman Mohamed, Dengyong Zhou, and
+  Li~Deng.
+\newblock Sequence modeling via segmentations.
+\newblock In \emph{Proceedings of the 34th International Conference on Machine
+  Learning}, volume~70 of \emph{Proceedings of Machine Learning Research},
+  pages 3674--3683, 2017.
+\newblock URL \url{https://proceedings.mlr.press/v70/wang17j.html}.
+
+\bibitem[Wang et~al.(2022)Wang, Yang, Huang, Jiao, Yang, Jiang, Majumder, and
+  Wei]{wang2022textembeddings}
+Liang Wang, Nan Yang, Xiaolong Huang, Binxing Jiao, Linjun Yang, Daxin Jiang,
+  Rangan Majumder, and Furu Wei.
+\newblock Text embeddings by weakly-supervised contrastive pre-training.
+\newblock \emph{arXiv preprint arXiv:2212.03533}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2212.03533}.
+
+\bibitem[Wolf et~al.(2020)Wolf, Debut, Sanh, Chaumond, Delangue, Moi, Cistac,
+  Rault, Louf, Funtowicz, Davison, Shleifer, von Platen, Ma, Jernite, Plu, Xu,
+  Le~Scao, Gugger, Drame, Lhoest, and Rush]{wolf2020transformers}
+Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue,
+  Anthony Moi, Pierric Cistac, Tim Rault, Remi Louf, Morgan Funtowicz, Joe
+  Davison, Sam Shleifer, Patrick von Platen, Clara Ma, Yacine Jernite, Julien
+  Plu, Canwen Xu, Teven Le~Scao, Sylvain Gugger, Mariama Drame, Quentin Lhoest,
+  and Alexander~M. Rush.
+\newblock Transformers: State-of-the-art natural language processing.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing: System Demonstrations}, pages 38--45, 2020.
+\newblock \doi{10.18653/v1/2020.emnlp-demos.6}.
+\newblock URL \url{https://aclanthology.org/2020.emnlp-demos.6/}.
+
+\bibitem[Yang et~al.(2024)Yang, Yang, Zhang, Hui, Zheng, Yu, Li, Liu, Huang,
+  Wei, et~al.]{qwen25report}
+An~Yang, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo~Zheng, Bowen Yu,
+  Chengyuan Li, Dayiheng Liu, Fei Huang, Haoran Wei, et~al.
+\newblock {Qwen2.5} technical report.
+\newblock \emph{arXiv preprint arXiv:2412.15115}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2412.15115}.
+
+\bibitem[Yang et~al.(2025)Yang, Li, Yang, Zhang, Hui, Zheng, Yu, Gao, Huang,
+  Lv, et~al.]{qwen3report}
+An~Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo~Zheng, Bowen
+  Yu, Chang Gao, Chengen Huang, Chenxu Lv, et~al.
+\newblock {Qwen3} technical report.
+\newblock \emph{arXiv preprint arXiv:2505.09388}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2505.09388}.
+
+\bibitem[Zhao et~al.(2024)Zhao, Ji, Feng, Qi, Niu, Tang, Xiong, and
+  Li]{zhao2024metachunking}
+Jihao Zhao, Zhiyuan Ji, Yuchen Feng, Pengnian Qi, Simin Niu, Bo~Tang, Feiyu
+  Xiong, and Zhiyu Li.
+\newblock Meta-chunking: Learning text segmentation and semantic completion via
+  logical perception.
+\newblock \emph{arXiv preprint arXiv:2410.12788}, 2024.
+\newblock \doi{10.48550/arXiv.2410.12788}.
+\newblock URL \url{https://arxiv.org/abs/2410.12788}.
+
+\end{thebibliography}

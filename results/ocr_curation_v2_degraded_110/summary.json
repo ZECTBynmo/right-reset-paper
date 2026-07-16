@@ -1,0 +1,15 @@
+{
+  "candidate_gold_recall": 0.8519444444444445,
+  "condition": "degraded_110dpi",
+  "gates": {
+    "framework": true,
+    "paper_primary": false,
+    "primary_rr": false
+  },
+  "ocr_character_sequence_ratio": 0.9881456329289191,
+  "ocr_word_count_ratio": 0.9817218146243073,
+  "phase": "evaluation",
+  "records": 276,
+  "seconds": 598.8637550419662,
+  "streams": 60
+}

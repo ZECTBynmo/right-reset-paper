@@ -1,0 +1,33 @@
+# Released artifacts
+
+This directory contains the authoritative artifacts behind the paper. It is
+not an archive of every experiment performed during development.
+
+## Main application
+
+- `ocr_curation_extension_v1_flattened_original/`: flattened-original result.
+- `ocr_curation_extension_v1_primary/`: 180-DPI Apple Vision OCR result.
+- `independent_adjacency_v1_evaluation/`: E5-packed construction control.
+- `ocr_curation_extension_v1_audit.json`: frozen cross-condition audit.
+- `independent_adjacency_v1_audit.json`: construction and evaluation audit.
+
+The corresponding calibration directories, generated corpora, and base scorer
+outputs are included because the audits hash and validate them. The 110-DPI
+degraded-OCR artifacts are supporting audit material, not a main-paper result.
+
+## Mechanism validation
+
+- `native_atom_sweep_v3/`: six-model aggregate and pairwise inference.
+- `native_atom_v3_*/`: saved per-model results and preregistrations.
+- `native_v3_controls/`: layer, position, skip, length, and candidate controls.
+- `native_window_matrix_qwen3_5_4b/`: scoring-window/evaluation-horizon matrix.
+- `native_persistence_qwen3_5_4b/`: strict disjoint-tail test.
+- `reset_conditions_*/`: empty, separator, BOS, and local-prefix controls.
+
+## Runtime
+
+- `qwen3_application_runtime_v1/`: timed Qwen3-4B flattened-record workload and
+  independent count audit.
+
+Every scored result directory contains machine-readable JSON or CSV output and
+the frozen configuration or preregistration used to generate it.

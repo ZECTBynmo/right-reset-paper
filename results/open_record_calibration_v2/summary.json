@@ -1,0 +1,16 @@
+{
+  "penalties": {
+    "embedding_boundary": 0.925,
+    "fixed_192": 0.0,
+    "observed_token_lr": 0.925,
+    "oracle_records": 0.0,
+    "passive_surprisal": 0.875,
+    "random_seeded": 0.575,
+    "right_reset": 0.975,
+    "sentence_192": 0.0
+  },
+  "phase": "calibration",
+  "records": 65,
+  "seconds": 159.01616095897043,
+  "streams": 15
+}

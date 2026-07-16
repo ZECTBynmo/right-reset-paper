@@ -1,0 +1,1330 @@
+{
+  "condition": "degraded_110dpi",
+  "flattening": "OCR observations assigned to hidden source boxes for gold alignment, ordered top-to-bottom, then joined with one ASCII space; geometry and line/page breaks are withheld from chunkers.",
+  "render": {
+    "dpi": 110,
+    "font": "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+    "font_size": 9.5,
+    "format": "jpeg",
+    "layout": "one column; records never split across pages",
+    "leading": 11.5,
+    "quality": 45,
+    "record_gap": 13.0
+  },
+  "source_sha256": "5d1b85e33d4e3deb9b2566d08cb6a5a913ca2263655b421a0c80ffe304026615",
+  "source_streams": "results/open_record_calibration_v2/streams.json",
+  "streams": [
+    {
+      "adjacent_similarities": [
+        0.7754790782928467,
+        0.7824299335479736,
+        0.7773035764694214,
+        0.7972994446754456
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9958257713248638,
+        "mean_confidence": 0.9782608695652174,
+        "observations": 46,
+        "ocr_words": 751,
+        "original_words": 751,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "Histone levels are tightly regulated to prevent harmful effects such as genomic instability and hypersensitivity to DNA-damaging agents due to the accumulation of these highly basic proteins when DNA replication slows down or stops. Although chromosomal histones are stable, excess (non-chromatin bound) histones are rapidly degraded in a Rad53 (radiation sensitive 53) kinase-dependent manner in Saccharomyces cerevisiae. Here we demonstrate that excess histones associate with Rad53 in vivo and seem to undergo modifications such as tyrosine phosphorylation and polyubiquitylation, before their proteolysis by the proteasome. We have identified the Tyr 99 residue of histone H3 as being critical for the efficient ubiquitylation and degradation of this histone. We have also identified the ubiquitin conjugating enzymes (E2) Ubc4 and Ubc5, as well as the ubiquitin ligase (E3) Toml (temperature dependent organization in mitotic nucleus 1), as enzymes involved in the ubiquitylation of excess histones. Regulated histone proteolysis has major implications for the maintenance of epigenetic marks on chromatin, genomic stability and the packaging of sperm DNA.",
+        "Histone variants help specialize chromatin regions; however, their impact on transcriptional regulation is largely unknown. Here, we determined the genome-wide localization and dynamics of Htzl, the yeast histone H2A variant. Htzl localizes to hundreds of repressed/basal Pol Il promoters and prefers TATA-less promoters. Specific Htzl deposition requires the SWRI complex, which largely colocalizes with Htzl. Htzl occupancy correlates with particular histone modifications, and Htzl deposition is partially reliant on GenS (a histone acetyltransferase) and Bdfl, an SWRI complex member that binds acetylated histones. Changes in growth conditions cause a striking redistribution of Htzl from activated to repressed/basal promoters. Furthermore. Htz| promotes full gene activation but does not generally impact repression. Importantly, HtzI releases from purified chromatin in vitro under conditions where H2 and H3 remain associated. We suggest that HtzI-bearing nucleosomes are deposited at repressed/basal promoters but facilitate activation through their susceptibility to loss, thereby helping to expose promoter DNA.",
+        "The transcriptional status of a gene can be maintained through multiple rounds of cell division during development. This epigenetic effect is believed to reflect heritable changes in chromatin folding and histone modifications or variants at target genes, but little is known about how these chromatin features are inherited through cell division. A particular challenge for maintaining transcription states is DNA replication, which disrupts or dilutes chromatin-associated proteins and histone modifications. PRC1-class Polycomb group protein complexes are essential for development and are thought to heritably silence transcription by altering chromatin folding and histone modifications. It is not known whether these complexes and their effects are maintained during DNA replication or subsequently re-established. We find that when PRCI-class Polycomb complex-bound chromatin or DNA is replicated in vitro, Polycomb complexes remain bound to replicated templates. Retention of Polycomb proteins through DNA replication may contribute to maintenance of transcriptional silencing through cell division.",
+        "Nuclear transcription is not restricted to genes but occurs throughout the intergenie and noncoding space of eukaryotic genomes. The functional significance of this widespread noncoding transcription is mostly unknown. We show that Arabidopsis RNA polymerase IVb/Pol V, a multisubunit nuclear enzyme required for siRNA-mediated gene silencing of transposons and other repeats, transcribes intergenic and noncoding sequences, thereby facilitating heterochromatin formation and silencing of overlapping and adjacent genes. Pol IVb/Pol V transcription requires the chromatin-remodeling protein DRD1 but is independent of siRNA biogenesis. However, Pol IV/Pol V transcription and siRNA production are both required to silence transposons, suggesting that Pol IV/Pol V generates RNAs or chromatin structures that serve as scaffolds for siRNA-mediated heterochromatin-forming complexes. Pol IV/Pol V function provides a solution to a paradox of epigenetic control: the need for transcription in order to transcriptionally silence the same region.",
+        "Antisense transcription is widespread in many genomes; however, how much is functional is hotly debated. We are investigating functionality of a set of long noncoding antisense transcripts, collectively called COOLAIR, produced at Arabidopsis FLOWERING LOCUS C (FLC). COOLAIR initiates just downstream of the major sense transcript poly(A) site and terminates either early or extends into the FLC promoter region. We now show that splicing of COOLAIR is functionally important. This was revealed through analysis of a hypomorphic mutation in the core spliceosome component PRPS. The prp8 mutation perturbs a cotranscriptional feedback mechanism linking COOLAIR processing to FLC gene body histone demethylation and reduced FLC transcription. The importance of COOLAIR splicing in this repression mechanism was confirmed by disrupting COOLAIR production and mutating the COOLAIR proximal splice acceptor site. Our findings suggest that altered splicing of a long noncoding transcript can quantitatively modulate gene expression through cotranscriptional coupling mechanisms."
+      ],
+      "queries": [
+        {
+          "query_id": "484",
+          "relevant_indices": [
+            0
+          ],
+          "text": "H4 G94P proteins induce chromatin assembly, which increases free histones."
+        },
+        {
+          "query_id": "1040",
+          "relevant_indices": [
+            1
+          ],
+          "text": "Replacement of histone H2A with H2A.Z accelerates gene activation in yeasts by destabilizing +1 nucleosomes."
+        },
+        {
+          "query_id": "916",
+          "relevant_indices": [
+            2
+          ],
+          "text": "PRC1-bound plasmids sediment at a slower rate in unbound plasmids than in sucrose gradients."
+        },
+        {
+          "query_id": "304",
+          "relevant_indices": [
+            3
+          ],
+          "text": "DMS3 protein enables Pol V transcription in vivo."
+        },
+        {
+          "query_id": "262",
+          "relevant_indices": [
+            4
+          ],
+          "text": "Cis-acting lncRNAs control the expression of genes that are positioned in the vicinity of their transcription sites."
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1161
+        ],
+        [
+          1162,
+          2285
+        ],
+        [
+          2286,
+          3393
+        ],
+        [
+          3394,
+          4434
+        ],
+        [
+          4435,
+          5508
+        ]
+      ],
+      "record_ids": [
+        "14637235",
+        "16626264",
+        "18037805",
+        "14797520",
+        "14610165"
+      ],
+      "record_token_lengths": [
+        251,
+        238,
+        190,
+        215,
+        219
+      ],
+      "stream_id": "calibration_scifact_000",
+      "text": "Histone levels are tightly regulated to prevent harmful effects such as genomic instability and hypersensitivity to DNA-damaging agents due to the accumulation of these highly basic proteins when DNA replication slows down or stops. Although chromosomal histones are stable, excess (non-chromatin bound) histones are rapidly degraded in a Rad53 (radiation sensitive 53) kinase-dependent manner in Saccharomyces cerevisiae. Here we demonstrate that excess histones associate with Rad53 in vivo and seem to undergo modifications such as tyrosine phosphorylation and polyubiquitylation, before their proteolysis by the proteasome. We have identified the Tyr 99 residue of histone H3 as being critical for the efficient ubiquitylation and degradation of this histone. We have also identified the ubiquitin conjugating enzymes (E2) Ubc4 and Ubc5, as well as the ubiquitin ligase (E3) Toml (temperature dependent organization in mitotic nucleus 1), as enzymes involved in the ubiquitylation of excess histones. Regulated histone proteolysis has major implications for the maintenance of epigenetic marks on chromatin, genomic stability and the packaging of sperm DNA. Histone variants help specialize chromatin regions; however, their impact on transcriptional regulation is largely unknown. Here, we determined the genome-wide localization and dynamics of Htzl, the yeast histone H2A variant. Htzl localizes to hundreds of repressed/basal Pol Il promoters and prefers TATA-less promoters. Specific Htzl deposition requires the SWRI complex, which largely colocalizes with Htzl. Htzl occupancy correlates with particular histone modifications, and Htzl deposition is partially reliant on GenS (a histone acetyltransferase) and Bdfl, an SWRI complex member that binds acetylated histones. Changes in growth conditions cause a striking redistribution of Htzl from activated to repressed/basal promoters. Furthermore. Htz| promotes full gene activation but does not generally impact repression. Importantly, HtzI releases from purified chromatin in vitro under conditions where H2 and H3 remain associated. We suggest that HtzI-bearing nucleosomes are deposited at repressed/basal promoters but facilitate activation through their susceptibility to loss, thereby helping to expose promoter DNA. The transcriptional status of a gene can be maintained through multiple rounds of cell division during development. This epigenetic effect is believed to reflect heritable changes in chromatin folding and histone modifications or variants at target genes, but little is known about how these chromatin features are inherited through cell division. A particular challenge for maintaining transcription states is DNA replication, which disrupts or dilutes chromatin-associated proteins and histone modifications. PRC1-class Polycomb group protein complexes are essential for development and are thought to heritably silence transcription by altering chromatin folding and histone modifications. It is not known whether these complexes and their effects are maintained during DNA replication or subsequently re-established. We find that when PRCI-class Polycomb complex-bound chromatin or DNA is replicated in vitro, Polycomb complexes remain bound to replicated templates. Retention of Polycomb proteins through DNA replication may contribute to maintenance of transcriptional silencing through cell division. Nuclear transcription is not restricted to genes but occurs throughout the intergenie and noncoding space of eukaryotic genomes. The functional significance of this widespread noncoding transcription is mostly unknown. We show that Arabidopsis RNA polymerase IVb/Pol V, a multisubunit nuclear enzyme required for siRNA-mediated gene silencing of transposons and other repeats, transcribes intergenic and noncoding sequences, thereby facilitating heterochromatin formation and silencing of overlapping and adjacent genes. Pol IVb/Pol V transcription requires the chromatin-remodeling protein DRD1 but is independent of siRNA biogenesis. However, Pol IV/Pol V transcription and siRNA production are both required to silence transposons, suggesting that Pol IV/Pol V generates RNAs or chromatin structures that serve as scaffolds for siRNA-mediated heterochromatin-forming complexes. Pol IV/Pol V function provides a solution to a paradox of epigenetic control: the need for transcription in order to transcriptionally silence the same region. Antisense transcription is widespread in many genomes; however, how much is functional is hotly debated. We are investigating functionality of a set of long noncoding antisense transcripts, collectively called COOLAIR, produced at Arabidopsis FLOWERING LOCUS C (FLC). COOLAIR initiates just downstream of the major sense transcript poly(A) site and terminates either early or extends into the FLC promoter region. We now show that splicing of COOLAIR is functionally important. This was revealed through analysis of a hypomorphic mutation in the core spliceosome component PRPS. The prp8 mutation perturbs a cotranscriptional feedback mechanism linking COOLAIR processing to FLC gene body histone demethylation and reduced FLC transcription. The importance of COOLAIR splicing in this repression mechanism was confirmed by disrupting COOLAIR production and mutating the COOLAIR proximal splice acceptor site. Our findings suggest that altered splicing of a long noncoding transcript can quantitatively modulate gene expression through cotranscriptional coupling mechanisms."
+    },
+    {
+      "adjacent_similarities": [
+        0.9248861074447632,
+        0.9111371040344238
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9990033884791708,
+        "mean_confidence": 1.0,
+        "observations": 21,
+        "ocr_words": 380,
+        "original_words": 380,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "Calorie restriction slows aging and increases life span in many organisms. In yeast, a mechanistic explanation has been proposed whereby calorie restriction slows aging by activating Sir2. Here we report the identification of a Sir2-independent pathway responsible for a majority of the longevity benefit associated with calorie restriction. Deletion of FOB1 and overexpression of SIR2 have been previously found to increase life span by reducing the levels of toxic rDNA circles in aged mother cells. We find that combining calorie restriction with either of these genetic interventions dramatically enhances longevity, resulting in the longest-lived yeast strain reported thus far. Further, calorie restriction results in a greater life span extension in cells lacking both Sir2 and Fobl than in cells where Sir2 is present. These findings indicate that Sir2 and calorie restriction act in parallel pathways to promote longevity in yeast and, perhaps. higher eukaryotes",
+        "Calorie restriction extends life-span in a wide variety of organisms. Although it has been suggested that calorie restriction may work by reducing the levels of reactive oxygen species produced during respiration, the mechanism by which this regimen slows aging is uncertain. Here, we mimicked calorie restriction in yeast by physiological or genetic means and showed a substantial extension in life-span. This extension was not observed in strains mutant for SIR2 (which encodes the silencing protein Sir2p) or NPT1 (a gene in a pathway in the synthesis of NAD, the oxidized form of nicotinamide adenine dinucleotide). These findings suggest that the increased longevity induced by calorie restriction requires the activation of Sir2p by NAD.",
+        "Calorie restriction (CR) extends lifespan in a wide spectrum of organisms and is the only regimen known to lengthen the lifespan of mammals. We established a model of CR in budding yeast Saccharomyces cerevisiae. In this system, lifespan can be extended by limiting glucose or by reducing the activity of the glucose-sensing cyclic-AMP-dependent kinase (PKA). Lifespan extension in a mutant with reduced PKA activity requires Sir2 and NAD (nicotinamide adenine dinucleotide). In this study we explore how CR activates Sir2 to extend lifespan. Here we show that the shunting of carbon metabolism toward the mitochondrial tricarboxylic acid cycle and the concomitant increase in respiration play a central part in this process. We discuss how this metabolic strategy may apply to CR in animals."
+      ],
+      "queries": [
+        {
+          "query_id": "472",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text": "Glucose restriction to 0.05% reduces RLS (replicative life span) by 20-40% in S. cerevisiae."
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          971
+        ],
+        [
+          972,
+          1715
+        ],
+        [
+          1716,
+          2508
+        ]
+      ],
+      "record_ids": [
+        "7185591",
+        "26330861",
+        "4414481"
+      ],
+      "record_token_lengths": [
+        177,
+        148,
+        169
+      ],
+      "stream_id": "calibration_scifact_001",
+      "text": "Calorie restriction slows aging and increases life span in many organisms. In yeast, a mechanistic explanation has been proposed whereby calorie restriction slows aging by activating Sir2. Here we report the identification of a Sir2-independent pathway responsible for a majority of the longevity benefit associated with calorie restriction. Deletion of FOB1 and overexpression of SIR2 have been previously found to increase life span by reducing the levels of toxic rDNA circles in aged mother cells. We find that combining calorie restriction with either of these genetic interventions dramatically enhances longevity, resulting in the longest-lived yeast strain reported thus far. Further, calorie restriction results in a greater life span extension in cells lacking both Sir2 and Fobl than in cells where Sir2 is present. These findings indicate that Sir2 and calorie restriction act in parallel pathways to promote longevity in yeast and, perhaps. higher eukaryotes Calorie restriction extends life-span in a wide variety of organisms. Although it has been suggested that calorie restriction may work by reducing the levels of reactive oxygen species produced during respiration, the mechanism by which this regimen slows aging is uncertain. Here, we mimicked calorie restriction in yeast by physiological or genetic means and showed a substantial extension in life-span. This extension was not observed in strains mutant for SIR2 (which encodes the silencing protein Sir2p) or NPT1 (a gene in a pathway in the synthesis of NAD, the oxidized form of nicotinamide adenine dinucleotide). These findings suggest that the increased longevity induced by calorie restriction requires the activation of Sir2p by NAD. Calorie restriction (CR) extends lifespan in a wide spectrum of organisms and is the only regimen known to lengthen the lifespan of mammals. We established a model of CR in budding yeast Saccharomyces cerevisiae. In this system, lifespan can be extended by limiting glucose or by reducing the activity of the glucose-sensing cyclic-AMP-dependent kinase (PKA). Lifespan extension in a mutant with reduced PKA activity requires Sir2 and NAD (nicotinamide adenine dinucleotide). In this study we explore how CR activates Sir2 to extend lifespan. Here we show that the shunting of carbon metabolism toward the mitochondrial tricarboxylic acid cycle and the concomitant increase in respiration play a central part in this process. We discuss how this metabolic strategy may apply to CR in animals."
+    },
+    {
+      "adjacent_similarities": [
+        0.8061599731445312,
+        0.7530308365821838,
+        0.8661191463470459
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9848640036417435,
+        "mean_confidence": 1.0,
+        "observations": 36,
+        "ocr_words": 596,
+        "original_words": 615,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "Hutchinson-Gilford progeria syndrome (HGPS) is a childhood premature aging disease caused by a spontaneous point mutation in lamin A (encoded by LMNA), one of the major architectural elements of the mammalian cell nucleus. The HGPS mutation activates an aberrant cryptic splice site in LMNA pre-mRNA, leading to synthesis of a truncated lamin A protein and concomitant reduction in wild-type lamin A. Fibroblasts from individuals with HGPS have severe morphological abnormalities in nuclear envelope wild-type lamin A protein does not rescue the cellular disease symptoms. The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site. Upon splicing correction, HGPS fibroblasts assume normal nuclear morphology, the aberrant nuclear distribution and cellular levels of lamina-associated proteins are rescued, defects in heterochromatin-specific histone modifications are corrected and proper expression of several misregulated genes is reestablished. Our results establish proof of principle for the correction of the premature aging phenotype in individuals with HGPS.",
+        "Reprogramming somatic cells to induced pluripotent stem cells (iPSCs) resets their identity back to an embryonic age and, thus, presents a significant hurdle for modeling late-onset disorders. In this study, we describe a strategy for inducing aging-related features in human iPSC-derived lineages and apply it to the modeling of Parkinson's disease (PD). Our approach involves expression of progerin, a truncated form of lamin A associated with premature aging. We found that expression of progerin in iPSC-derived fibroblasts and neurons induces multiple aging-related markers and characteristics, including dopamine-specific phenotypes such as neuromelanin accumulation. Induced aging in PD iPSC-derived dopamine neurons revealed disease phenotypes that require both aging and genetic susceptibility, such as pronounced dendrite degeneration, progressive loss of tyrosine hydroxylase (TH) expression, and enlarged mitochondria or Lewy-body-precursor inclusions. Thus, our study suggests that progerin-induced aging can be used to reveal late-onset age-related disease features in hiPSC-based disease models.",
+        "Induced pluripotent stem cells (iPSCs) are commonly generated by transduction of Oct4, Sox2, KIf4, and Myc (OSKM) into cells. Although iPSCs are pluripotent, they frequently exhibit high variation in terms of quality, as measured in mice by chimera contribution and tetraploid complementation. Reliably high-quality iPSCs will be needed for future therapeutic applications. Here. we show that one major determinant of iPSC quality is the combination of reprogramming factors used. Based on tetraploid complementation, we found that ectopic expression of Sall4, Nanog, Esrrb, and Lin28 (SNEL) in mouse embryonic fibroblasts (MEFs) generated high-quality iPSCs more efficiently than other combinations of factors including OSKM. Although differentially methylated regions, transcript number of master regulators, establishment of specific superenhancers, and global aneuploidy were comparable between high- and low-quality lines, aberrant gene expression, trisomy of chromosome 8, and abnormal H2A.X deposition were distinguishing features that could potentially also be applicable to human",
+        "Since the initial discovery that OCT4, SOX2, KLF4, and c-MYC overexpression sufficed for the induction of pluripotency in somatic cells, methodologies replacing the original factors have enhanced our understanding of the reprogramming process. However, unlike in mouse, OCT4 has not been replaced successfully during reprogramming of human cells. Here we report on a strategy to accomplish this replacement. Through a combination of transcriptome and bioinformatic analysis we have identified factors previously characterized as being lineage specifiers that are able to replace OCT4 and SOX2 in the reprogramming of human fibroblasts. Our results show that it is possible to replace OCT4 and SOX2 simultaneously with alternative lineage specifiers in the reprogramming of human cells. At a broader level, they also support a model in which counteracting lineage specification networks underlies the induction of pluripotency"
+      ],
+      "queries": [
+        {
+          "query_id": "466",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Genomic sequences involved in alternative splicing responsible for Hutchinson-Gilford progeria syndrome (HGPS) are abundant in the ''progerinonly'' allele of Lmna knock-in models."
+        },
+        {
+          "query_id": "979",
+          "relevant_indices": [
+            1
+          ],
+          "text": "Progerin induces premature aging in stem cells."
+        },
+        {
+          "query_id": "369",
+          "relevant_indices": [
+            2
+          ],
+          "text": "Ectopic expression of Sall4, Nanog, Esrrb, and Lin28 generates induced pluripotent stem cells from mouse embryonic fibroblasts more efficiently than other factor combinations."
+        },
+        {
+          "query_id": "1038",
+          "relevant_indices": [
+            3
+          ],
+          "text": "Replacement of OCT4 and SOX2 genes with GATA3 is not capable of reprogramming human cells."
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1203
+        ],
+        [
+          1204,
+          2314
+        ],
+        [
+          2315,
+          3403
+        ],
+        [
+          3404,
+          4329
+        ]
+      ],
+      "record_ids": [
+        "22544171",
+        "11659421",
+        "6826100",
+        "16287725"
+      ],
+      "record_token_lengths": [
+        254,
+        224,
+        243,
+        183
+      ],
+      "stream_id": "calibration_scifact_002",
+      "text": "Hutchinson-Gilford progeria syndrome (HGPS) is a childhood premature aging disease caused by a spontaneous point mutation in lamin A (encoded by LMNA), one of the major architectural elements of the mammalian cell nucleus. The HGPS mutation activates an aberrant cryptic splice site in LMNA pre-mRNA, leading to synthesis of a truncated lamin A protein and concomitant reduction in wild-type lamin A. Fibroblasts from individuals with HGPS have severe morphological abnormalities in nuclear envelope wild-type lamin A protein does not rescue the cellular disease symptoms. The mutant LMNA mRNA and lamin A protein can be efficiently eliminated by correction of the aberrant splicing event using a modified oligonucleotide targeted to the activated cryptic splice site. Upon splicing correction, HGPS fibroblasts assume normal nuclear morphology, the aberrant nuclear distribution and cellular levels of lamina-associated proteins are rescued, defects in heterochromatin-specific histone modifications are corrected and proper expression of several misregulated genes is reestablished. Our results establish proof of principle for the correction of the premature aging phenotype in individuals with HGPS. Reprogramming somatic cells to induced pluripotent stem cells (iPSCs) resets their identity back to an embryonic age and, thus, presents a significant hurdle for modeling late-onset disorders. In this study, we describe a strategy for inducing aging-related features in human iPSC-derived lineages and apply it to the modeling of Parkinson's disease (PD). Our approach involves expression of progerin, a truncated form of lamin A associated with premature aging. We found that expression of progerin in iPSC-derived fibroblasts and neurons induces multiple aging-related markers and characteristics, including dopamine-specific phenotypes such as neuromelanin accumulation. Induced aging in PD iPSC-derived dopamine neurons revealed disease phenotypes that require both aging and genetic susceptibility, such as pronounced dendrite degeneration, progressive loss of tyrosine hydroxylase (TH) expression, and enlarged mitochondria or Lewy-body-precursor inclusions. Thus, our study suggests that progerin-induced aging can be used to reveal late-onset age-related disease features in hiPSC-based disease models. Induced pluripotent stem cells (iPSCs) are commonly generated by transduction of Oct4, Sox2, KIf4, and Myc (OSKM) into cells. Although iPSCs are pluripotent, they frequently exhibit high variation in terms of quality, as measured in mice by chimera contribution and tetraploid complementation. Reliably high-quality iPSCs will be needed for future therapeutic applications. Here. we show that one major determinant of iPSC quality is the combination of reprogramming factors used. Based on tetraploid complementation, we found that ectopic expression of Sall4, Nanog, Esrrb, and Lin28 (SNEL) in mouse embryonic fibroblasts (MEFs) generated high-quality iPSCs more efficiently than other combinations of factors including OSKM. Although differentially methylated regions, transcript number of master regulators, establishment of specific superenhancers, and global aneuploidy were comparable between high- and low-quality lines, aberrant gene expression, trisomy of chromosome 8, and abnormal H2A.X deposition were distinguishing features that could potentially also be applicable to human Since the initial discovery that OCT4, SOX2, KLF4, and c-MYC overexpression sufficed for the induction of pluripotency in somatic cells, methodologies replacing the original factors have enhanced our understanding of the reprogramming process. However, unlike in mouse, OCT4 has not been replaced successfully during reprogramming of human cells. Here we report on a strategy to accomplish this replacement. Through a combination of transcriptome and bioinformatic analysis we have identified factors previously characterized as being lineage specifiers that are able to replace OCT4 and SOX2 in the reprogramming of human fibroblasts. Our results show that it is possible to replace OCT4 and SOX2 simultaneously with alternative lineage specifiers in the reprogramming of human cells. At a broader level, they also support a model in which counteracting lineage specification networks underlies the induction of pluripotency"
+    },
+    {
+      "adjacent_similarities": [
+        0.8151824474334717,
+        0.7593376636505127
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9981718464351006,
+        "mean_confidence": 0.9814814814814815,
+        "observations": 27,
+        "ocr_words": 447,
+        "original_words": 447,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "Chemokines orchestrate immune cell trafficking by eliciting either directed or random migration and by activating integrins in order to induce cell adhesion. Analyzing dendritic cell (DC) migration, we showed that these distinct cellular responses depended on the mode of chemokine presentation within tissues. The surface-immobilized form of the chemokine CCL.21, the heparan sulfate-anchoring ligand of the CC-chemokine receptor 7 (CCR7), caused random movement of DCs that was confined to the chemokine-presenting surface because it triggered integrin-mediated adhesion. Upon direct contact with CCL21, DCs truncated the anchoring residues of CCL21, thereby releasing it from the solid phase. Soluble CCL21 functionally resembles the second CCR7 ligand, CCL19, which lacks anchoring residues and forms soluble gradients. Both soluble CCR7 ligands triggered chemotactic movement, but not surface adhesion. Adhesive random migration and directional steering cooperate to produce dynamic but spatially restricted locomotion patterns closely resembling the cellular dynamics observed in secondary lymphoid organs.",
+        "To initiate adaptive immunity, dendritic cells (DCs) move from parenchymal tissues to lymphoid organs by migrating along stromal scaffolds that display the glycoprotein podoplanin (PDPN). PDPN is expressed by lymphatic endothelial and fibroblastic reticular cells and promotes blood-lymph separation during development by activating the C-type lectin receptor. CLEC-2, on platelets. Here, we describe a role for CLEC-2 in the morphodynamic behavior and motility of DCs. CLEC-2 deficiency in DCs impaired their entry into lymphatics and trafficking to and within lymph nodes, thereby reducing T cell priming. CLEC-2 engagement of PDPN was necessary for DCs to spread and migrate along stromal surfaces and sufficient to induce membrane protrusions. CLEC-2 activation triggered cell spreading via downregulation of RhoA activity and myosin light-chain phosphorylation and triggered F-actin-rich protrusions via Vav signaling and Racl activation. Thus, activation of CLEC-2 by PDPN rearranges the actin cytoskeleton in DCs to promote efficient motility along stromal surfaces.",
+        "Turnover of integrin-based focal adhesions (FAs) with the extracellular matrix (ECM) is essential for coordinated cell movement. In collectively migrating human keratinocytes, FAs assemble near the leading edge, grow and mature as a result of contractile forces and disassemble underneath the advancing cell body. We report that clustering of microtubule-associated CLASP1 and CLASP2 proteins around FAs temporally correlates with FA turnover. CLASPs and LLSP (also known as PHLDB2), which recruits CLASPs to FAs, facilitate FA disassembly. CLASPs are further required for FA-associated ECM degradation, and matrix metalloprotease inhibition slows FA disassembly similarly to CLASP or PHLDB2 (LLS) depletion. Finally, CLASP-mediated microtubule tethering at FAs establishes an FA-directed transport pathway for delivery, docking and localized fusion of exocytic vesicles near FAs. We propose that CLASPs couple microtubule organization, vesicle transport and cell interactions with the ECM, establishing a local secretion pathway that facilitates FA turnover by severing cell-matrix connections."
+      ],
+      "queries": [
+        {
+          "query_id": "197",
+          "relevant_indices": [
+            0
+          ],
+          "text": "CCL19 is a ligand for CCR7."
+        },
+        {
+          "query_id": "1153",
+          "relevant_indices": [
+            1
+          ],
+          "text": "The C-type lectin receptor (CLEC-2) rearranges the actin cytoskeleton in dendritic cells to promote efficient motility along stromal surfaces."
+        },
+        {
+          "query_id": "1229",
+          "relevant_indices": [
+            2
+          ],
+          "text": "The microtubule-dependent delivery and secretion of matrix metalloproteases (MMPs) is partially responsible for the disassembly of adhesion sites."
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1112
+        ],
+        [
+          1113,
+          2186
+        ],
+        [
+          2187,
+          3282
+        ]
+      ],
+      "record_ids": [
+        "2177022",
+        "7370282",
+        "1676568"
+      ],
+      "record_token_lengths": [
+        235,
+        250,
+        240
+      ],
+      "stream_id": "calibration_scifact_003",
+      "text": "Chemokines orchestrate immune cell trafficking by eliciting either directed or random migration and by activating integrins in order to induce cell adhesion. Analyzing dendritic cell (DC) migration, we showed that these distinct cellular responses depended on the mode of chemokine presentation within tissues. The surface-immobilized form of the chemokine CCL.21, the heparan sulfate-anchoring ligand of the CC-chemokine receptor 7 (CCR7), caused random movement of DCs that was confined to the chemokine-presenting surface because it triggered integrin-mediated adhesion. Upon direct contact with CCL21, DCs truncated the anchoring residues of CCL21, thereby releasing it from the solid phase. Soluble CCL21 functionally resembles the second CCR7 ligand, CCL19, which lacks anchoring residues and forms soluble gradients. Both soluble CCR7 ligands triggered chemotactic movement, but not surface adhesion. Adhesive random migration and directional steering cooperate to produce dynamic but spatially restricted locomotion patterns closely resembling the cellular dynamics observed in secondary lymphoid organs. To initiate adaptive immunity, dendritic cells (DCs) move from parenchymal tissues to lymphoid organs by migrating along stromal scaffolds that display the glycoprotein podoplanin (PDPN). PDPN is expressed by lymphatic endothelial and fibroblastic reticular cells and promotes blood-lymph separation during development by activating the C-type lectin receptor. CLEC-2, on platelets. Here, we describe a role for CLEC-2 in the morphodynamic behavior and motility of DCs. CLEC-2 deficiency in DCs impaired their entry into lymphatics and trafficking to and within lymph nodes, thereby reducing T cell priming. CLEC-2 engagement of PDPN was necessary for DCs to spread and migrate along stromal surfaces and sufficient to induce membrane protrusions. CLEC-2 activation triggered cell spreading via downregulation of RhoA activity and myosin light-chain phosphorylation and triggered F-actin-rich protrusions via Vav signaling and Racl activation. Thus, activation of CLEC-2 by PDPN rearranges the actin cytoskeleton in DCs to promote efficient motility along stromal surfaces. Turnover of integrin-based focal adhesions (FAs) with the extracellular matrix (ECM) is essential for coordinated cell movement. In collectively migrating human keratinocytes, FAs assemble near the leading edge, grow and mature as a result of contractile forces and disassemble underneath the advancing cell body. We report that clustering of microtubule-associated CLASP1 and CLASP2 proteins around FAs temporally correlates with FA turnover. CLASPs and LLSP (also known as PHLDB2), which recruits CLASPs to FAs, facilitate FA disassembly. CLASPs are further required for FA-associated ECM degradation, and matrix metalloprotease inhibition slows FA disassembly similarly to CLASP or PHLDB2 (LLS) depletion. Finally, CLASP-mediated microtubule tethering at FAs establishes an FA-directed transport pathway for delivery, docking and localized fusion of exocytic vesicles near FAs. We propose that CLASPs couple microtubule organization, vesicle transport and cell interactions with the ECM, establishing a local secretion pathway that facilitates FA turnover by severing cell-matrix connections."
+    },
+    {
+      "adjacent_similarities": [
+        0.7946561574935913,
+        0.8010646104812622,
+        0.771971583366394,
+        0.7352194786071777
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9976497132650183,
+        "mean_confidence": 1.0,
+        "observations": 43,
+        "ocr_words": 778,
+        "original_words": 777,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "Live attenuated simian immunodeficiency virus (SIV) vaccines (LA Vs) remain the most efficacious of all vaccines in nonhuman primate models of HIV and AIDS, yet the basis of their robust protection remains poorly understood. Here we show that the degree of LAV-mediated protection against intravenous wild-type SIVmac239 challenge strongly correlates with the magnitude and function of SIV-specific, effector-differentiated T cells in the lymph node but not with the responses of such T cells in the blood or with other cellular, humoral and innate immune parameters. We found that maintenance of protective T cell responses is associated with persistent LAV replication in the lymph node, which occurs almost exclusively in follicular helper T cells. Thus, effective LAVs maintain lymphoid tissue-based, effector-differentiated, SIV-specific T cells that intercept and suppress early wild-type SIV amplification and, if present in sufficient frequencies, can completely control and perhaps clear infection, an observation that provides a rationale for the development of safe, persistent vectors that can elicit and maintain such responses.",
+        "HIV causes a chronic infection characterized by depletion of CD4(+) T lymphocytes and the development of opportunistic infections. Despite drugs that inhibit viral spread, HIV infection has been difficult to cure because of uncharacterized reservoirs of infected cells that are resistant to highly active antiretroviral therapy (HAART) and the immune response. Here we used CD34(+) cells from infected people as well as in vitro studies of wild-type HIV to show infection and killing of CD34(+) multipotent hematopoietic progenitor cells (HPCs). In some HPCs, we detected latent infection that stably persisted in cell culture until viral gene expression was activated by differentiation factors. A unique reporter HIV that directly detects latently infected cells in vitro confirmed the presence of distinct populations of active and latently infected HPCs. These findings have major implications for understanding HIV bone marrow pathology and the mechanisms by which HIV causes persistent infection.",
+        "To explore the mechanism by which herpes simplex virus (HSV)-2 infection is related to HIV-1 acquisition, we conducted in situ analysis of the cellular infiltrate from sequential biopsies of HSV-2 lesions from patients on and off antiviral therapy. CD4(+) and CD8(+) T cells and a mixed population of plasmacytoid and myeloid dendritic cells (DCs), including cells expressing the C-type lectin receptor DC-SIGN, persisted at sites of HSV-2 reactivation for months after healing, even with daily antiviral therapy. The CD4(+) T cells that persisted reacted to HSV-2 antigen, were enriched for expression of the chemokine receptor CCRS, and were contiguous to DCs expressing the interleukin-3 receptor CD123 or DC-SIGN. Ex vivo infection with a CCR5-tropic strain of HIV-1 revealed greater concentrations of integrated HIV-I DNA in cells derived from healed genital lesion biopsies than in cells from control skin biopsies. The persistence and enrichment of HIV receptor-positive inflammatory cells in the genitalia help explain the inability of anti-HSV-2 therapy to reduce HIV acquisition.",
+        "Viral replication and microbial translocation from the gut to the blood during HIV infection lead to hyperimmune activation, which contributes to the decline in CD4+ T cell numbers during HIV infection. Programmed death-1 (PD-1) and interleukin-10 (IL-10) are both upregulated during HIV infection. Blocking interactions between PD-1 and programmed death ligand-1 (PD-Ll) and between IL-10 and IL-10 receptor (IL-10R) results in viral clearance and improves T cell function in animal models of chronic viral infections. Here we show that high amounts of microbial products and inflammatory cytokines in the plasma of HIV-infected subjects lead to upregulation of PD-1 expression on monocytes that correlates with high plasma concentrations of IL-10. Triggering of PD-1 expressed on monocytes by PD-LI expressed on various cell types induced IL-10 production and led to reversible CD4+ T cell dysfunction. We describe a new function for PD-1 whereby microbial products inhibit T cell expansion and function by upregulating PD-1 levels and IL-10 production by monocytes after binding of PD-1 by PD-LI.",
+        "Inflammation induced by recognition of pathogen-associated molecular patterns markedly affects subsequent adaptive responses. We asked whether the adaptive immune system can also affect the character and magnitude of innate inflammatory responses. We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (ICs) in the lung and that, during influenza infection, this leads to early control of virus. Memory CD4+ T cell-induced IICs and viral control require cognate antigen recognition and are optimal when memory cells are either T helper type: 1 (THI) or TH17 polarized but are independent of interferon-y (IFN-y) and tumor necrosis factor-a (TNF-a) production and do not require activation of conserved pathogen recognition pathways. This represents a previously undescribed mechanism by which memory CD4+ T cells induce an early innate response that enhances immune protection against pathogens."
+      ],
+      "queries": [
+        {
+          "query_id": "694",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Lice attenuated SIV vaccines induce a stronger antigen-specific T cell response in lymph node cells."
+        },
+        {
+          "query_id": "43",
+          "relevant_indices": [
+            1
+          ],
+          "text": "A low percentage of hematopoietic progenitor cells are susceptible to HIV-1 infection ex vivo."
+        },
+        {
+          "query_id": "934",
+          "relevant_indices": [
+            2
+          ],
+          "text": "Perigenital skin is not the primary site of HIV acquisition."
+        },
+        {
+          "query_id": "547",
+          "relevant_indices": [
+            3
+          ],
+          "text": "IL-10 production by monocytes inhibits CD4 + T cell response."
+        },
+        {
+          "query_id": "379",
+          "relevant_indices": [
+            4
+          ],
+          "text": "Enhanced early production of inflammatory chemokines damages viral control in the lung."
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1141
+        ],
+        [
+          1142,
+          2144
+        ],
+        [
+          2145,
+          3234
+        ],
+        [
+          3235,
+          4334
+        ],
+        [
+          4335,
+          5319
+        ]
+      ],
+      "record_ids": [
+        "1071991",
+        "7224723",
+        "8563659",
+        "10648422",
+        "19005293"
+      ],
+      "record_token_lengths": [
+        224,
+        194,
+        246,
+        251,
+        200
+      ],
+      "stream_id": "calibration_scifact_004",
+      "text": "Live attenuated simian immunodeficiency virus (SIV) vaccines (LA Vs) remain the most efficacious of all vaccines in nonhuman primate models of HIV and AIDS, yet the basis of their robust protection remains poorly understood. Here we show that the degree of LAV-mediated protection against intravenous wild-type SIVmac239 challenge strongly correlates with the magnitude and function of SIV-specific, effector-differentiated T cells in the lymph node but not with the responses of such T cells in the blood or with other cellular, humoral and innate immune parameters. We found that maintenance of protective T cell responses is associated with persistent LAV replication in the lymph node, which occurs almost exclusively in follicular helper T cells. Thus, effective LAVs maintain lymphoid tissue-based, effector-differentiated, SIV-specific T cells that intercept and suppress early wild-type SIV amplification and, if present in sufficient frequencies, can completely control and perhaps clear infection, an observation that provides a rationale for the development of safe, persistent vectors that can elicit and maintain such responses. HIV causes a chronic infection characterized by depletion of CD4(+) T lymphocytes and the development of opportunistic infections. Despite drugs that inhibit viral spread, HIV infection has been difficult to cure because of uncharacterized reservoirs of infected cells that are resistant to highly active antiretroviral therapy (HAART) and the immune response. Here we used CD34(+) cells from infected people as well as in vitro studies of wild-type HIV to show infection and killing of CD34(+) multipotent hematopoietic progenitor cells (HPCs). In some HPCs, we detected latent infection that stably persisted in cell culture until viral gene expression was activated by differentiation factors. A unique reporter HIV that directly detects latently infected cells in vitro confirmed the presence of distinct populations of active and latently infected HPCs. These findings have major implications for understanding HIV bone marrow pathology and the mechanisms by which HIV causes persistent infection. To explore the mechanism by which herpes simplex virus (HSV)-2 infection is related to HIV-1 acquisition, we conducted in situ analysis of the cellular infiltrate from sequential biopsies of HSV-2 lesions from patients on and off antiviral therapy. CD4(+) and CD8(+) T cells and a mixed population of plasmacytoid and myeloid dendritic cells (DCs), including cells expressing the C-type lectin receptor DC-SIGN, persisted at sites of HSV-2 reactivation for months after healing, even with daily antiviral therapy. The CD4(+) T cells that persisted reacted to HSV-2 antigen, were enriched for expression of the chemokine receptor CCRS, and were contiguous to DCs expressing the interleukin-3 receptor CD123 or DC-SIGN. Ex vivo infection with a CCR5-tropic strain of HIV-1 revealed greater concentrations of integrated HIV-I DNA in cells derived from healed genital lesion biopsies than in cells from control skin biopsies. The persistence and enrichment of HIV receptor-positive inflammatory cells in the genitalia help explain the inability of anti-HSV-2 therapy to reduce HIV acquisition. Viral replication and microbial translocation from the gut to the blood during HIV infection lead to hyperimmune activation, which contributes to the decline in CD4+ T cell numbers during HIV infection. Programmed death-1 (PD-1) and interleukin-10 (IL-10) are both upregulated during HIV infection. Blocking interactions between PD-1 and programmed death ligand-1 (PD-Ll) and between IL-10 and IL-10 receptor (IL-10R) results in viral clearance and improves T cell function in animal models of chronic viral infections. Here we show that high amounts of microbial products and inflammatory cytokines in the plasma of HIV-infected subjects lead to upregulation of PD-1 expression on monocytes that correlates with high plasma concentrations of IL-10. Triggering of PD-1 expressed on monocytes by PD-LI expressed on various cell types induced IL-10 production and led to reversible CD4+ T cell dysfunction. We describe a new function for PD-1 whereby microbial products inhibit T cell expansion and function by upregulating PD-1 levels and IL-10 production by monocytes after binding of PD-1 by PD-LI. Inflammation induced by recognition of pathogen-associated molecular patterns markedly affects subsequent adaptive responses. We asked whether the adaptive immune system can also affect the character and magnitude of innate inflammatory responses. We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (ICs) in the lung and that, during influenza infection, this leads to early control of virus. Memory CD4+ T cell-induced IICs and viral control require cognate antigen recognition and are optimal when memory cells are either T helper type: 1 (THI) or TH17 polarized but are independent of interferon-y (IFN-y) and tumor necrosis factor-a (TNF-a) production and do not require activation of conserved pathogen recognition pathways. This represents a previously undescribed mechanism by which memory CD4+ T cells induce an early innate response that enhances immune protection against pathogens."
+    },
+    {
+      "adjacent_similarities": [
+        0.7591657638549805,
+        0.8118376731872559,
+        0.825446367263794,
+        0.9535272717475891
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9775020678246484,
+        "mean_confidence": 0.9897959183673469,
+        "observations": 49,
+        "ocr_words": 841,
+        "original_words": 877,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "The global area covered with transgenic (genetically modified) crops has rapidly increased since their introduction in the mid-1990s. Most of these crops have been rendered herbicide resistant, for which it can be envisaged that the modification has an impact on the profile and level of herbicide residues within these crops. In this article, the four main categories of herbicide resistance, including resistance to acetolactate-synthase inhibitors, bromoxynil, glufosinate and glyphosate, are reviewed. The topics considered are the molecular mechanism underlying the herbicide resistance, the nature and levels of the residues formed and their impact on the residue definition and maximum residue limits (MRLs) defined by the Codex Alimentarius Commission and national authorities. No general conclusions can be drawn concerning the nature and level of residues, which has to be done on a case-by-case basis. International residue definitions and MRLs are still lacking for some herbicide-crop combinations, and harmonisation is therefore recommended. Copyright \u00a9 2011 Society of Chemical Industry.",
+        "Pesticides associated to genetically modified foods (PAGMF), are engineered to tolerate herbicides such as glyphosate (GLY P) and gluphosinate (GLUF) or insecticides such as the bacterial toxin bacillus thuringiensis (Bt). The aim of this study was to evaluate the correlation between maternal and fetal exposure, and to determine exposure leveis of GLYP and its metabolite aminomethyl phosphoric acid (AMPA), GLUF and its metabolite 3-methylphosphinicopropionic acid (3-MPPA) and CrylAb protein (a Bt toxin) in Eastern Townships of Quebec, Canada. Blood of thirty pregnant women (PW) and thirty-nine nonpregnant women (NPW) were studied. Serum GLYP and GLUF were detected in NPW and not detected in PW. Serum 3-MPPA and CryAbl toxin were detected in PW. their fetuses and NPW. This is the first study to reveal the presence of circulating PAGMF in women with and without pregnancy, paving the way for a new field in reproductive toxicology including nutrition and utero-placental toxicities. Copyright \u00a9 2011 Elsevier Inc. All rights reserved.",
+        "Roundup is a glyphosate-based herbicide used worldwide, including on most genetically modified plants that have been designed to tolerate it. Its residues may thus enter the food chain, and glyphosate is found as a contaminant in rivers. Some agricultural workers using glyphosate have pregnancy problems, but its mechanism of action in mammals is questioned. Here we show that glyphosate is toxic to human placental JEG3 cells within 18 hr with concentrations lower than those found with agricultural use, and this effect increases with concentration and time or in the presence of Roundup adjuvants. Surprisingly, Roundup is always more toxic than its active ingredient. We tested the effects of glyphosate and Roundup at lower nontoxic concentrations on aromatase, the enzyme responsible for estrogen synthesis. The glyphosate-based herbicide disrupts aromatase activity and mRNA levels and interacts with the active site of the purified enzyme, but the effects of glyphosate are facilitated by the Roundup formulation in microsomes or in cell culture. We conclude that endocrine and toxic effects of Roundup, not just glyphosate, can be observed in mammals. We suggest that the presence of Roundup adjuvants enhances glyphosate bioavailability and/or bioaccumulation.",
+        "The United States Environmental Protection Agency and other regulatory agencies around the world have registered glyphosate as a broad-spectrum herbicide for use on multiple food and non-food use crops. Glyphosate is widely considered by regulatory glyphosate is associated causally with cancer risk in humans. We also reviewed relevant methodological and biomonitoring studies of glyphosate. Seven cohort studies and fourteen case-control studies examined the association between glyphosate and one or more cancer outcomes. Our review found no consistent pattern of positive associations indicating a causal relationship between total cancer (in adults or children) or any site-specific cancer and exposure to glyphosate. Data from biomonitoring studies underscore the importance of exposure assessment in epidemiologic studies, and indicate that studies should incorporate not only duration and frequency of pesticide use, but also type of pesticide formulation. Because generic exposure assessments likely lead to exposure misclassification, it is recommended that exposure algorithms be validated with biomonitoring data. Copyright \u00a9 2012 Elsevier Inc. All rights reserved.",
+        "The United States (US) Environmental Protection Agency (EPA) and other regulatory agencies around the world have registered glyphosate as a broad-spectrum herbicide for use on multiple food and non-food use crops. To examine potential health risks in humans, we searched and reviewed the literature to evaluate whether exposure to glyphosate is associated causally with non-cancer health risks in humans. We also reviewed biomonitoring studies of glyphosate to allow for a more comprehensive discussion of issues related to exposure assessment and misclassification. Cohort, case-control and cross-sectional studies on glyphosate and non-cancer outcomes evaluated a variety of endpoints, including non-cancer respiratory conditions, diabetes, myocardial infarction, reproductive and developmental outcomes, rheumatoid arthritis, thyroid disease, and Parkinson's disease. Our review found no evidence of a consistent pattern of positive associations indicating a causal relationship between any disease and exposure to glyphosate. Most reported associations were weak and not significantly different from 1.0. Because accurate exposure measurement is crucial for valid results, it is recommended that pesticide-specific exposure algorithms be developed and validated. Copyright @ 2011 Elsevier Ine. All rights reserved."
+      ],
+      "queries": [
+        {
+          "query_id": "PLAIN-1270",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "text": "glyphosate"
+        },
+        {
+          "query_id": "PLAIN-776",
+          "relevant_indices": [
+            1
+          ],
+          "text": "BT corn"
+        },
+        {
+          "query_id": "PLAIN-2027",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "text": "Roundup"
+        },
+        {
+          "query_id": "PLAIN-2524",
+          "relevant_indices": [
+            1,
+            3,
+            4
+          ],
+          "text": "Are GMOs Safe? The Case of Bt Corn"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1102
+        ],
+        [
+          1103,
+          2147
+        ],
+        [
+          2148,
+          3419
+        ],
+        [
+          3420,
+          4597
+        ],
+        [
+          4598,
+          5916
+        ]
+      ],
+      "record_ids": [
+        "MED-1746",
+        "MED-1749",
+        "MED-1741",
+        "MED-1728",
+        "MED-1730"
+      ],
+      "record_token_lengths": [
+        220,
+        256,
+        254,
+        246,
+        237
+      ],
+      "stream_id": "calibration_nfcorpus_000",
+      "text": "The global area covered with transgenic (genetically modified) crops has rapidly increased since their introduction in the mid-1990s. Most of these crops have been rendered herbicide resistant, for which it can be envisaged that the modification has an impact on the profile and level of herbicide residues within these crops. In this article, the four main categories of herbicide resistance, including resistance to acetolactate-synthase inhibitors, bromoxynil, glufosinate and glyphosate, are reviewed. The topics considered are the molecular mechanism underlying the herbicide resistance, the nature and levels of the residues formed and their impact on the residue definition and maximum residue limits (MRLs) defined by the Codex Alimentarius Commission and national authorities. No general conclusions can be drawn concerning the nature and level of residues, which has to be done on a case-by-case basis. International residue definitions and MRLs are still lacking for some herbicide-crop combinations, and harmonisation is therefore recommended. Copyright \u00a9 2011 Society of Chemical Industry. Pesticides associated to genetically modified foods (PAGMF), are engineered to tolerate herbicides such as glyphosate (GLY P) and gluphosinate (GLUF) or insecticides such as the bacterial toxin bacillus thuringiensis (Bt). The aim of this study was to evaluate the correlation between maternal and fetal exposure, and to determine exposure leveis of GLYP and its metabolite aminomethyl phosphoric acid (AMPA), GLUF and its metabolite 3-methylphosphinicopropionic acid (3-MPPA) and CrylAb protein (a Bt toxin) in Eastern Townships of Quebec, Canada. Blood of thirty pregnant women (PW) and thirty-nine nonpregnant women (NPW) were studied. Serum GLYP and GLUF were detected in NPW and not detected in PW. Serum 3-MPPA and CryAbl toxin were detected in PW. their fetuses and NPW. This is the first study to reveal the presence of circulating PAGMF in women with and without pregnancy, paving the way for a new field in reproductive toxicology including nutrition and utero-placental toxicities. Copyright \u00a9 2011 Elsevier Inc. All rights reserved. Roundup is a glyphosate-based herbicide used worldwide, including on most genetically modified plants that have been designed to tolerate it. Its residues may thus enter the food chain, and glyphosate is found as a contaminant in rivers. Some agricultural workers using glyphosate have pregnancy problems, but its mechanism of action in mammals is questioned. Here we show that glyphosate is toxic to human placental JEG3 cells within 18 hr with concentrations lower than those found with agricultural use, and this effect increases with concentration and time or in the presence of Roundup adjuvants. Surprisingly, Roundup is always more toxic than its active ingredient. We tested the effects of glyphosate and Roundup at lower nontoxic concentrations on aromatase, the enzyme responsible for estrogen synthesis. The glyphosate-based herbicide disrupts aromatase activity and mRNA levels and interacts with the active site of the purified enzyme, but the effects of glyphosate are facilitated by the Roundup formulation in microsomes or in cell culture. We conclude that endocrine and toxic effects of Roundup, not just glyphosate, can be observed in mammals. We suggest that the presence of Roundup adjuvants enhances glyphosate bioavailability and/or bioaccumulation. The United States Environmental Protection Agency and other regulatory agencies around the world have registered glyphosate as a broad-spectrum herbicide for use on multiple food and non-food use crops. Glyphosate is widely considered by regulatory glyphosate is associated causally with cancer risk in humans. We also reviewed relevant methodological and biomonitoring studies of glyphosate. Seven cohort studies and fourteen case-control studies examined the association between glyphosate and one or more cancer outcomes. Our review found no consistent pattern of positive associations indicating a causal relationship between total cancer (in adults or children) or any site-specific cancer and exposure to glyphosate. Data from biomonitoring studies underscore the importance of exposure assessment in epidemiologic studies, and indicate that studies should incorporate not only duration and frequency of pesticide use, but also type of pesticide formulation. Because generic exposure assessments likely lead to exposure misclassification, it is recommended that exposure algorithms be validated with biomonitoring data. Copyright \u00a9 2012 Elsevier Inc. All rights reserved. The United States (US) Environmental Protection Agency (EPA) and other regulatory agencies around the world have registered glyphosate as a broad-spectrum herbicide for use on multiple food and non-food use crops. To examine potential health risks in humans, we searched and reviewed the literature to evaluate whether exposure to glyphosate is associated causally with non-cancer health risks in humans. We also reviewed biomonitoring studies of glyphosate to allow for a more comprehensive discussion of issues related to exposure assessment and misclassification. Cohort, case-control and cross-sectional studies on glyphosate and non-cancer outcomes evaluated a variety of endpoints, including non-cancer respiratory conditions, diabetes, myocardial infarction, reproductive and developmental outcomes, rheumatoid arthritis, thyroid disease, and Parkinson's disease. Our review found no evidence of a consistent pattern of positive associations indicating a causal relationship between any disease and exposure to glyphosate. Most reported associations were weak and not significantly different from 1.0. Because accurate exposure measurement is crucial for valid results, it is recommended that pesticide-specific exposure algorithms be developed and validated. Copyright @ 2011 Elsevier Ine. All rights reserved."
+    },
+    {
+      "adjacent_similarities": [
+        0.7901850342750549,
+        0.842350423336029,
+        0.7558668851852417,
+        0.8327595591545105
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9995571694269773,
+        "mean_confidence": 0.9893617021276596,
+        "observations": 47,
+        "ocr_words": 792,
+        "original_words": 792,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "Nitrate, an inorganic anion abundant in vegetables, is converted in vivo to bioactive nitrogen oxides including NO. We recently demonstrated that dietary nitrate reduces oxygen cost during physical exercise, but the mechanism remains unknown. In a double-blind crossover trial we studied the effects of a dietary intervention with inorganic nitrate on basal mitochondrial function and whole-body oxygen consumption in healthy volunteers. Skeletal muscle mitochondria harvested after nitrate supplementation displayed an improvement in oxidative phosphorylation efficiency (P/O ratio) and a decrease in state 4 respiration with and without atractyloside and respiration without adenylates. The improved mitochondrial P/O ratio correlated to the reduction in oxygen cost during exercise. Mechanistically, nitrate reduced the expression of ATP/ADP translocase, a protein involved in proton conductance. We conclude that dietary nitrate has profound effects on basal mitochondrial function. These findings may have implications for exercise physiology- and lifestyle-related disorders that involve dysfunctional mitochondria. Copyright \u00a9 2011 Elsevier Inc. All rights reserved.",
+        "Although assays for the most popular markers of exercise-induced oxidative stress may experience methodological flaws, there is sufficient credible evidence to suggest that exercise is accompanied by an increased generation of free radicals, resulting in a measurable degree of oxidative modifications to various molecules. However, the mechanisms responsible are unclear. A common assumption that increased mitochondrial oxygen consumption leads per se to increased reactive oxygen species (ROS) production is not supported by in vitro and in vivo data. The specific contributions of other systems (xanthine oxidase, inflammation, haem protein auto-oxidation) are poorly characterised. It has been demonstrated that ROS have the capacity to contribute to the development of muscle fatigue in situ, but there is still a lack of convincing direct evidence that ROS impair exercise performance in vivo in humans. It remains unclear whether exercise-induced oxidative modifications have little significance, induce harmful oxidative damage, or are an integral part of redox regulation. It is clear that ROS play important roles in numerous physiological processes at rest; however, the detailed physiological functions of ROS in exercise remain to be elucidated.",
+        "Reactive oxygen species produced during vigorous exercise may permeate into cell nuclei and induce oxidative DNA damage, but the supporting evidence is still lacking. By using a 42 km marathon race as a model of massive aerobic exercise, we demonstrated a significant degree of unrepaired DNA base oxidation in peripheral immunocompetent cells, despite a concurrent increase in the urinary excretion of 8-hydroxy-2'-deoxyguanosine. Single cell gel electrophoresis with the incorporation of lesion-specific endonucleases further revealed that oxidized pyrimidines (endonuclease III-sensitive sites) contributed to most of the postexercise nucleotide oxidation. The oxidative DNA damage correlated significantly with plasma levels of creatinine kinase and lipid peroxidation metabolites, and lasted for more than I week following the race. This phenomenon may be one of the mechanisms behind the immune dysfunctions after exhaustive exercise.",
+        "Curcumin is extensively used as a spice and pigment and has anticarcinogenic effects that could be linked to its antioxidant properties. However, some studies suggest that this natural compound possesses both pro- and antioxidative effects. In this study, we found that curcumin induced DNA damage to both the mitochondrial and nuclear genomes in human hepatoma G2 cells. Using quantitative polymerase chain reaction and immunocytochemistry staining of 8-hydroxydeoxyguanosine, we demonstrated that curcumin induced dose-dependent damage in both the mitochondrial and nuclear genomes and that the mitochondrial damage was more extensive. Nuclear DNA fragments were also evident in comet assays. The mechanism underlies the elevated level of reactive oxygen species and lipid peroxidation generated by curcumin. The lack of DNA damage at low doses suggested that low levels of curcumin does not induce DNA damage and may play an antioxidant role in carcinogenesis. But at high doses, we found that curcumin imposed oxidative stress and damaged DNA. These data reinforce the hypothesis that curcumin plays a conflicting dual role in carcinogenesis. Also, the extensive mitochondrial DNA damage might be an initial event triggering curcumin-induced cell death",
+        "Curcumin (diferuloylmethane), the yellow pigment in turmeric (Curcuma longa), is known to inhibit proliferation of cancer cells by arresting them at various phases of the cell cycle and to induce apoptosis in tumor cells. Curcumin-induced apoptosis mainly involves the activation of caspase-3 and mitochondria-mediated pathway in various cancer cells of different tissue origin. In the present study, the induction of apoptosis and cytotoxicity by curcumin in colon cancer colo 205 cells was investigated by using flow cytometry. The results demonstrated that curcumin induced cytotoxicity and apoptosis dose- and time-depedently. Curcumin induced the production of reactive oxygen species (ROS) and Ca+2, decreased the levels of mitochondria membrane potential and induced caspase-3 activity. Cureumin also promoted the expression of Bax, cytochrome C, p53 and p21 but inhibited the expression of Bcl-2. These observations suggest that curcumin may have a possible therapeutic potential in colon cancer patients."
+      ],
+      "queries": [
+        {
+          "query_id": "PLAIN-3039",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Priming the Proton Pump"
+        },
+        {
+          "query_id": "PLAIN-2359",
+          "relevant_indices": [
+            1,
+            2
+          ],
+          "text": "watercress"
+        },
+        {
+          "query_id": "PLAIN-3238",
+          "relevant_indices": [
+            3
+          ],
+          "text": "Cholesterol Gallstones"
+        },
+        {
+          "query_id": "PLAIN-1688",
+          "relevant_indices": [
+            4
+          ],
+          "text": "nasal cavity cancer"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1173
+        ],
+        [
+          1174,
+          2433
+        ],
+        [
+          2434,
+          3374
+        ],
+        [
+          3375,
+          4631
+        ],
+        [
+          4632,
+          5645
+        ]
+      ],
+      "record_ids": [
+        "MED-4508",
+        "MED-3450",
+        "MED-3457",
+        "MED-2785",
+        "MED-2605"
+      ],
+      "record_token_lengths": [
+        214,
+        214,
+        183,
+        242,
+        222
+      ],
+      "stream_id": "calibration_nfcorpus_001",
+      "text": "Nitrate, an inorganic anion abundant in vegetables, is converted in vivo to bioactive nitrogen oxides including NO. We recently demonstrated that dietary nitrate reduces oxygen cost during physical exercise, but the mechanism remains unknown. In a double-blind crossover trial we studied the effects of a dietary intervention with inorganic nitrate on basal mitochondrial function and whole-body oxygen consumption in healthy volunteers. Skeletal muscle mitochondria harvested after nitrate supplementation displayed an improvement in oxidative phosphorylation efficiency (P/O ratio) and a decrease in state 4 respiration with and without atractyloside and respiration without adenylates. The improved mitochondrial P/O ratio correlated to the reduction in oxygen cost during exercise. Mechanistically, nitrate reduced the expression of ATP/ADP translocase, a protein involved in proton conductance. We conclude that dietary nitrate has profound effects on basal mitochondrial function. These findings may have implications for exercise physiology- and lifestyle-related disorders that involve dysfunctional mitochondria. Copyright \u00a9 2011 Elsevier Inc. All rights reserved. Although assays for the most popular markers of exercise-induced oxidative stress may experience methodological flaws, there is sufficient credible evidence to suggest that exercise is accompanied by an increased generation of free radicals, resulting in a measurable degree of oxidative modifications to various molecules. However, the mechanisms responsible are unclear. A common assumption that increased mitochondrial oxygen consumption leads per se to increased reactive oxygen species (ROS) production is not supported by in vitro and in vivo data. The specific contributions of other systems (xanthine oxidase, inflammation, haem protein auto-oxidation) are poorly characterised. It has been demonstrated that ROS have the capacity to contribute to the development of muscle fatigue in situ, but there is still a lack of convincing direct evidence that ROS impair exercise performance in vivo in humans. It remains unclear whether exercise-induced oxidative modifications have little significance, induce harmful oxidative damage, or are an integral part of redox regulation. It is clear that ROS play important roles in numerous physiological processes at rest; however, the detailed physiological functions of ROS in exercise remain to be elucidated. Reactive oxygen species produced during vigorous exercise may permeate into cell nuclei and induce oxidative DNA damage, but the supporting evidence is still lacking. By using a 42 km marathon race as a model of massive aerobic exercise, we demonstrated a significant degree of unrepaired DNA base oxidation in peripheral immunocompetent cells, despite a concurrent increase in the urinary excretion of 8-hydroxy-2'-deoxyguanosine. Single cell gel electrophoresis with the incorporation of lesion-specific endonucleases further revealed that oxidized pyrimidines (endonuclease III-sensitive sites) contributed to most of the postexercise nucleotide oxidation. The oxidative DNA damage correlated significantly with plasma levels of creatinine kinase and lipid peroxidation metabolites, and lasted for more than I week following the race. This phenomenon may be one of the mechanisms behind the immune dysfunctions after exhaustive exercise. Curcumin is extensively used as a spice and pigment and has anticarcinogenic effects that could be linked to its antioxidant properties. However, some studies suggest that this natural compound possesses both pro- and antioxidative effects. In this study, we found that curcumin induced DNA damage to both the mitochondrial and nuclear genomes in human hepatoma G2 cells. Using quantitative polymerase chain reaction and immunocytochemistry staining of 8-hydroxydeoxyguanosine, we demonstrated that curcumin induced dose-dependent damage in both the mitochondrial and nuclear genomes and that the mitochondrial damage was more extensive. Nuclear DNA fragments were also evident in comet assays. The mechanism underlies the elevated level of reactive oxygen species and lipid peroxidation generated by curcumin. The lack of DNA damage at low doses suggested that low levels of curcumin does not induce DNA damage and may play an antioxidant role in carcinogenesis. But at high doses, we found that curcumin imposed oxidative stress and damaged DNA. These data reinforce the hypothesis that curcumin plays a conflicting dual role in carcinogenesis. Also, the extensive mitochondrial DNA damage might be an initial event triggering curcumin-induced cell death Curcumin (diferuloylmethane), the yellow pigment in turmeric (Curcuma longa), is known to inhibit proliferation of cancer cells by arresting them at various phases of the cell cycle and to induce apoptosis in tumor cells. Curcumin-induced apoptosis mainly involves the activation of caspase-3 and mitochondria-mediated pathway in various cancer cells of different tissue origin. In the present study, the induction of apoptosis and cytotoxicity by curcumin in colon cancer colo 205 cells was investigated by using flow cytometry. The results demonstrated that curcumin induced cytotoxicity and apoptosis dose- and time-depedently. Curcumin induced the production of reactive oxygen species (ROS) and Ca+2, decreased the levels of mitochondria membrane potential and induced caspase-3 activity. Cureumin also promoted the expression of Bax, cytochrome C, p53 and p21 but inhibited the expression of Bcl-2. These observations suggest that curcumin may have a possible therapeutic potential in colon cancer patients."
+    },
+    {
+      "adjacent_similarities": [
+        0.7785626649856567,
+        0.7001048922538757,
+        0.78313148021698,
+        0.8401312828063965,
+        0.8849738240242004
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9767486182580523,
+        "mean_confidence": 0.9727272727272727,
+        "observations": 44,
+        "ocr_words": 732,
+        "original_words": 760,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "2.4-Dinitrophenol (DNP) is reported to cause rapid loss of weight, but unfortunately is associated with an unacceptably high rate of significant adverse effects. DNP is sold mostly over the internet under a number of different names as a weight loss/slimming aid. It causes uncoupling of oxidative phosphorylation; the classic symptom complex associated with toxicity of phenol-based products such as DNP is a combination of hyperthermia, tachycardia, diaphoresis and tachypnoea, eventually leading to death. Fatalities related to exposure to DNP have been reported since the turn of the twentieth century. To date, there have been 62 published deaths in the medical literature attributed to DNP. In this review, we will describe the pattern and pathophysiology of DNP toxicity and summarise the previous fatalities associated with exposure to DNP",
+        "In the early 1930s, the industrial chemical dinitrophenol found widespread favor as a weight-loss drug, due principally to the work of Maurice Tainter, a clinical pharmacologist from Stanford University. Unfortunately the compound's therapeutic index was razor thin and it was not until thousands of people suffered irreversible harm that mainstream physicians realized that dinitrophenol's risks outweighed its benefits and abandoned its use. Yet, it took passage of the Food, Drug, and Cosmetic Act in 1938 before federal regulators had the ability to stop patent medicine men from selling dinitrophenol to Americans lured by the promise of a drug that would safely melt one's fat away.",
+        "Obesity is a global public health issue. Although the etiology of this global epidemic is multifactorial, most sufferers would be delighted to find a relatively effortless way to lose weight. Herbal \"weight loss pills\" can fit the bill. The authors systematically review the scientific evidence concerning various weight loss agents that are available over the counter or in food stores. The review provides a starting point to make informed choices among nutraceutical agents promoted for weight loss, as well as advice for incorporating healthy alternatives in the diet.",
+        "Cancer is the second leading cause of death worldwide. Therefore, the fight against cancer is one of the most important areas of research in medicine, and one that possibly contributes to the increased interest in chemoprevention as an alternative approach to the control of cancer. Cancer prevention by nutraceuticals present in fruits and vegetables has received considerable attention because of their low cost and wide safety margin. A substantial amount of evidence from human, animal, and cell culture studies has shown cancer chemopreventive effects from these natural products. However, single-agent intervention has failed to produce the expected outcome in clinical trials; therefore, combinations of nutraceuticals are gaining increasing popularity. Thus, combinations of nutraceuticals that mimic real-life situations and are competent in targeting multiple targets with very little or virtually no toxicity are needed. In this review, we summarize the results of those studies that report combinatorial cancer chemopreventive action of various nutraceuticals and their combinations with anticancer drugs. \u00a9 2011 New York Academy of Sciences.",
+        "Interest in dietary phytochemicals for potential cancer chemoprevention has increased substantially. Screening dietary compounds for chemopreventive activity however, requires a systematic and wide-ranging approach to encompass the complexity of carcinogenesis. We present some of the molecular pathways that underpin the broad biological processes involved in carcinogenesis. Oxidative stress, inflammation, and the evasion of apoptosis are important biological mechanisms by which carcinogenesis occurs. Subsequently, antioxidant, anti-inflammatory, and pro-apoptotic activity represent important activities for preventing, suppressing, or reversing the development of carcinogenesis. Ultimately, these mechanisms of action may provide a useful basis for screening novel phytochemicals for chemopreventive activity. In this review, we identify the important molecular processes that may be targeted in routine screenings of dietary phytochemicals to ultimately select the most effective potential candidates for cancer chemoprevention.",
+        "chemical acidignaund idol oilings. most fearinausing eases bich anted areted as physical este ins diet, habit, occupation, radiation and some infection, etc. Chemoprevention is highly necessary to prevent cancer related preterm death. For this besides avoiding the causes of cancer we should concentrate ourselves on our diet. Because, numerous phytochemicals derived from edible plants have been reported to interfere with a specific stage of the carcinogenic process. Many mechanisms have been shown to account for the anticarcinogenic actions of dietary constituents and recently attention has been focused on intracellular-signalling cascades as common molecular targets for various chemopreventive phytochemicals. In this study, we tried to describe lifestyle related causes of cancer and the molecular basis of cancer prevention through the phytochemicals."
+      ],
+      "queries": [
+        {
+          "query_id": "PLAIN-3467",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text": "Brown Fat: Losing Weight Through Thermogenesis"
+        },
+        {
+          "query_id": "PLAIN-3335",
+          "relevant_indices": [
+            2
+          ],
+          "text": "How to Upregulate Metabolism"
+        },
+        {
+          "query_id": "PLAIN-3386",
+          "relevant_indices": [
+            3
+          ],
+          "text": "Cancer Fighting Berries"
+        },
+        {
+          "query_id": "PLAIN-401",
+          "relevant_indices": [
+            4
+          ],
+          "text": "What are the best sources of vitamin K?"
+        },
+        {
+          "query_id": "PLAIN-2011",
+          "relevant_indices": [
+            5
+          ],
+          "text": "rhubarb"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          847
+        ],
+        [
+          848,
+          1536
+        ],
+        [
+          1537,
+          2109
+        ],
+        [
+          2110,
+          3264
+        ],
+        [
+          3265,
+          4302
+        ],
+        [
+          4303,
+          5165
+        ]
+      ],
+      "record_ids": [
+        "MED-5316",
+        "MED-5311",
+        "MED-4251",
+        "MED-3726",
+        "MED-4196",
+        "MED-4391"
+      ],
+      "record_token_lengths": [
+        185,
+        143,
+        103,
+        215,
+        180,
+        193
+      ],
+      "stream_id": "calibration_nfcorpus_002",
+      "text": "2.4-Dinitrophenol (DNP) is reported to cause rapid loss of weight, but unfortunately is associated with an unacceptably high rate of significant adverse effects. DNP is sold mostly over the internet under a number of different names as a weight loss/slimming aid. It causes uncoupling of oxidative phosphorylation; the classic symptom complex associated with toxicity of phenol-based products such as DNP is a combination of hyperthermia, tachycardia, diaphoresis and tachypnoea, eventually leading to death. Fatalities related to exposure to DNP have been reported since the turn of the twentieth century. To date, there have been 62 published deaths in the medical literature attributed to DNP. In this review, we will describe the pattern and pathophysiology of DNP toxicity and summarise the previous fatalities associated with exposure to DNP In the early 1930s, the industrial chemical dinitrophenol found widespread favor as a weight-loss drug, due principally to the work of Maurice Tainter, a clinical pharmacologist from Stanford University. Unfortunately the compound's therapeutic index was razor thin and it was not until thousands of people suffered irreversible harm that mainstream physicians realized that dinitrophenol's risks outweighed its benefits and abandoned its use. Yet, it took passage of the Food, Drug, and Cosmetic Act in 1938 before federal regulators had the ability to stop patent medicine men from selling dinitrophenol to Americans lured by the promise of a drug that would safely melt one's fat away. Obesity is a global public health issue. Although the etiology of this global epidemic is multifactorial, most sufferers would be delighted to find a relatively effortless way to lose weight. Herbal \"weight loss pills\" can fit the bill. The authors systematically review the scientific evidence concerning various weight loss agents that are available over the counter or in food stores. The review provides a starting point to make informed choices among nutraceutical agents promoted for weight loss, as well as advice for incorporating healthy alternatives in the diet. Cancer is the second leading cause of death worldwide. Therefore, the fight against cancer is one of the most important areas of research in medicine, and one that possibly contributes to the increased interest in chemoprevention as an alternative approach to the control of cancer. Cancer prevention by nutraceuticals present in fruits and vegetables has received considerable attention because of their low cost and wide safety margin. A substantial amount of evidence from human, animal, and cell culture studies has shown cancer chemopreventive effects from these natural products. However, single-agent intervention has failed to produce the expected outcome in clinical trials; therefore, combinations of nutraceuticals are gaining increasing popularity. Thus, combinations of nutraceuticals that mimic real-life situations and are competent in targeting multiple targets with very little or virtually no toxicity are needed. In this review, we summarize the results of those studies that report combinatorial cancer chemopreventive action of various nutraceuticals and their combinations with anticancer drugs. \u00a9 2011 New York Academy of Sciences. Interest in dietary phytochemicals for potential cancer chemoprevention has increased substantially. Screening dietary compounds for chemopreventive activity however, requires a systematic and wide-ranging approach to encompass the complexity of carcinogenesis. We present some of the molecular pathways that underpin the broad biological processes involved in carcinogenesis. Oxidative stress, inflammation, and the evasion of apoptosis are important biological mechanisms by which carcinogenesis occurs. Subsequently, antioxidant, anti-inflammatory, and pro-apoptotic activity represent important activities for preventing, suppressing, or reversing the development of carcinogenesis. Ultimately, these mechanisms of action may provide a useful basis for screening novel phytochemicals for chemopreventive activity. In this review, we identify the important molecular processes that may be targeted in routine screenings of dietary phytochemicals to ultimately select the most effective potential candidates for cancer chemoprevention. chemical acidignaund idol oilings. most fearinausing eases bich anted areted as physical este ins diet, habit, occupation, radiation and some infection, etc. Chemoprevention is highly necessary to prevent cancer related preterm death. For this besides avoiding the causes of cancer we should concentrate ourselves on our diet. Because, numerous phytochemicals derived from edible plants have been reported to interfere with a specific stage of the carcinogenic process. Many mechanisms have been shown to account for the anticarcinogenic actions of dietary constituents and recently attention has been focused on intracellular-signalling cascades as common molecular targets for various chemopreventive phytochemicals. In this study, we tried to describe lifestyle related causes of cancer and the molecular basis of cancer prevention through the phytochemicals."
+    },
+    {
+      "adjacent_similarities": [
+        0.7222026586532593,
+        0.7357026934623718,
+        0.7775843143463135,
+        0.8464906215667725
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9858072777718493,
+        "mean_confidence": 1.0,
+        "observations": 38,
+        "ocr_words": 713,
+        "original_words": 734,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "Hepatotoxic effect related to Ganoderma lucidum (Lingzhi) mushroom powder was first described in a patient from Hong Kong in 2004. In 2005, the authors experienced a case of fatal fulminant hepatitis associated with such a preparation. Both patients had taken other therapeutic agents and traditionally boiled Lingzhi without any toxic effect. After switching to taking Lingzhi in powder form for 1-2 months, the hepatotoxic episode occurred in both patients. The toxic role of Lingzhi powder needs close monitoring in the future, especially in combination with other drugs.",
+        "Aloe has been widely used in phytomedicine. Phytomedicine describes aloe as a herb which has anti-inflammatory. anti-proliferative, anti-aging effects. In recent years several cases of aloe-induced hepatotoxicity were reported. But its pharmacokinetics and toxicity are poorly described in the literature. Here we report three cases with aloe-induced toxic hepatitis. A preparation for months. Their clinical manifestation, laboratory findings and histologic findings met diagnostic criteria (RUCAM scale) of toxic hepatitis. Upon discontinuation of the oral aloe preparations, liver enzymes returned to normal level. Aloe should be considered as a causative agent in hepatotoxicity.",
+        "Prunes are used by folks as a remedy of various diseases including hepatitis. A clinical trial was designed to see the effects of prunes (Prunus domestica) on liver function. 166 healthy volunteers were divided into three groups randomly. Either three (about 11.43g) or six (23g approx.) prunes were soaked in a glass of water (250ml) overnight. Each subject from two test groups was asked to drink prune juice & eat whole fruit(single or double dose of prunes) as well, early in the morning, daily for 8 weeks; whereas each subject from control group was given a glass of water to drink. Blood samples were taken at week 0 and week 8 for chemical analysis. There was significant reduction of serum alanine transaminase (p 0.048) and serum alkaline phosphatase (p 0.017) by the lower dose of prunes. There was no change in serum aspartate transaminase and bilirubin. Alteration in liver function by use of prunes may have clinical relevance in appropriate cases and prunes might prove beneficial in hepatic disease.",
+        "Obesity is associated with a great diversity of diseases including non-alcoholic fatty liver disease. Our recent report suggested that oat, rich in beta-glucan, had a metabolic-regulating and liver-protecting effect in an animal model. In this study, we performed a clinical trial to further confirm the effect of oat. Subjects with BMI \u226527 and aged 18-65, were randomly divided into a control (n=18) and an oat-treated (n=16) group, taking a placebo or beta glucan-containing oat cereal, respectively, for 12 weeks. Our data showed that consumption of oat reduced body weight, BMI, body fat and the waist-to-hip ratio. Profiles of hepatic function. including AST, but especially ALT, were useful resources to help in the evaluation of the liver, since both showed decrements in patients with oat consumption. Nevertheless, anatomic changes were still not observed by ultrasonic image analysis. Ingestion of oat was well tolerated and there was no adverse effect during the trial. In conclusion, consumption of oat reduced obesity, abdominal fat, and improved lipid profiles and liver functions. Taken as a daily supplement, oat could act as an adjuvant therapy for metabolic disorders",
+        "In conjunction with the rise in rates of obesity, there has been an increase in the rate of nonalcoholic fatty liver disease (NAFLD). While NAFLD at least partially originates from poor diet, there is a lack of nutritional recommendations for patients with suspected or confirmed diagnosis of NAFLD, beyond eating a healthy diet, increasing physical activity, and emphasising weight loss. The limited current literature suggests that there may be opportunities to provide more tailored dietary advice for people diagnosed with or at risk of NAFLD. Epidemiological studies consistently find associations between whole grain intake and a reduced risk of obesity and related diseases, yet no work has been done on the potential of whole grains to prevent and/or be a part of the treatment for fatty liver diseases. In this review, we examine the potential and the current evidence for whole grains having an impact on NAFLD. Due to their nutrient and phytochemical composition, switching from consuming mainly refined grains to whole grains should be considered as part of the nutritional guidelines for patients diagnosed with or at risk for fatty liver disease."
+      ],
+      "queries": [
+        {
+          "query_id": "PLAIN-376",
+          "relevant_indices": [
+            0
+          ],
+          "text": "What are the benefits of reishi mushrooms (Ganoderma lucidum)?"
+        },
+        {
+          "query_id": "PLAIN-1614",
+          "relevant_indices": [
+            1
+          ],
+          "text": "Metabolife"
+        },
+        {
+          "query_id": "PLAIN-414",
+          "relevant_indices": [
+            2
+          ],
+          "text": "How much fruit is safe to consume?"
+        },
+        {
+          "query_id": "PLAIN-914",
+          "relevant_indices": [
+            3,
+            4
+          ],
+          "text": "cirrhosis"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          574
+        ],
+        [
+          575,
+          1258
+        ],
+        [
+          1259,
+          2274
+        ],
+        [
+          2275,
+          3460
+        ],
+        [
+          3461,
+          4621
+        ]
+      ],
+      "record_ids": [
+        "MED-864",
+        "MED-3488",
+        "MED-912",
+        "MED-1309",
+        "MED-1302"
+      ],
+      "record_token_lengths": [
+        127,
+        178,
+        247,
+        254,
+        215
+      ],
+      "stream_id": "calibration_nfcorpus_003",
+      "text": "Hepatotoxic effect related to Ganoderma lucidum (Lingzhi) mushroom powder was first described in a patient from Hong Kong in 2004. In 2005, the authors experienced a case of fatal fulminant hepatitis associated with such a preparation. Both patients had taken other therapeutic agents and traditionally boiled Lingzhi without any toxic effect. After switching to taking Lingzhi in powder form for 1-2 months, the hepatotoxic episode occurred in both patients. The toxic role of Lingzhi powder needs close monitoring in the future, especially in combination with other drugs. Aloe has been widely used in phytomedicine. Phytomedicine describes aloe as a herb which has anti-inflammatory. anti-proliferative, anti-aging effects. In recent years several cases of aloe-induced hepatotoxicity were reported. But its pharmacokinetics and toxicity are poorly described in the literature. Here we report three cases with aloe-induced toxic hepatitis. A preparation for months. Their clinical manifestation, laboratory findings and histologic findings met diagnostic criteria (RUCAM scale) of toxic hepatitis. Upon discontinuation of the oral aloe preparations, liver enzymes returned to normal level. Aloe should be considered as a causative agent in hepatotoxicity. Prunes are used by folks as a remedy of various diseases including hepatitis. A clinical trial was designed to see the effects of prunes (Prunus domestica) on liver function. 166 healthy volunteers were divided into three groups randomly. Either three (about 11.43g) or six (23g approx.) prunes were soaked in a glass of water (250ml) overnight. Each subject from two test groups was asked to drink prune juice & eat whole fruit(single or double dose of prunes) as well, early in the morning, daily for 8 weeks; whereas each subject from control group was given a glass of water to drink. Blood samples were taken at week 0 and week 8 for chemical analysis. There was significant reduction of serum alanine transaminase (p 0.048) and serum alkaline phosphatase (p 0.017) by the lower dose of prunes. There was no change in serum aspartate transaminase and bilirubin. Alteration in liver function by use of prunes may have clinical relevance in appropriate cases and prunes might prove beneficial in hepatic disease. Obesity is associated with a great diversity of diseases including non-alcoholic fatty liver disease. Our recent report suggested that oat, rich in beta-glucan, had a metabolic-regulating and liver-protecting effect in an animal model. In this study, we performed a clinical trial to further confirm the effect of oat. Subjects with BMI \u226527 and aged 18-65, were randomly divided into a control (n=18) and an oat-treated (n=16) group, taking a placebo or beta glucan-containing oat cereal, respectively, for 12 weeks. Our data showed that consumption of oat reduced body weight, BMI, body fat and the waist-to-hip ratio. Profiles of hepatic function. including AST, but especially ALT, were useful resources to help in the evaluation of the liver, since both showed decrements in patients with oat consumption. Nevertheless, anatomic changes were still not observed by ultrasonic image analysis. Ingestion of oat was well tolerated and there was no adverse effect during the trial. In conclusion, consumption of oat reduced obesity, abdominal fat, and improved lipid profiles and liver functions. Taken as a daily supplement, oat could act as an adjuvant therapy for metabolic disorders In conjunction with the rise in rates of obesity, there has been an increase in the rate of nonalcoholic fatty liver disease (NAFLD). While NAFLD at least partially originates from poor diet, there is a lack of nutritional recommendations for patients with suspected or confirmed diagnosis of NAFLD, beyond eating a healthy diet, increasing physical activity, and emphasising weight loss. The limited current literature suggests that there may be opportunities to provide more tailored dietary advice for people diagnosed with or at risk of NAFLD. Epidemiological studies consistently find associations between whole grain intake and a reduced risk of obesity and related diseases, yet no work has been done on the potential of whole grains to prevent and/or be a part of the treatment for fatty liver diseases. In this review, we examine the potential and the current evidence for whole grains having an impact on NAFLD. Due to their nutrient and phytochemical composition, switching from consuming mainly refined grains to whole grains should be considered as part of the nutritional guidelines for patients diagnosed with or at risk for fatty liver disease."
+    },
+    {
+      "adjacent_similarities": [
+        0.8239281177520752,
+        0.8679652214050293,
+        0.8383784890174866
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9973137973137973,
+        "mean_confidence": 0.9852941176470589,
+        "observations": 34,
+        "ocr_words": 613,
+        "original_words": 614,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "To identify protective dietary predictors amongst long-lived elderly people (N= 785), the \"Food Habits in Later Life \"(PHILL) study was undertaken among five cohorts in Japan, Sweden, Greece and Australia. Between 1988 and 1991, baseline data on food intakes were collected. There were 785 participants aged 70 and over that were followed up to seven years. Based on an alternative Cox Proportional Hazard model adjusted to age at enrollment (in 5-year intervals), gender and smoking, the legume food group showed 7-8% reduction in mortality hazard ratio for every 20g increase in daily intake with or without controlling for ethnicity (RR 0.92: 95% CT 0.85-0.99 and RR 0.93; 95% Cl 0.87-0.99, respectively). Other food groups were not found to be consistently significant in predicting survival amongst the FHILL cohorts.",
+        "Perhaps one of the most unexpected and novel findings in nutritional epidemiology in the past 5 y has been that nut consumption seems to protect against ischemic heart disease (IHD). Frequency and quantity of nut consumption have been documented to be higher in vegetarian than in nonvegetarian populations. Nuts also constitute an important part of other plant-based diets, such as Mediterranean and Asian diets. In a large, prospective epidemiologic study of Seventh-day Adventists in California, we found that frequency of nut consumption had a substantial and highly significant inverse association with risk of myocardial infarction and death from IHD. The lowa Women's Health Study also documented an association between nut consumption and decreased risk of IHD. The protective effect of nuts on IHD has been found in men and women and in the elderly. Importantly, nuts have similar associations in both vegetarians and nonvegetarians. The protective effect of nut consumption on IHD is not offset by increased mortality from other causes. Moreover, frequency of nut consumption has been found to be inversely related to all-cause mortality in several population groups such as whites, blacks, and the elderly. Thus, nut consumption may not only offer protection against THD, but also increase longevity.",
+        "Since the beginning of the 1990s, increasing evidence supports beneficial effects of nut consumption on health. A new analysis of the Spanish PREDIMED trial, published in BMC Medicine, has expanded our knowledge. The study showed that individuals eating nuts more than three times per week died less often from cardiovascular disease and cancer than non-consumers. The study also adds an important finding that previous epidemiological studies could not provide: a protective effect on premature mortality was only seen in the intervention group in which nut consumption increased during the 4.8 years of follow-up, not in the intervention group with additional olive oil consumption or in the control group. Nut consumption actually decreased during follow-up in the latter two groups. Questions remain to be answered on the quantity of nuts to be consumed for health benefits, on possible mechanisms of action, and on whether some types of nuts should be favored. Please see related research: http://www.biomedcentral.com/1741-7015/11/164.",
+        "During the last decades, nuts have attracted the attention of researchers for their potential benefits in cardiovascular prevention. We discuss here some aspects of the assumed beneficial effects of nuts, weighing them against potential harm. Epidemiological observations and controlled intervention trials consistently suggest that nuts consumption is associated with improved serum lipid profile, thus helping decrease cardiovascular risk. Being nuts an energy dense food, their impact on energy balance and body weight should be considered. In particular, the claim that adding nuts to the habitual diet, thus increasing calorie intake, does not cause body fat accumulation still needs evidence and biological plausibility. The potential risk associated with the relatively frequent occurrence of allergic reactions following the consumption of nuts is also discussed. Copyright \u00a9 2012 Elsevier Ltd. All rights"
+      ],
+      "queries": [
+        {
+          "query_id": "PLAIN-2337",
+          "relevant_indices": [
+            0
+          ],
+          "text": "vitamin B1"
+        },
+        {
+          "query_id": "PLAIN-1754",
+          "relevant_indices": [
+            1
+          ],
+          "text": "olives"
+        },
+        {
+          "query_id": "PLAIN-885",
+          "relevant_indices": [
+            2
+          ],
+          "text": "chestnuts"
+        },
+        {
+          "query_id": "PLAIN-340",
+          "relevant_indices": [
+            2,
+            3
+          ],
+          "text": "Do Walnuts Really Improve Artery Function?"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          822
+        ],
+        [
+          823,
+          2134
+        ],
+        [
+          2135,
+          3176
+        ],
+        [
+          3177,
+          4090
+        ]
+      ],
+      "record_ids": [
+        "MED-3140",
+        "MED-1381",
+        "MED-2597",
+        "MED-2383"
+      ],
+      "record_token_lengths": [
+        214,
+        248,
+        210,
+        153
+      ],
+      "stream_id": "calibration_nfcorpus_004",
+      "text": "To identify protective dietary predictors amongst long-lived elderly people (N= 785), the \"Food Habits in Later Life \"(PHILL) study was undertaken among five cohorts in Japan, Sweden, Greece and Australia. Between 1988 and 1991, baseline data on food intakes were collected. There were 785 participants aged 70 and over that were followed up to seven years. Based on an alternative Cox Proportional Hazard model adjusted to age at enrollment (in 5-year intervals), gender and smoking, the legume food group showed 7-8% reduction in mortality hazard ratio for every 20g increase in daily intake with or without controlling for ethnicity (RR 0.92: 95% CT 0.85-0.99 and RR 0.93; 95% Cl 0.87-0.99, respectively). Other food groups were not found to be consistently significant in predicting survival amongst the FHILL cohorts. Perhaps one of the most unexpected and novel findings in nutritional epidemiology in the past 5 y has been that nut consumption seems to protect against ischemic heart disease (IHD). Frequency and quantity of nut consumption have been documented to be higher in vegetarian than in nonvegetarian populations. Nuts also constitute an important part of other plant-based diets, such as Mediterranean and Asian diets. In a large, prospective epidemiologic study of Seventh-day Adventists in California, we found that frequency of nut consumption had a substantial and highly significant inverse association with risk of myocardial infarction and death from IHD. The lowa Women's Health Study also documented an association between nut consumption and decreased risk of IHD. The protective effect of nuts on IHD has been found in men and women and in the elderly. Importantly, nuts have similar associations in both vegetarians and nonvegetarians. The protective effect of nut consumption on IHD is not offset by increased mortality from other causes. Moreover, frequency of nut consumption has been found to be inversely related to all-cause mortality in several population groups such as whites, blacks, and the elderly. Thus, nut consumption may not only offer protection against THD, but also increase longevity. Since the beginning of the 1990s, increasing evidence supports beneficial effects of nut consumption on health. A new analysis of the Spanish PREDIMED trial, published in BMC Medicine, has expanded our knowledge. The study showed that individuals eating nuts more than three times per week died less often from cardiovascular disease and cancer than non-consumers. The study also adds an important finding that previous epidemiological studies could not provide: a protective effect on premature mortality was only seen in the intervention group in which nut consumption increased during the 4.8 years of follow-up, not in the intervention group with additional olive oil consumption or in the control group. Nut consumption actually decreased during follow-up in the latter two groups. Questions remain to be answered on the quantity of nuts to be consumed for health benefits, on possible mechanisms of action, and on whether some types of nuts should be favored. Please see related research: http://www.biomedcentral.com/1741-7015/11/164. During the last decades, nuts have attracted the attention of researchers for their potential benefits in cardiovascular prevention. We discuss here some aspects of the assumed beneficial effects of nuts, weighing them against potential harm. Epidemiological observations and controlled intervention trials consistently suggest that nuts consumption is associated with improved serum lipid profile, thus helping decrease cardiovascular risk. Being nuts an energy dense food, their impact on energy balance and body weight should be considered. In particular, the claim that adding nuts to the habitual diet, thus increasing calorie intake, does not cause body fat accumulation still needs evidence and biological plausibility. The potential risk associated with the relatively frequent occurrence of allergic reactions following the consumption of nuts is also discussed. Copyright \u00a9 2012 Elsevier Ltd. All rights"
+    },
+    {
+      "adjacent_similarities": [
+        0.8190476298332214,
+        0.8290402889251709,
+        0.81414395570755,
+        0.8205821514129639,
+        0.8623156547546387
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.999344262295082,
+        "mean_confidence": 1.0,
+        "observations": 44,
+        "ocr_words": 980,
+        "original_words": 980,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "You will find lots of rules of thumb but there is no universal truth to how much you should save. There are factors you DO need to consider though: you should start as early as possible to set money aside for retirement. You should then use a retirement calculator to at least get an understanding of the amount you need to set aside each month to achieve the desired retirement income; your default should be not to spend money and only spend money when you must. Leisure, travel and eating out should come last after you have saved up; you should have funds for different terms. For example, my wife and I have an emergency fund for unexpected expenses or losses in income. The rule of thumb here generally is to have 3-6 months of salary saved up. A longer term fund should be created for larger expenses like buying a car or preparing the cashdown on a property. Finally, the retirement fund which should cover your needs after you have retired.",
+        "I want to know ideally how much should a person save for retirement funds? A person should save enough such that your total retirement resources will equal the amount you personally need for a comfortable retirement at the point in time when the person desires to retire. If you want to retire at 40, you may need to save quite a lot each year. If you want to retire at 70, you may need to save less each year. If you will have a pension, you may wish to save somewhat less than someone who won't have a pension. The same is true for Social Security (or your local equivalent). I am getting a feeling retirement funds is equal to financial independence because one can live without needing to borrow money from anyone. Sort of, but it depends on your goals. Some who are financially independent never choose to retire, but choose jobs without regard to financial need.",
+        "A person who always saves and appropriately invests 20% of their income can expect to have a secure retirement. If you start early enough, you don't need anything close to 20%. Now, there are many good reasons to save for things other than just retirement, of course. You say that you can save 80% of your income, and you expect most people could save at least 50% without problems. That's just unrealistic for most people. Taxes, rent (or mortgage payments), utilities, food, and other such mandatory expenses take far more than 50% of your income. Most people simply don't have the ability to save (or invest) 50% of their income. Or even 25% of their income.",
+        "Here's another answer on the topic: Saving for retirement: How much is enough? An angle on it this question made me think of: a good approach here is to focus on savings rate (which you can control) rather than the final number (which you can't, plus it will fluctuate with the markets and make you nervous). For example, focus on saving at least 10% of your income annually (15% is much safer). If you focus on the final number: The way it works in the real world is that you save as much as you can, but there are lots of random factors and unknowns. Some people end up having to work a lot longer than they hoped to. Others end up able to retire early. Others retire on time but have to spend less than they hoped. But the one thing you can often control as long as you have an income and no catastrophes, anyway) is that you spend less than you make.",
+        "I recommend pulling up a retirement calculator and having an honest conversation about how long term savings works, and the power of compound interest. Just by playing around with the sliders on an online calculator, you can demonstrate how the early years are the most important. Depending on how much they make now and are considering saving, delaying 5-10 years can casily leave 6-7 figures on the table. If it's specifically a child or close family member. I recommend pulling up your retirement account. Talk with them about how you managed it, and how much you were putting in. Perhaps show them how much is the principal and how much is interest. If you did well, tell them how. If you didn't do as well as you liked, tell them what you would have done differently. Finally, discuss a bit of psychology. Even if they don't have a professional job and are making minimum wage, getting into the habit of saving makes it easier when they eventually make more. A couple of dollars a month isn't much, but getting into the habit makes it easier to save a couple hundred dollars a month later on.",
+        "Teach them that money can help solve most (if not all the problems) in life. If they truly appreciate the value of saving every single penny, eventually they will come to realize that if you don't touch your money (waste it on useless things you don't need such as eating out) that it can grow. Also teach them the value of compounding interest, even a TFSA/high interest savings account with a modest 3-4% annual ROl can be big with yearly additions and no withdrawals for a lifetime. Tell them to take Johnny Appleseed for example. Johnny starts up his TFSA with help from mom and dad at the age of 15, let's say they put in $5000 all together. Now let's say he adds in a modest $2500 to his TFSA every year until he is 55 years old. If the TFSA has an interest rate of 4%, then when he's 55 he'll have over half a million dollars in the bank and he really didn't have to do much besides not touch it."
+      ],
+      "queries": [
+        {
+          "query_id": "5069",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Guide to save money in all-time life"
+        },
+        {
+          "query_id": "5840",
+          "relevant_indices": [
+            1
+          ],
+          "text": "Should retirement fund be equal to amount of money needed for financial independence?"
+        },
+        {
+          "query_id": "6236",
+          "relevant_indices": [
+            2
+          ],
+          "text": "Why don't people generally save more of their income?"
+        },
+        {
+          "query_id": "10795",
+          "relevant_indices": [
+            3
+          ],
+          "text": "What size \u201cnest egg\u201d should my husband and I have, and by what age?"
+        },
+        {
+          "query_id": "4436",
+          "relevant_indices": [
+            4,
+            5
+          ],
+          "text": "How to motivate young people to save money"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          949
+        ],
+        [
+          950,
+          1818
+        ],
+        [
+          1819,
+          2480
+        ],
+        [
+          2481,
+          3335
+        ],
+        [
+          3336,
+          4433
+        ],
+        [
+          4434,
+          5337
+        ]
+      ],
+      "record_ids": [
+        "489480",
+        "91911",
+        "184243",
+        "274306",
+        "308130",
+        "399511"
+      ],
+      "record_token_lengths": [
+        190,
+        178,
+        159,
+        198,
+        227,
+        224
+      ],
+      "stream_id": "calibration_fiqa_000",
+      "text": "You will find lots of rules of thumb but there is no universal truth to how much you should save. There are factors you DO need to consider though: you should start as early as possible to set money aside for retirement. You should then use a retirement calculator to at least get an understanding of the amount you need to set aside each month to achieve the desired retirement income; your default should be not to spend money and only spend money when you must. Leisure, travel and eating out should come last after you have saved up; you should have funds for different terms. For example, my wife and I have an emergency fund for unexpected expenses or losses in income. The rule of thumb here generally is to have 3-6 months of salary saved up. A longer term fund should be created for larger expenses like buying a car or preparing the cashdown on a property. Finally, the retirement fund which should cover your needs after you have retired. I want to know ideally how much should a person save for retirement funds? A person should save enough such that your total retirement resources will equal the amount you personally need for a comfortable retirement at the point in time when the person desires to retire. If you want to retire at 40, you may need to save quite a lot each year. If you want to retire at 70, you may need to save less each year. If you will have a pension, you may wish to save somewhat less than someone who won't have a pension. The same is true for Social Security (or your local equivalent). I am getting a feeling retirement funds is equal to financial independence because one can live without needing to borrow money from anyone. Sort of, but it depends on your goals. Some who are financially independent never choose to retire, but choose jobs without regard to financial need. A person who always saves and appropriately invests 20% of their income can expect to have a secure retirement. If you start early enough, you don't need anything close to 20%. Now, there are many good reasons to save for things other than just retirement, of course. You say that you can save 80% of your income, and you expect most people could save at least 50% without problems. That's just unrealistic for most people. Taxes, rent (or mortgage payments), utilities, food, and other such mandatory expenses take far more than 50% of your income. Most people simply don't have the ability to save (or invest) 50% of their income. Or even 25% of their income. Here's another answer on the topic: Saving for retirement: How much is enough? An angle on it this question made me think of: a good approach here is to focus on savings rate (which you can control) rather than the final number (which you can't, plus it will fluctuate with the markets and make you nervous). For example, focus on saving at least 10% of your income annually (15% is much safer). If you focus on the final number: The way it works in the real world is that you save as much as you can, but there are lots of random factors and unknowns. Some people end up having to work a lot longer than they hoped to. Others end up able to retire early. Others retire on time but have to spend less than they hoped. But the one thing you can often control as long as you have an income and no catastrophes, anyway) is that you spend less than you make. I recommend pulling up a retirement calculator and having an honest conversation about how long term savings works, and the power of compound interest. Just by playing around with the sliders on an online calculator, you can demonstrate how the early years are the most important. Depending on how much they make now and are considering saving, delaying 5-10 years can casily leave 6-7 figures on the table. If it's specifically a child or close family member. I recommend pulling up your retirement account. Talk with them about how you managed it, and how much you were putting in. Perhaps show them how much is the principal and how much is interest. If you did well, tell them how. If you didn't do as well as you liked, tell them what you would have done differently. Finally, discuss a bit of psychology. Even if they don't have a professional job and are making minimum wage, getting into the habit of saving makes it easier when they eventually make more. A couple of dollars a month isn't much, but getting into the habit makes it easier to save a couple hundred dollars a month later on. Teach them that money can help solve most (if not all the problems) in life. If they truly appreciate the value of saving every single penny, eventually they will come to realize that if you don't touch your money (waste it on useless things you don't need such as eating out) that it can grow. Also teach them the value of compounding interest, even a TFSA/high interest savings account with a modest 3-4% annual ROl can be big with yearly additions and no withdrawals for a lifetime. Tell them to take Johnny Appleseed for example. Johnny starts up his TFSA with help from mom and dad at the age of 15, let's say they put in $5000 all together. Now let's say he adds in a modest $2500 to his TFSA every year until he is 55 years old. If the TFSA has an interest rate of 4%, then when he's 55 he'll have over half a million dollars in the bank and he really didn't have to do much besides not touch it."
+    },
+    {
+      "adjacent_similarities": [
+        0.8357313871383667,
+        0.8235204219818115
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9978655282817502,
+        "mean_confidence": 1.0,
+        "observations": 16,
+        "ocr_words": 373,
+        "original_words": 373,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "I think you need to go to a local bank and ask. The key thing is paper trail. For any mortgage I've gotten on a new purchase, the bank needs to see where the down payment came from and how it got to the seller. In this case, it can go either way. If the value is truly 100% to the 80% you are looking to finance, and the paper trail is legit, this may work just fine. The issue others seem to have is that simply buying at a 20% discount is not a legit way to finance the 80%. Here, it appears to me that the 20% came from you in installments, via the rent",
+        "I doubt it. I researched it a bit when I was shopping for a HELOC, and found no bank giving HELOC for more than 80% LTV. In fact, most required less than 80%. Banks are more cautious now. If the bank is not willing to compromise on the LTV for the first mortgage - either look for another bank, or another place to buy. I personally would not consider buying something I cannot put at least 20% downpayment on. It means that such a purchase is beyond means.",
+        "Sorry, I don't think a bounty is the issue here. You seem to understand LTV means the bank you are talking to will lend you 60% of the value of the home you wish to purchase. You can't take the dollars calculated and simply buy a smaller house. To keep the numbers simple, you can get a S600K mortgage on a SIM house. That's it. You can get a $540K mortgage on a $900K house, etc. Now, 60% LTV is pretty low. It might be what I'd expect for rental property or for someone with bad or very young credit history. The question and path you're on need to change. You should understand that the 'normal' LTV is 80%, and for extra cost, in the form of PMI (Private Mortgage Insurance) you can even go higher. As an agent, I just sold a home to a buyer who paid 3% down. The way you originally asked the question has a simple answer. You can't do what you're asking"
+      ],
+      "queries": [
+        {
+          "query_id": "5432",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Can my rent to own equity be used as a downpayment?"
+        },
+        {
+          "query_id": "4824",
+          "relevant_indices": [
+            1
+          ],
+          "text": "Financing with two mortgages: a thing of the past?"
+        },
+        {
+          "query_id": "3527",
+          "relevant_indices": [
+            2
+          ],
+          "text": "What if 40% of the remaining 60% Loan To Value (ratio) is not paid, or the borrower wants to take only 60% of the loan?"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          556
+        ],
+        [
+          557,
+          1014
+        ],
+        [
+          1015,
+          1873
+        ]
+      ],
+      "record_ids": [
+        "451421",
+        "399857",
+        "584278"
+      ],
+      "record_token_lengths": [
+        147,
+        111,
+        227
+      ],
+      "stream_id": "calibration_fiqa_001",
+      "text": "I think you need to go to a local bank and ask. The key thing is paper trail. For any mortgage I've gotten on a new purchase, the bank needs to see where the down payment came from and how it got to the seller. In this case, it can go either way. If the value is truly 100% to the 80% you are looking to finance, and the paper trail is legit, this may work just fine. The issue others seem to have is that simply buying at a 20% discount is not a legit way to finance the 80%. Here, it appears to me that the 20% came from you in installments, via the rent I doubt it. I researched it a bit when I was shopping for a HELOC, and found no bank giving HELOC for more than 80% LTV. In fact, most required less than 80%. Banks are more cautious now. If the bank is not willing to compromise on the LTV for the first mortgage - either look for another bank, or another place to buy. I personally would not consider buying something I cannot put at least 20% downpayment on. It means that such a purchase is beyond means. Sorry, I don't think a bounty is the issue here. You seem to understand LTV means the bank you are talking to will lend you 60% of the value of the home you wish to purchase. You can't take the dollars calculated and simply buy a smaller house. To keep the numbers simple, you can get a S600K mortgage on a SIM house. That's it. You can get a $540K mortgage on a $900K house, etc. Now, 60% LTV is pretty low. It might be what I'd expect for rental property or for someone with bad or very young credit history. The question and path you're on need to change. You should understand that the 'normal' LTV is 80%, and for extra cost, in the form of PMI (Private Mortgage Insurance) you can even go higher. As an agent, I just sold a home to a buyer who paid 3% down. The way you originally asked the question has a simple answer. You can't do what you're asking"
+    },
+    {
+      "adjacent_similarities": [
+        0.7141565084457397,
+        0.8087266683578491
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": 1.0,
+        "observations": 20,
+        "ocr_words": 430,
+        "original_words": 430,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "The request to block the money is made by the Party who sells the product. Based on this request the Bank blocks the funds. Subsequently the Party who sold the product makes a charge against this block. Just to give an easy example; So in the online train booking there are multiple messages sent between the Bank and SNCF. Something has gone wrong. It looks like the message from Bank sending back the Block reference number to SNCF has not reached. So as per Bank there is a Block and as per SNCF there is no block. Keep chasing SNCF to issue a letter so that you can send it to the Bank and get the Block removed. Typically the Blocks by the Bank are for a period of 30 days and if there is no charge against that block it automatically gets reversed.",
+        "The reason they want the transaction to go through is because they make money that way. Remember the overdraft protection might incur a fee. If it does their experience may show them that the fee is a greater source of profit when balanced against the losses incurred because of insufficient funds. Even free overdraft transactions are limited. If they didn't want to make money they would have a way to make sure that multiple overdrafts in a short time window wouldn't require multiple protection events. Remember each time they transfer funds they only bring you to zero. As it is now the coffee you buy after putting money on your subway fare card might also trigger an overdraft transfer.",
+        "Having worked at a financial institution, this is a somewhat simple, two-part solution. 1) The lendor/vendor/financial institution simply turns off the overdraft protection in all its forms. If no funds are available at a pin-presented transaction, the payment is simply declined. No fee, no overdraft, no mess. 2) This sticking point for a recurring transaction, is that merchants such as Netflix, Gold's Gym etc, CHOOSE to allow payments like this, BECAUSE they are assured they are going to get paid by the financial institution. It prevents them from having issues. Only a gift card will not cost you more money than you put in, BUT I know of several institutions, that too many non-payment periods can cause them to cease doing business with you in the future. TL:DR/IMO If you don't want to pay more than you have, gift cards are the way to go. You can re-charge them whenever you choose, and should you run into a problem, simply buy a new card and start over."
+      ],
+      "queries": [
+        {
+          "query_id": "5034",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Who performs the blocking on a Visa card?"
+        },
+        {
+          "query_id": "6286",
+          "relevant_indices": [
+            1
+          ],
+          "text": "Why do banks insist on allowing transactions without sufficient funds?"
+        },
+        {
+          "query_id": "3440",
+          "relevant_indices": [
+            2
+          ],
+          "text": "No-line-of-credit debit card?"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          754
+        ],
+        [
+          755,
+          1448
+        ],
+        [
+          1449,
+          2416
+        ]
+      ],
+      "record_ids": [
+        "291793",
+        "53520",
+        "203271"
+      ],
+      "record_token_lengths": [
+        161,
+        133,
+        215
+      ],
+      "stream_id": "calibration_fiqa_002",
+      "text": "The request to block the money is made by the Party who sells the product. Based on this request the Bank blocks the funds. Subsequently the Party who sold the product makes a charge against this block. Just to give an easy example; So in the online train booking there are multiple messages sent between the Bank and SNCF. Something has gone wrong. It looks like the message from Bank sending back the Block reference number to SNCF has not reached. So as per Bank there is a Block and as per SNCF there is no block. Keep chasing SNCF to issue a letter so that you can send it to the Bank and get the Block removed. Typically the Blocks by the Bank are for a period of 30 days and if there is no charge against that block it automatically gets reversed. The reason they want the transaction to go through is because they make money that way. Remember the overdraft protection might incur a fee. If it does their experience may show them that the fee is a greater source of profit when balanced against the losses incurred because of insufficient funds. Even free overdraft transactions are limited. If they didn't want to make money they would have a way to make sure that multiple overdrafts in a short time window wouldn't require multiple protection events. Remember each time they transfer funds they only bring you to zero. As it is now the coffee you buy after putting money on your subway fare card might also trigger an overdraft transfer. Having worked at a financial institution, this is a somewhat simple, two-part solution. 1) The lendor/vendor/financial institution simply turns off the overdraft protection in all its forms. If no funds are available at a pin-presented transaction, the payment is simply declined. No fee, no overdraft, no mess. 2) This sticking point for a recurring transaction, is that merchants such as Netflix, Gold's Gym etc, CHOOSE to allow payments like this, BECAUSE they are assured they are going to get paid by the financial institution. It prevents them from having issues. Only a gift card will not cost you more money than you put in, BUT I know of several institutions, that too many non-payment periods can cause them to cease doing business with you in the future. TL:DR/IMO If you don't want to pay more than you have, gift cards are the way to go. You can re-charge them whenever you choose, and should you run into a problem, simply buy a new card and start over."
+    },
+    {
+      "adjacent_similarities": [
+        0.8427214026451111,
+        0.8211187124252319
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": 1.0,
+        "observations": 22,
+        "ocr_words": 459,
+        "original_words": 459,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "You might be confusing two different things. An advantage of investing over a long term is the compounding of returns. Those returns can be interest, dividends, or capital gains. The mix between them depends on what you invest it and how you invest in it. This advantage applies whether your investment is in a taxable brokerage account or in a tax-advantaged 401K or IRA. So, start investing early so that you have longer for this compounding of returns to happen. The second thing is the tax deferral you get from 401(k) or IRAs. If you invest in a ordinary taxable account, then you have to pay taxes on your interest and dividends for the year in which they occur. You also have to pay taxes on any capital gains which you realize during the year. These yearly tax payments are then money that you don't get the benefit of compounding on. With 401(k) and IRAs, you don't have to pay taxes during these intermediate years.",
+        "The advantage of an IRA (or 401k) is you get taxed effectively one time on your income, whereas you get taxed effectively multiple times on some of the money in a taxable account. You have to consider it from the perspective of time value of money -- the concept that an amount of money now is the same value as a greater amount of money in the future. And in fact, if you put your money in an investment, the principal at the start can be considered the same value as the principal + earnings at the end. In both Traditional and Roth IRA, you pay taxes on the entire value of money once (remember that the principal when depositing is the same value as the principal + earnings when withdrawing). The only difference is when (year deposited or year withdrawn), so the main difference between the two is the tax rate when depositing vs. tax rate when withdrawing. I'll give you an example to demonstrate. We will assume you invest $1000 of pre-tax wages, it grows at 5% per year, there's a 25% flat tax now and in the future, you withdraw it after 20 years, and withdrawals are not subject to any penalty.",
+        "Is that basically it? Trading off between withdrawing-anytime vs paying-capital-gain-tax? No. Another significant factor is dividends. In an IRA they incur no immediate tax and can be reinvested. This causes the account value to compound over the years. Historically, this compounding of dividends provides about half of the total return on investments. In a non-IRA account you have to pay taxes each year on all dividends received, whether you reinvest them or not. So outside of an IRA you have a tax drag on both capital gains and dividends."
+      ],
+      "queries": [
+        {
+          "query_id": "5923",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Do my 401k/Roth accounts benefit from compounding?"
+        },
+        {
+          "query_id": "9933",
+          "relevant_indices": [
+            1,
+            2
+          ],
+          "text": "Why invest in IRA while a low-cost index fund is much simpler?"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          925
+        ],
+        [
+          926,
+          2031
+        ],
+        [
+          2032,
+          2577
+        ]
+      ],
+      "record_ids": [
+        "396097",
+        "419160",
+        "199544"
+      ],
+      "record_token_lengths": [
+        206,
+        246,
+        113
+      ],
+      "stream_id": "calibration_fiqa_003",
+      "text": "You might be confusing two different things. An advantage of investing over a long term is the compounding of returns. Those returns can be interest, dividends, or capital gains. The mix between them depends on what you invest it and how you invest in it. This advantage applies whether your investment is in a taxable brokerage account or in a tax-advantaged 401K or IRA. So, start investing early so that you have longer for this compounding of returns to happen. The second thing is the tax deferral you get from 401(k) or IRAs. If you invest in a ordinary taxable account, then you have to pay taxes on your interest and dividends for the year in which they occur. You also have to pay taxes on any capital gains which you realize during the year. These yearly tax payments are then money that you don't get the benefit of compounding on. With 401(k) and IRAs, you don't have to pay taxes during these intermediate years. The advantage of an IRA (or 401k) is you get taxed effectively one time on your income, whereas you get taxed effectively multiple times on some of the money in a taxable account. You have to consider it from the perspective of time value of money -- the concept that an amount of money now is the same value as a greater amount of money in the future. And in fact, if you put your money in an investment, the principal at the start can be considered the same value as the principal + earnings at the end. In both Traditional and Roth IRA, you pay taxes on the entire value of money once (remember that the principal when depositing is the same value as the principal + earnings when withdrawing). The only difference is when (year deposited or year withdrawn), so the main difference between the two is the tax rate when depositing vs. tax rate when withdrawing. I'll give you an example to demonstrate. We will assume you invest $1000 of pre-tax wages, it grows at 5% per year, there's a 25% flat tax now and in the future, you withdraw it after 20 years, and withdrawals are not subject to any penalty. Is that basically it? Trading off between withdrawing-anytime vs paying-capital-gain-tax? No. Another significant factor is dividends. In an IRA they incur no immediate tax and can be reinvested. This causes the account value to compound over the years. Historically, this compounding of dividends provides about half of the total return on investments. In a non-IRA account you have to pay taxes each year on all dividends received, whether you reinvest them or not. So outside of an IRA you have a tax drag on both capital gains and dividends."
+    },
+    {
+      "adjacent_similarities": [
+        0.8158036470413208,
+        0.8390322923660278,
+        0.8709397315979004,
+        0.8479205965995789
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9585580471189328,
+        "mean_confidence": 1.0,
+        "observations": 28,
+        "ocr_words": 592,
+        "original_words": 639,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "ocr_record_texts": [
+        "I'm the equivalent of the FED at ROBLOX. I run a virtual economy there worth millions of dollars. Even though we are in the business of printing our own money, we've seen much more stability in our currency than in the USD. It actually appreciates over time. I don't think it would make a good investment though, nor would any of the online virtual currencies that I am aware of.",
+        "\"Currency, like gold and other commodities, isn't really much of an investment at all. It doesn't actually generate any return. Its value might fluctuate at a different rate than that of the US dollar or Euro, but that's about it. It might have a place as a very small Europe or similar). Investments shouldn't generally be particularly ''exciting''*. Generally, ''*exciting''* opportunities mean that you're speculating on the market, not really investing in it. If you have a few thousand dollars you don't need and don't mind losing, you can make some good money speculating some of the time, but you can also just lose it all too. (Maybe there's a little room for excitement if you find amazing deals on ordinary investments at the very bottom of a stock market crash when decent, solid companies are on sale much cheaper than they ordinarily are.)\"",
+        "Best thing to do is convert your money into something that will retain value. Currency is a symbol of wealth, and can be significantly devalued with inflation. Something such as Gold or Silver might not allow you to see huge benefit, but its perhaps the safest bet (gold in particular, as silver is more volatile), as mentioned above, yes you do pay a little above spot price and receive a little below spot when and if you sell, but current projections for both gold and silver suggest that you won't lose money at least. Safe bet. Suggesting it is a bad idea at this time is just silly, and goes against the majority of advisers out there.",
+        "gold is incredibly volatile, I tried spreadbetting on it. During the month of its highest gain, month beginning to month end, I was betting it would go up - and I still managed to lose money. It went down so much, that my stop loss margin would kick in. Don't do things with gold in the short term its a very small and liquid market. My advice with gold, actually buy some physical gold as insurance.",
+        "Trying to engage in arbitrage with the metal in nickels (which was actually worth more than a nickel already, last I checked) is cute but illegal, and would be more effective at an industrial scale anyway I don't think you could make it cost-effective at an individual level). There are more effective inflation hedges than nickels and booze. Some of them even earn you interest. You could at least consider a more traditional commodities play - it's certainly a popular strategy these days. A lot of people shoot for gold, as it's a traditional hedge in a crisis, but there are concerns that particular market is overheated, so you might consider alternatives to that. Normal equities (i.e. the stock market) usually work out okay in an inflationary environment, and can earn you a return as they're doing so.... and it's not like commodities aren't volatile and subject to the whims of the world economy too. TIPs (inflation-indexed Treasury bonds) are another option with less risk, but also a weaker return (and still have interest rate risks involved, since those aren't directly tied to inflation either)."
+      ],
+      "queries": [
+        {
+          "query_id": "2248",
+          "relevant_indices": [
+            0
+          ],
+          "text": "Do you know of any online monetary systems?"
+        },
+        {
+          "query_id": "9999",
+          "relevant_indices": [
+            1
+          ],
+          "text": "Iraqi Dinars. Bad Investment, or Worst Investment?"
+        },
+        {
+          "query_id": "3754",
+          "relevant_indices": [
+            2
+          ],
+          "text": "What happens to my savings if my country defaults or restructures its debt?"
+        },
+        {
+          "query_id": "7869",
+          "relevant_indices": [
+            3
+          ],
+          "text": "Options revisited: Gold fever"
+        },
+        {
+          "query_id": "2787",
+          "relevant_indices": [
+            4
+          ],
+          "text": "Should I stockpile nickels?"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          379
+        ],
+        [
+          380,
+          1233
+        ],
+        [
+          1234,
+          1875
+        ],
+        [
+          1876,
+          2276
+        ],
+        [
+          2277,
+          3388
+        ]
+      ],
+      "record_ids": [
+        "116082",
+        "465597",
+        "235322",
+        "551811",
+        "488326"
+      ],
+      "record_token_lengths": [
+        85,
+        233,
+        135,
+        89,
+        231
+      ],
+      "stream_id": "calibration_fiqa_004",
+      "text": "I'm the equivalent of the FED at ROBLOX. I run a virtual economy there worth millions of dollars. Even though we are in the business of printing our own money, we've seen much more stability in our currency than in the USD. It actually appreciates over time. I don't think it would make a good investment though, nor would any of the online virtual currencies that I am aware of. \"Currency, like gold and other commodities, isn't really much of an investment at all. It doesn't actually generate any return. Its value might fluctuate at a different rate than that of the US dollar or Euro, but that's about it. It might have a place as a very small Europe or similar). Investments shouldn't generally be particularly ''exciting''*. Generally, ''*exciting''* opportunities mean that you're speculating on the market, not really investing in it. If you have a few thousand dollars you don't need and don't mind losing, you can make some good money speculating some of the time, but you can also just lose it all too. (Maybe there's a little room for excitement if you find amazing deals on ordinary investments at the very bottom of a stock market crash when decent, solid companies are on sale much cheaper than they ordinarily are.)\" Best thing to do is convert your money into something that will retain value. Currency is a symbol of wealth, and can be significantly devalued with inflation. Something such as Gold or Silver might not allow you to see huge benefit, but its perhaps the safest bet (gold in particular, as silver is more volatile), as mentioned above, yes you do pay a little above spot price and receive a little below spot when and if you sell, but current projections for both gold and silver suggest that you won't lose money at least. Safe bet. Suggesting it is a bad idea at this time is just silly, and goes against the majority of advisers out there. gold is incredibly volatile, I tried spreadbetting on it. During the month of its highest gain, month beginning to month end, I was betting it would go up - and I still managed to lose money. It went down so much, that my stop loss margin would kick in. Don't do things with gold in the short term its a very small and liquid market. My advice with gold, actually buy some physical gold as insurance. Trying to engage in arbitrage with the metal in nickels (which was actually worth more than a nickel already, last I checked) is cute but illegal, and would be more effective at an industrial scale anyway I don't think you could make it cost-effective at an individual level). There are more effective inflation hedges than nickels and booze. Some of them even earn you interest. You could at least consider a more traditional commodities play - it's certainly a popular strategy these days. A lot of people shoot for gold, as it's a traditional hedge in a crisis, but there are concerns that particular market is overheated, so you might consider alternatives to that. Normal equities (i.e. the stock market) usually work out okay in an inflationary environment, and can earn you a return as they're doing so.... and it's not like commodities aren't volatile and subject to the whims of the world economy too. TIPs (inflation-indexed Treasury bonds) are another option with less risk, but also a weaker return (and still have interest rate risks involved, since those aren't directly tied to inflation either)."
+    }
+  ]
+}

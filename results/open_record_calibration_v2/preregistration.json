@@ -1,0 +1,200 @@
+{
+  "candidate_edges": "Sentence-ending word boundaries plus the nearest word boundary to each 8-token grid anchor; require a complete 24-token right window.",
+  "change_reason": "The v1 calibration revealed that applying an open cut penalty to binary sentence and periodic grid scores caused severe over-segmentation. V2 replaces those two adaptations with their natural fixed-target forms before any held-out scoring.",
+  "chunking_model": {
+    "layer": 27,
+    "model": "Qwen/Qwen3-4B-Base",
+    "position_mode": "preserve",
+    "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "right_window_tokens": 24,
+    "skip_first": 1
+  },
+  "construction": {
+    "calibration_split": "train qrels",
+    "calibration_streams_per_domain": 5,
+    "evaluation_split": "test qrels",
+    "evaluation_streams_per_domain": 20,
+    "packing": "Choose deterministic seeds and greedily append the most BGE-similar unused record within domain. Normalize internal whitespace and join records with one ordinary space. Calibration record IDs are excluded from evaluation.",
+    "queries": "Retain each selected record's most specific positive-qrel query, preferring fewer relevant corpus records. Queries and qrels are invisible to chunkers.",
+    "record_filter": "Corpus text only, excluding titles and metadata; 64--256 Qwen3-4B tokens; positive qrel required in the phase split.",
+    "records_per_stream": "Deterministically sampled from 3--6; never supplied to segmentation methods."
+  },
+  "datasets": [
+    {
+      "archive": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+      "domain": "scientific fact checking",
+      "md5": "5f7d1de60b170fc8027bb7898e2efca1",
+      "name": "BEIR SciFact"
+    },
+    {
+      "archive": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip",
+      "domain": "biomedical retrieval",
+      "md5": "a89dba18a62ef92f7d323ec890a0d38d",
+      "name": "BEIR NFCorpus"
+    },
+    {
+      "archive": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/fiqa.zip",
+      "domain": "financial question answering",
+      "md5": "17918ed23cd04fb15047f73e6c3bd9d9",
+      "name": "BEIR FiQA-2018"
+    }
+  ],
+  "embedding": {
+    "model": "BAAI/bge-base-en-v1.5",
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "uses": "Semantic-neighbor packing, embedding-boundary baseline, and dense retrieval."
+  },
+  "evaluation": {
+    "budget_packing": "Traverse chunks in rank order, add if the chunk fits in the remaining 384-token budget, otherwise skip.",
+    "framework_gate": "The stronger counterfactual method in each replicate exceeds the strongest non-counterfactual non-random method on exact boundary F1 with selection-adjusted 95% interval above zero; point difference positive in all domains.",
+    "inference": "10,000-replicate stratified stream-cluster bootstrap, resampling streams within domain.",
+    "operational_gate": "For both BGE and BM25, the stronger counterfactual method has retrieval F1 at least as high as the strongest conventional point estimate; at least one retriever has selection-adjusted 95% interval above zero.",
+    "paper_policy": "Update only if framework and operational gates pass, implementation audit passes, and limitations are explicit. Claim RR-specific superiority only if the RR gate passes.",
+    "primary": "Macro exact boundary F1 by stream.",
+    "rr_gate": "RR exact boundary F1 exceeds the strongest conventional point estimate overall and in every domain.",
+    "secondary": [
+      "One-to-one boundary F1 within 8 tokens",
+      "absolute chunk-count error",
+      "macro record reconstruction F1",
+      "BGE and BM25 relevant-token recall, precision, F1, and hit rate under a 384-token budget"
+    ]
+  },
+  "frozen_at": "2026-07-12",
+  "methods": [
+    "right_reset",
+    "observed_token_lr",
+    "embedding_boundary",
+    "passive_surprisal",
+    "sentence_192",
+    "fixed_192",
+    "random_seeded",
+    "oracle_records"
+  ],
+  "protocol": "open_record_benchmark_v2",
+  "purpose": "Test unknown-count segmentation after record separators are lost, using real multi-domain retrieval corpora and relevance judgments. Update the paper only if the frozen gates pass after audit.",
+  "runtime": {
+    "bootstrap_samples": 10000,
+    "calibrated_penalties": null,
+    "calibration_sha256": null,
+    "data_sha256": {
+      "fiqa": {
+        "corpus.jsonl": "ff593e4df9933955dc3af83be0c3fa28ac7465f627e08c2e53593e734d506517",
+        "qrels/train.tsv": "e46a99529aa61b12e086a5c057e4e0ecaeda9502e53d5fe855efce778f1ec59a",
+        "queries.jsonl": "eede1e61d4a0188940239b53ebc2da91f577a6a34679c812d1eb9090c29877bc"
+      },
+      "nfcorpus": {
+        "corpus.jsonl": "10cc83ef1826b1425e6a87090b5140b39b27755d5a27e48215a88611c899991f",
+        "qrels/train.tsv": "6336b80f9bffc4f063f3aa450047ad35c0b7c534efe4a6ba35e16dbace047f6a",
+        "queries.jsonl": "d024e6621b84925d485ae473d316a0c3af31c62c8068a59fb29d22f7613aef2a"
+      },
+      "scifact": {
+        "corpus.jsonl": "dec31c8182f3d744c7d2c09423756fd1d17cbef75808db13ba01cc0aab4d1ac6",
+        "qrels/train.tsv": "a53f2114831916c096b6c37d9e54da68cef4efdcdbd5ed46533601af972acf1d",
+        "queries.jsonl": "8ff84a7c903f722981cd8d595c022660140c51867b27608a6d4910db86080313"
+      }
+    },
+    "device": "mps",
+    "dtype": "float16",
+    "phase": "calibration",
+    "seed": 20260712,
+    "selected_record_ids": {
+      "fiqa": [
+        "489480",
+        "91911",
+        "184243",
+        "274306",
+        "308130",
+        "399511",
+        "451421",
+        "399857",
+        "584278",
+        "291793",
+        "53520",
+        "203271",
+        "396097",
+        "419160",
+        "199544",
+        "116082",
+        "465597",
+        "235322",
+        "551811",
+        "488326"
+      ],
+      "nfcorpus": [
+        "MED-1746",
+        "MED-1749",
+        "MED-1741",
+        "MED-1728",
+        "MED-1730",
+        "MED-4508",
+        "MED-3450",
+        "MED-3457",
+        "MED-2785",
+        "MED-2605",
+        "MED-5316",
+        "MED-5311",
+        "MED-4251",
+        "MED-3726",
+        "MED-4196",
+        "MED-4391",
+        "MED-864",
+        "MED-3488",
+        "MED-912",
+        "MED-1309",
+        "MED-1302",
+        "MED-3140",
+        "MED-1381",
+        "MED-2597",
+        "MED-2383"
+      ],
+      "scifact": [
+        "14637235",
+        "16626264",
+        "18037805",
+        "14797520",
+        "14610165",
+        "7185591",
+        "26330861",
+        "4414481",
+        "22544171",
+        "11659421",
+        "6826100",
+        "16287725",
+        "2177022",
+        "7370282",
+        "1676568",
+        "1071991",
+        "7224723",
+        "8563659",
+        "10648422",
+        "19005293"
+      ]
+    },
+    "split": "train",
+    "stream_ids": [
+      "calibration_scifact_000",
+      "calibration_scifact_001",
+      "calibration_scifact_002",
+      "calibration_scifact_003",
+      "calibration_scifact_004",
+      "calibration_nfcorpus_000",
+      "calibration_nfcorpus_001",
+      "calibration_nfcorpus_002",
+      "calibration_nfcorpus_003",
+      "calibration_nfcorpus_004",
+      "calibration_fiqa_000",
+      "calibration_fiqa_001",
+      "calibration_fiqa_002",
+      "calibration_fiqa_003",
+      "calibration_fiqa_004"
+    ]
+  },
+  "segmentation": {
+    "fixed_192": "Contiguous 192-token chunks; merge a final remainder below 48 tokens.",
+    "known_chunk_count": false,
+    "lambda_grid": "{0.00, 0.025, ..., 1.00}; one global lambda per adaptive method maximizes pooled calibration exact-boundary F1, ties choosing larger lambda.",
+    "right_reset_observed_token_lr_embedding_passive_random": "Open dynamic program: sum rank-calibrated boundary utilities minus lambda per cut and a soft length penalty; 48--384 hard token lengths, 192 target, 0.02 length penalty.",
+    "sentence_192": "Greedily choose the sentence end nearest 192 tokens from the current start, with 48--384 bounds; use the nearest label-blind grid candidate only if no sentence end is feasible."
+  },
+  "supersedes": "v1 calibration only; no v1 evaluation streams were scored"
+}

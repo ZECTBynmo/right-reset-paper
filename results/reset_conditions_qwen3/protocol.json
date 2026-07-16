@@ -1,0 +1,53 @@
+{
+  "protocol": "right_reset_conditions.v1",
+  "status": "frozen_before_model_scoring",
+  "purpose": "Test whether RR's result depends on presenting the right window as a bare sequence start.",
+  "models": [
+    {
+      "name": "Qwen/Qwen3-4B-Base",
+      "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539"
+    },
+    {
+      "name": "google/gemma-4-E4B",
+      "revision": "a24c9379fd3839ae84e97f0b6aa3152fce9bd033"
+    },
+    {
+      "name": "gpt2",
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+    }
+  ],
+  "sampling": {
+    "sources": 10,
+    "chunks_per_source": 1,
+    "maximum_document_tokens": 160,
+    "seed": 20260720,
+    "excluded_seed": 20260710
+  },
+  "conditions": {
+    "empty": "Remove the complete left prefix and prepend nothing.",
+    "separator": "Remove the complete left prefix and prepend the tokenizer encoding of two newline characters.",
+    "bos": "Remove the complete left prefix and prepend the model BOS token when one exists.",
+    "local8": "Remove the complete left prefix except for the eight immediately preceding tokens."
+  },
+  "alignment": "Right-side tokens retain their original position IDs. Artificial prefix tokens occupy the immediately preceding positions.",
+  "scoring": {
+    "window_tokens": 24,
+    "skip_first_tokens": 1,
+    "layer_depth": 0.75
+  },
+  "segmentation": {
+    "fixed_chunk_count": true,
+    "minimum_tokens": 16,
+    "target_tokens": 32,
+    "maximum_tokens": 48,
+    "length_penalty": 0.1,
+    "within_document_percentile_calibration": true
+  },
+  "primary_diagnostics": [
+    "RR cuts from each condition evaluated against the original empty-reset KL target",
+    "original empty-reset RR cuts evaluated against each alternative-condition KL target",
+    "condition-matched RR margin",
+    "boundary overlap with the empty condition"
+  ],
+  "inference": "10000-replicate source-cluster bootstrap per model and condition"
+}

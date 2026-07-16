@@ -1,0 +1,43 @@
+[project]
+name = "right-reset-atomizer"
+version = "0.2.0"
+description = "Right Reset boundary scoring and segmentation by prefix removal."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Mike Vegeto" },
+]
+license = "MIT"
+keywords = ["chunking", "language-models", "segmentation", "hidden-states"]
+dependencies = [
+  "torch>=2.1",
+  "transformers>=4.40",
+]
+
+[project.urls]
+Homepage = "https://github.com/ZECTBynmo/right-reset-paper"
+Repository = "https://github.com/ZECTBynmo/right-reset-paper"
+Paper = "https://github.com/ZECTBynmo/right-reset-paper/blob/main/paper/right_reset_paper.pdf"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+experiment = [
+  "numpy>=1.26",
+  "pillow>=10.0",
+  "reportlab>=4.0",
+  "sentence-transformers>=3.0",
+]
+
+[project.scripts]
+right-reset-atomize = "right_reset_atomizer.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]

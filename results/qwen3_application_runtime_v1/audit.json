@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "reference_sha256": "e330b6bba62933630db02d80c9542e73f9d9935b495fa2498afae64e5794730f",
+  "runtime_sha256": "e9eedf2c1858f31339d5d3392cd2520236e3fb3700e76622d5c83a92f9ddabb1",
+  "stream_ids_match": true,
+  "summary": {
+    "candidate_density_per_source_token": 0.15154079263253178,
+    "candidates": 7701,
+    "candidates_per_second": 26.631560111469376,
+    "max_observed_driver_bytes": 10620764160,
+    "measured_warm_scorer_seconds": 289.1681887116865,
+    "median_stream_seconds": 4.899487312010024,
+    "model_load_seconds": 5.6688178749755025,
+    "p10_stream_seconds": 3.0292088165821043,
+    "p90_stream_seconds": 7.0145350049017,
+    "phase_seconds": {
+      "dynamic_program_seconds": 0.046323709771968424,
+      "full_context_hidden_states_seconds": 57.51085296017118,
+      "reset_scoring_seconds": 231.30789745989023,
+      "tokenization_and_candidates_seconds": 0.3031145818531513
+    },
+    "process_max_rss_bytes": 16635297792,
+    "seconds_per_million_source_tokens": 5690.270941628686,
+    "source_tokens": 50818,
+    "source_tokens_per_second": 175.7385562582328,
+    "streams": 60,
+    "workload_wall_seconds": 289.1954607089865
+  },
+  "summary_totals_match_rows": true,
+  "tokens_and_candidates_match_reference": true
+}

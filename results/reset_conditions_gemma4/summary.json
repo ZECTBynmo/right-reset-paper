@@ -1,0 +1,73 @@
+{
+  "format": "right_reset_conditions.v1",
+  "layer": 32,
+  "model": "google/gemma-4-E4B",
+  "revision": "a24c9379fd3839ae84e97f0b6aa3152fce9bd033",
+  "seconds": 569.5253146250034,
+  "summary": [
+    {
+      "condition": "empty",
+      "condition_cuts_on_empty_target": 0.41358299214264777,
+      "condition_cuts_on_empty_target_ci95": [
+        0.2576101989724838,
+        0.565177441045501
+      ],
+      "cut_overlap_with_empty": 1.0,
+      "documents": 10,
+      "empty_cuts_on_condition_target": 0.41358299214264777,
+      "empty_cuts_on_condition_target_ci95": [
+        0.25846977698276624,
+        0.5649081314458791
+      ],
+      "matched_margin": 0.41358299214264777
+    },
+    {
+      "condition": "separator",
+      "condition_cuts_on_empty_target": 0.3573911385473452,
+      "condition_cuts_on_empty_target_ci95": [
+        0.1745048352604413,
+        0.5912997915547505
+      ],
+      "cut_overlap_with_empty": 0.175,
+      "documents": 10,
+      "empty_cuts_on_condition_target": 0.31444594255523506,
+      "empty_cuts_on_condition_target_ci95": [
+        0.17577167317117964,
+        0.4492370930730025
+      ],
+      "matched_margin": 0.4432373550258443
+    },
+    {
+      "condition": "bos",
+      "condition_cuts_on_empty_target": -0.2101032106328809,
+      "condition_cuts_on_empty_target_ci95": [
+        -0.3705400862523062,
+        -0.055576439102175204
+      ],
+      "cut_overlap_with_empty": 0.025,
+      "documents": 10,
+      "empty_cuts_on_condition_target": -0.18897816363172884,
+      "empty_cuts_on_condition_target_ci95": [
+        -0.39284991532046803,
+        -0.03307209664272918
+      ],
+      "matched_margin": 0.22199593521573874
+    },
+    {
+      "condition": "local8",
+      "condition_cuts_on_empty_target": 0.23338212002136846,
+      "condition_cuts_on_empty_target_ci95": [
+        0.035130644617044855,
+        0.4398836080560857
+      ],
+      "cut_overlap_with_empty": 0.15,
+      "documents": 10,
+      "empty_cuts_on_condition_target": 0.17421813748560275,
+      "empty_cuts_on_condition_target_ci95": [
+        0.02426748888552844,
+        0.32769078447167754
+      ],
+      "matched_margin": 0.5152294743214265
+    }
+  ]
+}
