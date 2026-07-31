@@ -10,10 +10,15 @@ not an archive of every experiment performed during development.
 - `independent_adjacency_v1_evaluation/`: E5-packed construction control.
 - `ocr_curation_extension_v1_audit.json`: frozen cross-condition audit.
 - `independent_adjacency_v1_audit.json`: construction and evaluation audit.
+- `corpus_manifests/`: text-free stream membership, structure, and content
+  hashes used by the audits.
+- `audit_inputs/`: the minimal saved base scores needed by the cross-condition
+  audit.
 
-The corresponding calibration directories, generated corpora, and base scorer
-outputs are included because the audits hash and validate them. The 110-DPI
-degraded-OCR artifacts are supporting audit material, not a main-paper result.
+The corresponding calibration and scored-result directories are included.
+Source records, rendered pages, and OCR text are omitted; the manifests retain
+their hashes. The 110-DPI degraded-OCR artifacts are supporting audit material,
+not a main-paper result.
 
 ## Mechanism validation
 
@@ -31,3 +36,6 @@ degraded-OCR artifacts are supporting audit material, not a main-paper result.
 
 Every scored result directory contains machine-readable JSON or CSV output and
 the frozen configuration or preregistration used to generate it.
+
+See [`../DATA_PROVENANCE.md`](../DATA_PROVENANCE.md) for dataset sources,
+licenses, and the scope of the repository's MIT license.

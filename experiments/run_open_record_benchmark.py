@@ -24,7 +24,7 @@ from transformers import AutoTokenizer
 
 from experiments.run_causal_atom_benchmark import percentile_utilities
 from experiments.run_cut_damage import stable_hash, write_csv
-from experiments.run_hidden_record_boundary import (
+from experiments.application_utils import (
     average_precision,
     normalize_record_text,
     overlap_size,
@@ -32,7 +32,7 @@ from experiments.run_hidden_record_boundary import (
     stream_candidate_edges,
     token_chunks,
 )
-from experiments.run_qasper_retrieval import (
+from experiments.model_utils import (
     BGE_MODEL,
     BGE_REVISION,
     CHUNKER_MODEL,
@@ -47,8 +47,8 @@ from experiments.run_qasper_retrieval import (
     resolved_device,
     sha256_file,
 )
-from right_reset_atomizer.hidden import HFHiddenBackend
-from right_reset_atomizer.right_reset import RightResetConfig, right_reset_boundary_strengths
+from right_reset.hidden import HFHiddenBackend
+from right_reset.right_reset import RightResetConfig, right_reset_boundary_strengths
 
 
 PROTOCOL_PATH = Path("experiments/open_record_benchmark_protocol_v2.json")

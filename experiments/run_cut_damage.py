@@ -20,8 +20,8 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 
-from right_reset_atomizer.hidden import HFHiddenBackend
-from right_reset_atomizer.right_reset import RightResetConfig, right_reset_boundary_strengths
+from right_reset.hidden import HFHiddenBackend
+from right_reset.right_reset import RightResetConfig, right_reset_boundary_strengths
 
 
 ORACLE_MODEL = "Qwen/Qwen3-4B-Base"
@@ -727,7 +727,9 @@ def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
         return
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0].keys()))
+        writer = csv.DictWriter(
+            handle, fieldnames=list(rows[0].keys()), lineterminator="\n"
+        )
         writer.writeheader()
         writer.writerows(rows)
 

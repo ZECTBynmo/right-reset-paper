@@ -15,7 +15,7 @@ import torch.nn.functional as F
 from experiments.run_causal_atom_benchmark import SOURCES, atom_count_for, cluster_bootstrap, encode_with_offsets
 from experiments.run_cut_damage import fetch_sources, write_csv
 from experiments.run_native_atom_benchmark import choose_disjoint_chunks, method_segments
-from right_reset_atomizer.hidden import HFHiddenBackend, model_num_hidden_layers
+from right_reset.hidden import HFHiddenBackend, model_num_hidden_layers
 
 
 MODEL = "Qwen/Qwen3-4B-Base"

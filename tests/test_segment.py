@@ -1,6 +1,6 @@
 import pytest
 
-from right_reset_atomizer.segment import calibrate_boundary_strengths, segment_tokens
+from right_reset.segment import calibrate_boundary_strengths, segment_tokens
 
 
 def test_segment_prefers_strong_boundary() -> None:

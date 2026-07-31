@@ -3,7 +3,7 @@ import os
 
 import pytest
 
-from right_reset_atomizer.cli import atomize, parse_args
+from right_reset.cli import chunk_text, parse_args
 
 
 @pytest.mark.skipif(
@@ -12,7 +12,7 @@ from right_reset_atomizer.cli import atomize, parse_args
 )
 @pytest.mark.parametrize("final_norm_hook", [False, True])
 def test_right_reset_with_real_hf_model(tmp_path, final_norm_hook: bool) -> None:
-    output = tmp_path / f"atoms-{int(final_norm_hook)}.json"
+    output = tmp_path / f"chunks-{int(final_norm_hook)}.json"
     argv = [
         "--model",
         os.environ["RIGHT_RESET_TEST_MODEL"],
@@ -26,7 +26,7 @@ def test_right_reset_with_real_hf_model(tmp_path, final_norm_hook: bool) -> None
         "4",
         "--min-tokens",
         "2",
-        "--max-tokens-per-atom",
+        "--max-tokens-per-chunk",
         "12",
         "--target-tokens",
         "6",
@@ -36,25 +36,25 @@ def test_right_reset_with_real_hf_model(tmp_path, final_norm_hook: bool) -> None
     if final_norm_hook:
         argv.append("--final-norm-hook")
     args = parse_args(argv)
-    report = atomize(args)
+    report = chunk_text(args)
     saved = json.loads(output.read_text(encoding="utf-8"))
-    assert report["format"] == "right_reset_atomizer.v2"
+    assert report["format"] == "right_reset.v1"
     assert saved == report
     assert report["tokens"] >= 2
-    assert report["atoms"]
+    assert report["chunks"]
     assert len(report["boundaries"]) == report["tokens"] - 1
     assert any(row["valid"] for row in report["boundaries"])
     assert report["boundaries"][-1]["valid"] is False
     assert report["boundaries"][-1]["reset_similarity"] is None
-    assert report["atoms"][0]["start_token"] == 0
-    assert report["atoms"][-1]["end_token"] == report["tokens"]
-    assert all(2 <= atom["token_count"] <= 12 for atom in report["atoms"])
+    assert report["chunks"][0]["start_token"] == 0
+    assert report["chunks"][-1]["end_token"] == report["tokens"]
+    assert all(2 <= chunk["token_count"] <= 12 for chunk in report["chunks"])
     assert all(
         row["boundary_utility"] is None or 0.0 <= row["boundary_utility"] <= 1.0
         for row in report["boundaries"]
     )
     assert all(
         left["end_token"] == right["start_token"]
-        for left, right in zip(report["atoms"], report["atoms"][1:])
+        for left, right in zip(report["chunks"], report["chunks"][1:])
     )
     assert output.exists()

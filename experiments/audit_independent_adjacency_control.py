@@ -48,6 +48,11 @@ def parse_args() -> argparse.Namespace:
         "--construction-dir", type=Path, default=Path("results/independent_adjacency_v1")
     )
     parser.add_argument(
+        "--corpus-manifest-dir",
+        type=Path,
+        default=Path("results/corpus_manifests"),
+    )
+    parser.add_argument(
         "--calibration-dir",
         type=Path,
         default=Path("results/independent_adjacency_v1_calibration"),
@@ -78,12 +83,12 @@ def main() -> None:
         ("calibration", 15, args.calibration_dir),
         ("evaluation", 60, args.evaluation_dir),
     ):
-        source = json.loads(
-            (args.construction_dir / f"{phase}_streams.json").read_text(encoding="utf-8")
-        )
         corpus = json.loads(
-            (args.construction_dir / f"{phase}_corpus.json").read_text(encoding="utf-8")
+            (args.corpus_manifest_dir / f"e5_{phase}.json").read_text(encoding="utf-8")
         )
+        if not corpus.get("public_release_redacted"):
+            raise AssertionError(f"{phase}: expected a text-free public corpus manifest")
+        source = corpus["streams"]
         registration = json.loads((score_dir / "preregistration.json").read_text(encoding="utf-8"))
         results = json.loads((score_dir / "stream_results.json").read_text(encoding="utf-8"))
         ids = [str(value) for stream in source for value in stream["record_ids"]]
@@ -119,7 +124,9 @@ def main() -> None:
                 partitions_feasible,
                 selected_edges_valid,
                 registration["runtime"]["corpus_sha256"]
-                == sha256_file(args.construction_dir / f"{phase}_corpus.json"),
+                == corpus["source_file_sha256"],
+                manifest["files"][f"{phase}_corpus.json"]
+                == corpus["source_file_sha256"],
             )
         )
         all_passed &= local_passed
@@ -170,8 +177,8 @@ def main() -> None:
     )
     all_passed &= e5_distinct_from_bge
     evaluation_streams = json.loads(
-        (args.construction_dir / "evaluation_streams.json").read_text(encoding="utf-8")
-    )
+        (args.corpus_manifest_dir / "e5_evaluation.json").read_text(encoding="utf-8")
+    )["streams"]
     payload = {
         "passed": all_passed,
         "protocol_canonical_sha256": canonical_hash,

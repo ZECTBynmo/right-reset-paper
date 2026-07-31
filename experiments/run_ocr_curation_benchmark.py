@@ -16,7 +16,7 @@ import torch
 from transformers import AutoTokenizer
 
 from experiments.run_cut_damage import write_csv
-from experiments.run_hidden_record_boundary import overlap_size, stream_candidate_edges
+from experiments.application_utils import overlap_size, stream_candidate_edges
 from experiments.run_open_record_benchmark import (
     ADAPTIVE_METHODS,
     BOUNDARY_METRICS,
@@ -35,7 +35,7 @@ from experiments.run_open_record_benchmark import (
     sha256_json,
     summarize_family,
 )
-from experiments.run_qasper_retrieval import (
+from experiments.model_utils import (
     BGE_MODEL,
     BGE_REVISION,
     CHUNKER_MODEL,
@@ -46,10 +46,10 @@ from experiments.run_qasper_retrieval import (
     resolved_device,
     sha256_file,
 )
-from right_reset_atomizer.hidden import HFHiddenBackend
+from right_reset.hidden import HFHiddenBackend
 
 
-PROTOCOL_PATH = Path("experiments/ocr_curation_protocol_v1.json")
+PROTOCOL_PATH = Path("experiments/ocr_curation_protocol_v2.json")
 CURATION_METRICS = (
     "clean_unit_yield_90",
     "partition_f1",

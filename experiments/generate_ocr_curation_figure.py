@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
 
-RESULTS_PATH = Path("results/ocr_curation_v2_primary/stream_results.json")
+RESULTS_PATH = Path("results/ocr_curation_extension_v1_primary/stream_results.json")
 OUTPUT_PATH = Path("paper/figures/ocr_curation_examples.png")
 
 EXAMPLES = (
@@ -36,7 +37,9 @@ FONT_BOLD_PATH = Path("/System/Library/Fonts/Supplemental/Arial Bold.ttf")
 
 
 def font(size: int, *, bold: bool = False) -> ImageFont.FreeTypeFont:
-    return ImageFont.truetype(str(FONT_BOLD_PATH if bold else FONT_PATH), size=size)
+    preferred = FONT_BOLD_PATH if bold else FONT_PATH
+    fallback = "DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf"
+    return ImageFont.truetype(str(preferred if preferred.exists() else fallback), size=size)
 
 
 def draw_example(draw: ImageDraw.ImageDraw, result: dict, title: str, top: int) -> None:
@@ -83,8 +86,16 @@ def draw_example(draw: ImageDraw.ImageDraw, result: dict, title: str, top: int) 
         draw.text((x - (box[2] - box[0]) / 2, axis_y + 10), value, fill="#4B5563", font=font(18))
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--results", type=Path, default=RESULTS_PATH)
+    parser.add_argument("--output", type=Path, default=OUTPUT_PATH)
+    return parser.parse_args()
+
+
 def main() -> None:
-    results = json.loads(RESULTS_PATH.read_text(encoding="utf-8"))
+    args = parse_args()
+    results = json.loads(args.results.read_text(encoding="utf-8"))
     image = Image.new("RGB", (WIDTH, HEIGHT), "white")
     draw = ImageDraw.Draw(image)
     heading = "RR segments flattened OCR text without record counts or layout metadata"
@@ -92,8 +103,8 @@ def main() -> None:
     draw.text(((WIDTH - (heading_box[2] - heading_box[0])) / 2, 28), heading, fill="#111827", font=font(31, bold=True))
     for top, (stream_id, title) in zip((105, 555), EXAMPLES, strict=True):
         draw_example(draw, results[stream_id], title, top)
-    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    image.save(OUTPUT_PATH, dpi=(220, 220))
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    image.save(args.output, dpi=(220, 220))
 
 
 if __name__ == "__main__":

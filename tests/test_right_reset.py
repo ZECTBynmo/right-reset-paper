@@ -3,7 +3,7 @@ from __future__ import annotations
 import pytest
 import torch
 
-from right_reset_atomizer.right_reset import RightResetConfig, right_reset_boundary_strengths
+from right_reset.right_reset import RightResetConfig, right_reset_boundary_strengths
 
 
 class DeterministicBackend:

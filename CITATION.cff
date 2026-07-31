@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Vegeto
     given-names: Mike
-date-released: 2026-07-15
+date-released: 2026-07-30
 version: 0.2.0
 repository-code: "https://github.com/ZECTBynmo/right-reset-paper"
 url: "https://github.com/ZECTBynmo/right-reset-paper"

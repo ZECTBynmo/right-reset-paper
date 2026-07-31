@@ -5,7 +5,7 @@ from types import SimpleNamespace
 import pytest
 import torch
 
-from right_reset_atomizer.hidden import HFHiddenBackend, model_num_hidden_layers
+from right_reset.hidden import HFHiddenBackend, model_num_hidden_layers
 
 
 class BaseTransformer(torch.nn.Module):

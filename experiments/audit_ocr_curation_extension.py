@@ -192,21 +192,21 @@ def main() -> None:
     protocol_hash = sha256_json(protocol)
     paths = {
         "flattened_original": {
-            "corpus": args.root / "ocr_curation_corpora/evaluation_flattened_original.json",
+            "corpus": args.root / "corpus_manifests/bge_evaluation_flattened_original.json",
             "result": args.root / "ocr_curation_extension_v1_flattened_original",
-            "base": args.root / "open_record_benchmark_v2/stream_results.json",
+            "base": args.root / "audit_inputs/flattened_original_base_scores.json",
             "calibration": args.root / "ocr_curation_extension_v1_calibration_flattened_original/calibration.json",
         },
         "primary_180dpi": {
-            "corpus": args.root / "ocr_curation_corpora/evaluation_primary.json",
+            "corpus": args.root / "corpus_manifests/bge_evaluation_primary.json",
             "result": args.root / "ocr_curation_extension_v1_primary",
-            "base": args.root / "ocr_curation_v2_primary/stream_results.json",
+            "base": args.root / "audit_inputs/primary_ocr_base_scores.json",
             "calibration": args.root / "ocr_curation_extension_v1_calibration_primary/calibration.json",
         },
         "degraded_110dpi": {
-            "corpus": args.root / "ocr_curation_corpora/evaluation_degraded_110.json",
+            "corpus": args.root / "corpus_manifests/bge_evaluation_degraded_110.json",
             "result": args.root / "ocr_curation_extension_v1_degraded_110",
-            "base": args.root / "ocr_curation_v2_degraded_110/stream_results.json",
+            "base": args.root / "audit_inputs/degraded_ocr_base_scores.json",
             "calibration": args.root / "ocr_curation_extension_v1_calibration_degraded_110/calibration.json",
         },
     }

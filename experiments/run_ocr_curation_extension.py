@@ -20,7 +20,7 @@ from transformers import AutoTokenizer
 
 from experiments.run_causal_atom_benchmark import attention_isolation_scores
 from experiments.run_cut_damage import stable_hash, write_csv
-from experiments.run_hidden_record_boundary import passive_surprisal_scores, stream_candidate_edges
+from experiments.application_utils import passive_surprisal_scores, stream_candidate_edges
 from experiments.run_ocr_curation_benchmark import (
     atomic_json,
     clear_memory,
@@ -38,7 +38,7 @@ from experiments.run_open_record_benchmark import (
     sentence_segments,
     sha256_json,
 )
-from experiments.run_qasper_retrieval import (
+from experiments.model_utils import (
     BGE_MODEL,
     BGE_REVISION,
     CHUNKER_MODEL,
@@ -51,8 +51,8 @@ from experiments.run_qasper_retrieval import (
     resolved_device,
     sha256_file,
 )
-from right_reset_atomizer.hidden import HFHiddenBackend
-from right_reset_atomizer.right_reset import RightResetConfig, right_reset_boundary_strengths
+from right_reset.hidden import HFHiddenBackend
+from right_reset.right_reset import RightResetConfig, right_reset_boundary_strengths
 
 
 PROTOCOL_PATH = Path("experiments/ocr_curation_extension_protocol_v1.json")

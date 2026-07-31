@@ -14,6 +14,7 @@ and OCR.
 - Paper: [paper/right_reset_paper.pdf](paper/right_reset_paper.pdf)
 - Reproduction guide: [REPRODUCIBILITY.md](REPRODUCIBILITY.md)
 - Released results: [results/README.md](results/README.md)
+- Data provenance and license scope: [DATA_PROVENANCE.md](DATA_PROVENANCE.md)
 - Minimal arXiv source: [arxiv/](arxiv/)
 
 ## Install
@@ -33,7 +34,7 @@ pip install -e .
 ## Use
 
 ```bash
-right-reset-atomize \
+right-reset \
   --model Qwen/Qwen2.5-0.5B \
   --input-file input.txt \
   --output chunks.json
@@ -41,8 +42,8 @@ right-reset-atomize \
 
 Important controls include `--layer`, `--reset-window-tokens`,
 `--reset-skip-first`, `--reset-position-mode`, `--min-tokens`,
-`--max-tokens-per-atom`, and `--segment-penalty`. Run
-`right-reset-atomize --help` for the complete interface.
+`--max-tokens-per-chunk`, and `--segment-penalty`. Run
+`right-reset --help` for the complete interface.
 
 Exact RR evaluates a reset window at every candidate edge. It is intended for
 offline analysis and curation rather than latency-sensitive one-pass chunking.
@@ -61,7 +62,7 @@ RIGHT_RESET_TEST_MODEL=Qwen/Qwen2.5-0.5B uv run pytest tests/test_hf_integration
 
 ## Repository contents
 
-- `src/right_reset_atomizer/`: core RR scoring, hidden-state backend, dynamic
+- `src/right_reset/`: core RR scoring, hidden-state backend, dynamic
   programming, and CLI.
 - `tests/`: core and released-experiment unit tests.
 - `experiments/`: frozen scripts and protocols used by the paper.
@@ -77,4 +78,5 @@ included.
 ## Citation and license
 
 Citation metadata is in [CITATION.cff](CITATION.cff). Code is released under
-the MIT License. The manuscript remains copyright Mike Vegeto.
+the MIT License. The manuscript remains copyright Mike Vegeto. Third-party
+source text is not redistributed; see [DATA_PROVENANCE.md](DATA_PROVENANCE.md).

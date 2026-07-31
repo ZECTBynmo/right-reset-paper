@@ -1,0 +1,1488 @@
+{
+  "condition": "flattened_original",
+  "flattening": "Exact source-record texts joined in their frozen order with one ASCII space; record joins are retained only as evaluation labels and supplied to no method.",
+  "format": "right_reset.text_free_corpus_manifest.v1",
+  "public_release_redacted": true,
+  "render": null,
+  "source_file_sha256": "b573fc9cca94740a357c5dcb9cf445244d343a4a78eb5cdaf65a400be61819f1",
+  "source_sha256": "155c260d6bedcb98359be02713d55ae1c8b12e6a17611116988471fe1a0017fd",
+  "source_streams": "results/independent_adjacency_v1/calibration_streams.json",
+  "streams": [
+    {
+      "adjacent_similarities": [
+        0.8691462278366089,
+        0.8646915555000305,
+        0.8648324608802795,
+        0.8692191243171692
+      ],
+      "bge_adjacent_similarities": [
+        0.7681793570518494,
+        0.7770591974258423,
+        0.7609904408454895,
+        0.7734397649765015
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 762,
+        "original_words": 762,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "484",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "26a185ed9d5ca21f4426783f4d77b230e1112dbe149ef3127837800772aff1cd"
+        },
+        {
+          "query_id": "455",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "2d70f92bc08b405c02e0c1f4bdc13fa6cb3246bc331c4020dbe745de088874e1"
+        },
+        {
+          "query_id": "67",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "04b7d6a5dd0fa317b1657f6417e9591de67e236d428673e2a33ffa546527398f"
+        },
+        {
+          "query_id": "326",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "0e377566585cf4760aafec47080086bdf674759698fdb1b22d5dc0b493c879e7"
+        },
+        {
+          "query_id": "1003",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "13471c669db0e9783300a3f311fc4a006018287fd86722ede1468acbaa8d115c"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1161
+        ],
+        [
+          1162,
+          2183
+        ],
+        [
+          2184,
+          3251
+        ],
+        [
+          3252,
+          4361
+        ],
+        [
+          4362,
+          5351
+        ]
+      ],
+      "record_ids": [
+        "14637235",
+        "12643937",
+        "21295300",
+        "40349336",
+        "14332945"
+      ],
+      "record_text_sha256": [
+        "d7584f46aca27eae04d6513ffddf43e770810012566bdb2b80997b7940c4f8e1",
+        "aa9aa07d1d1f1ea5d61ee52da3bdfe89b396602379a3efd22f256e6fc36755df",
+        "53600c1c14b81a2d6521f616b85df858e2083417ecad46c6ed1436721493c076",
+        "e75bcb22667445cd90fa21648afe3c0054873e9d9ff81e2e363bd66d9356c5a5",
+        "0d3ab8ffa65f8170aa6774c10f8fe7266894cd39657dd0529b635d875fd2d817"
+      ],
+      "record_token_lengths": [
+        251,
+        195,
+        249,
+        215,
+        211
+      ],
+      "selection_adjacent_similarities": [
+        0.8691462278366089,
+        0.8646915555000305,
+        0.8648324608802795,
+        0.8692191243171692
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_scifact_000",
+      "text_sha256": "4bffc2017a6f5743a16b6038064c0ea5e329eae8ad0e2d31a28841bcba134372"
+    },
+    {
+      "adjacent_similarities": [
+        0.9434797167778015,
+        0.9380543828010559
+      ],
+      "bge_adjacent_similarities": [
+        0.9248861074447632,
+        0.9111371040344238
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 380,
+        "original_words": 380,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "472",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text_sha256": "3c9dee9ca4ad8a640c717de19a6a2e57001fcae573df5166bee0b793a556b27b"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          972
+        ],
+        [
+          973,
+          1716
+        ],
+        [
+          1717,
+          2509
+        ]
+      ],
+      "record_ids": [
+        "7185591",
+        "26330861",
+        "4414481"
+      ],
+      "record_text_sha256": [
+        "c2b0af196df9629e2e89e6ba0da9d3fd287cf44aaa586ed4681126b00691b8f5",
+        "a2fffac140f6a4232a06d2cc4576741f0bd4b51cb194343cf5b24325e02b6241",
+        "b3992ddb1e7e9af535ba377f45260cf3c5f3af34ebfed94033cacbb917a66b3a"
+      ],
+      "record_token_lengths": [
+        177,
+        148,
+        169
+      ],
+      "selection_adjacent_similarities": [
+        0.9434797167778015,
+        0.9380543828010559
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_scifact_001",
+      "text_sha256": "6b50b45619df8627eb1316301652b2f38fd768e96c946e8ae52801a3c0ce493d"
+    },
+    {
+      "adjacent_similarities": [
+        0.8682044148445129,
+        0.8921511173248291,
+        0.8837723731994629
+      ],
+      "bge_adjacent_similarities": [
+        0.8061599731445312,
+        0.7530308365821838,
+        0.7947893738746643
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 635,
+        "original_words": 635,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "466",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "1fb8c68663285ea89976d10173c2e4b7ec95ed277568918cb4b29049f427353a"
+        },
+        {
+          "query_id": "979",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "825a67072c1003832417ae2df9d98c40e590d297fa895436b2bec45007a71038"
+        },
+        {
+          "query_id": "369",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "7dbe492c4b89413fdf2c5fffa2bd58bc9331f42e16a98f3af830d7c9c15bd602"
+        },
+        {
+          "query_id": "1258",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "224a6055c01b9aef3fb6c2fa4df29055abe05d1d5901059fb72a9c2b2642a348"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1330
+        ],
+        [
+          1331,
+          2441
+        ],
+        [
+          2442,
+          3531
+        ],
+        [
+          3532,
+          4627
+        ]
+      ],
+      "record_ids": [
+        "22544171",
+        "11659421",
+        "6826100",
+        "12040627"
+      ],
+      "record_text_sha256": [
+        "2f13a3515f6074fe6ef61d0cecc24aa707801840aa8b126ab1b5fe8d0f47694d",
+        "5b161006a31b008af8a666a5ab98d0011134c4071d330b8c5592026e0382232f",
+        "f6a1b0685bba1e4a1941db45a4fd05a5d891e66f13fbb41537bc0abe7fa8428f",
+        "e343f388caedc98e00aed4442bc347b56ada3fd6d332e9f21b3c08d3c16442c0"
+      ],
+      "record_token_lengths": [
+        254,
+        224,
+        243,
+        232
+      ],
+      "selection_adjacent_similarities": [
+        0.8682044148445129,
+        0.8921511173248291,
+        0.8837723731994629
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_scifact_002",
+      "text_sha256": "be0877e4267b091f868b4b1f780d0dc81816d9060a6a36ce5082f19e02b3885e"
+    },
+    {
+      "adjacent_similarities": [
+        0.8821518421173096,
+        0.8568408489227295
+      ],
+      "bge_adjacent_similarities": [
+        0.8151824474334717,
+        0.7515175342559814
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 461,
+        "original_words": 461,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "197",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "c69aa2f7867deaeaefb9f9efbe5723b5deb250081c2130f5da18d9238d394343"
+        },
+        {
+          "query_id": "1153",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "fa860eebb32c35016f4aa7ff3a7afcfa3ae401b085ca2c8390e329262e74695a"
+        },
+        {
+          "query_id": "934",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "c7fd09bec6b1886eb8a3590483d3c5c6b52e33bceb77b357761a5772b82fa444"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1111
+        ],
+        [
+          1112,
+          2185
+        ],
+        [
+          2186,
+          3275
+        ]
+      ],
+      "record_ids": [
+        "2177022",
+        "7370282",
+        "8563659"
+      ],
+      "record_text_sha256": [
+        "60364dcf4ca3facace97785cd37ed42dd61b17e582e2f10c5a7c771d5178ba3d",
+        "fde03432bb6b049e8396fcbfba33b476052341a407ea7a300d379b6d34dac782",
+        "c2e01d9d33906d513c03c0f52be9b716d5e2751231394ce04ce035abcc8c89ef"
+      ],
+      "record_token_lengths": [
+        235,
+        250,
+        246
+      ],
+      "selection_adjacent_similarities": [
+        0.8821518421173096,
+        0.8568408489227295
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_scifact_003",
+      "text_sha256": "b4326e9031af13535b09fd15a2437171a2b84b6901c7b9da963ecbcb63a57f20"
+    },
+    {
+      "adjacent_similarities": [
+        0.8505158424377441,
+        0.8559526205062866,
+        0.8415114283561707,
+        0.9091320633888245
+      ],
+      "bge_adjacent_similarities": [
+        0.7946561574935913,
+        0.7618917226791382,
+        0.6648101210594177,
+        0.8827839493751526
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 728,
+        "original_words": 728,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "694",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "1e8890988043b3147fc676cf5c50811868574a4e5502062ced0b27f4e13ea70c"
+        },
+        {
+          "query_id": "43",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "3d9b8ccbade91c14574071db4f1497ab0ec59b655ba72c58d011d94d46e029a3"
+        },
+        {
+          "query_id": "1224",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "979c787190870201956b38489954fe28266ba7f0889fcdc612b6ad7d450e8f83"
+        },
+        {
+          "query_id": "88",
+          "relevant_indices": [
+            3,
+            4
+          ],
+          "text_sha256": "97fbb2a864740a35cc3fbf511eee513f6dabb3689812eb4ba09db2317e4d7c46"
+        },
+        {
+          "query_id": "90",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "772abaa1ea7195acbc36ccef3c704ee3d5df39bbb80f236f919570d0eb72b020"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1140
+        ],
+        [
+          1141,
+          2143
+        ],
+        [
+          2144,
+          2981
+        ],
+        [
+          2982,
+          4137
+        ],
+        [
+          4138,
+          5267
+        ]
+      ],
+      "record_ids": [
+        "1071991",
+        "7224723",
+        "21932050",
+        "7521113",
+        "22406695"
+      ],
+      "record_text_sha256": [
+        "109c3235211f3aa3b25736d9006c01142177c5291178dd570e5efd19f084a8f8",
+        "396dd23edd3a1a1317ee7ed7f964d7911232fd919a31f4c6220084075d3d9607",
+        "699bf7c85b85486889a77f808ff5549f25af4ae8b963b471160de4c4dff23332",
+        "959f7963f5a0a1dd00048dcc06f4873c5f62afaeb048e163d614f020d7a6de81",
+        "a796dc274c770bd60085ce67502fc462639b7fa76ec98061586f678bcc746bd9"
+      ],
+      "record_token_lengths": [
+        224,
+        194,
+        167,
+        223,
+        209
+      ],
+      "selection_adjacent_similarities": [
+        0.8505158424377441,
+        0.8559526205062866,
+        0.8415114283561707,
+        0.9091320633888245
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_scifact_004",
+      "text_sha256": "482d773b308aea3c02306a94efbac552f43f67349e1b8ce586148795c9905988"
+    },
+    {
+      "adjacent_similarities": [
+        0.8472293019294739,
+        0.9729256629943848,
+        0.8698530793190002,
+        0.8611913919448853
+      ],
+      "bge_adjacent_similarities": [
+        0.7324025630950928,
+        0.9535272717475891,
+        0.825446367263794,
+        0.718761682510376
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 893,
+        "original_words": 893,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-1270",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "text_sha256": "d22fdad88d35b630b33716b8f8818d8ca2fa5c40e0b071559662acda14f5d87b"
+        },
+        {
+          "query_id": "PLAIN-2524",
+          "relevant_indices": [
+            1,
+            2,
+            4
+          ],
+          "text_sha256": "6364768472428a978fb9617ebe001cc4d0721fa653e8234d26583f5051525fc9"
+        },
+        {
+          "query_id": "PLAIN-2027",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "text_sha256": "da39c8d0a8c1bddb2ec151bd1c893649043bc24529d3c01007c88634ba3bdbee"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1102
+        ],
+        [
+          1103,
+          2421
+        ],
+        [
+          2422,
+          3858
+        ],
+        [
+          3859,
+          5130
+        ],
+        [
+          5131,
+          6332
+        ]
+      ],
+      "record_ids": [
+        "MED-1746",
+        "MED-1730",
+        "MED-1728",
+        "MED-1741",
+        "MED-1733"
+      ],
+      "record_text_sha256": [
+        "44e7190229d7f09d59a5d3c6ee0ac4663cddc4d06609442a4d2603bf12fd5976",
+        "ad8fcd01515e62044ccdc90be06d53ec51ef61eeeeaf818cb623f16e9eac2728",
+        "cc5a8f551992c9235ca67758f330ec81e9630aa54f5be5ccb20e16ff527efd42",
+        "b16a52b5e26f62fb5fb11f4d52ad59bf82c581e963914acbf858ca56af3d2f05",
+        "45c6bdd42ac77b51b75ac64fe86830df02d241e814487fce5a12677a3a18f31f"
+      ],
+      "record_token_lengths": [
+        220,
+        237,
+        246,
+        254,
+        251
+      ],
+      "selection_adjacent_similarities": [
+        0.8472293019294739,
+        0.9729256629943848,
+        0.8698530793190002,
+        0.8611913919448853
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_nfcorpus_000",
+      "text_sha256": "182cfc3345216a45e65962998dd523e4d4f403037e3f6b51f2c1b4f3ad6520c6"
+    },
+    {
+      "adjacent_similarities": [
+        0.8539912700653076,
+        0.8936352729797363,
+        0.8658192157745361,
+        0.8957297801971436
+      ],
+      "bge_adjacent_similarities": [
+        0.7531992793083191,
+        0.8193318843841553,
+        0.7675313353538513,
+        0.8045082092285156
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 678,
+        "original_words": 678,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-3039",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "96933d6f133166422e05f613a3f62aa058c717885cf98a7505fa37a7066f318e"
+        },
+        {
+          "query_id": "PLAIN-1498",
+          "relevant_indices": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "text_sha256": "ded30b19178a95dd8b99e12fa220f25ecc6feabaa7332257edace84a881b8932"
+        },
+        {
+          "query_id": "PLAIN-2359",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "77eb45980a407e6bbaf1886a41e3a0a9a80219887ec032ebf1a1936df6de43b1"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1173
+        ],
+        [
+          1174,
+          1954
+        ],
+        [
+          1955,
+          2679
+        ],
+        [
+          2680,
+          3906
+        ],
+        [
+          3907,
+          4827
+        ]
+      ],
+      "record_ids": [
+        "MED-4508",
+        "MED-3157",
+        "MED-3164",
+        "MED-3451",
+        "MED-3165"
+      ],
+      "record_text_sha256": [
+        "5d0966459ec246f3ed76af811b06a678b4c87e4a97fe038c3804aeb770f8a33d",
+        "04d229109a23a5e9a831ec91e5481d81f4e1dfeb78f4fe6ada5a7fba4a699928",
+        "97992b07213b08902fe5a907b6c38325f87da52fcbb2d2f2c3b337d2c805a289",
+        "3cfdb5c0f96a9f2fe446ce596c05300f24faa36c96a9bd80382522a9c2e3b917",
+        "6d66b2d72b073c869d1700c46d453d9026d2ee54652392e2da1818463dbb5bf4"
+      ],
+      "record_token_lengths": [
+        214,
+        149,
+        122,
+        205,
+        148
+      ],
+      "selection_adjacent_similarities": [
+        0.8539912700653076,
+        0.8936352729797363,
+        0.8658192157745361,
+        0.8957297801971436
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_nfcorpus_001",
+      "text_sha256": "fe78387088d1b36b5feab0dcef9983eaa2d19bb66bc0c469a54be200493df3fd"
+    },
+    {
+      "adjacent_similarities": [
+        0.8532284498214722,
+        0.8204463720321655,
+        0.8574602007865906,
+        0.8619638085365295,
+        0.8402231931686401
+      ],
+      "bge_adjacent_similarities": [
+        0.7785626649856567,
+        0.6971922516822815,
+        0.7426159977912903,
+        0.8114162683486938,
+        0.7423462867736816
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 841,
+        "original_words": 841,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-3467",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "0ec3d23ed40d3110ead01b7f4e69e0fe3322576791a9d0d2b1989299469b8330"
+        },
+        {
+          "query_id": "PLAIN-526",
+          "relevant_indices": [
+            2,
+            3
+          ],
+          "text_sha256": "beb1227c61bc96f9e2be87919b311595980f0fc8349459540489e9ca7e1a87a6"
+        },
+        {
+          "query_id": "PLAIN-3208",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "b16c57248b9fa1b637adae179df87c79ca2f83d88751b5e7aa38e22ec99693aa"
+        },
+        {
+          "query_id": "PLAIN-3307",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "321a5c3fabf97538f75ab85110f1f967803febac251a487622d529ec195e880f"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          848
+        ],
+        [
+          849,
+          1537
+        ],
+        [
+          1538,
+          2401
+        ],
+        [
+          2402,
+          3455
+        ],
+        [
+          3456,
+          4687
+        ],
+        [
+          4688,
+          5705
+        ]
+      ],
+      "record_ids": [
+        "MED-5316",
+        "MED-5311",
+        "MED-3487",
+        "MED-3490",
+        "MED-4366",
+        "MED-4234"
+      ],
+      "record_text_sha256": [
+        "0ef7b791b4645d8344a9a822b14d4f3d3c8fc6cb3acf4ee35f7545c97de36604",
+        "339aa485e37f7e8a36cc9fb42914b9cba6e629018eef49674ded6e39aadb5a72",
+        "15f6f12a32cc3370031fdc73241072151c2f430199a5bb7e1a0f7a5b2bff0aaa",
+        "c4def33e8311d020acb4c9a7d1bd220b0dee6c163c18e556ebd20261c62072e6",
+        "9af5b750dfcbbd4ced08554b2942217b437e263fea249e64327eb4af59a23984",
+        "416f9fac61bad364ef0bb9a96771f8705910f5e014da91bf4daef19cdb64ccdb"
+      ],
+      "record_token_lengths": [
+        185,
+        143,
+        153,
+        177,
+        235,
+        186
+      ],
+      "selection_adjacent_similarities": [
+        0.8532284498214722,
+        0.8204463720321655,
+        0.8574602007865906,
+        0.8619638085365295,
+        0.8402231931686401
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_nfcorpus_002",
+      "text_sha256": "272a5b47776c491578b5ebd394bb5cb2e8a909d6c5b3a135b0ff9bb1a6471cd8"
+    },
+    {
+      "adjacent_similarities": [
+        0.8421880006790161,
+        0.9191645383834839,
+        0.8471500873565674,
+        0.8505328893661499
+      ],
+      "bge_adjacent_similarities": [
+        0.7063594460487366,
+        0.8751531839370728,
+        0.7162529230117798,
+        0.7232024073600769
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 472,
+        "original_words": 472,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-376",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "877f2e70bcd2ca6d791a1a829fec6592a6b955b123c6f11a2993cbc6388bd927"
+        },
+        {
+          "query_id": "PLAIN-2335",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "c5303258dce0f328b93e1b753c1f0a30ec370d20247671d2d01e32d31b3880b0"
+        },
+        {
+          "query_id": "PLAIN-3295",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "c184edff50291c9a46abe7318755a2a122ec178359e0c5f8ee98f16539bd6d3a"
+        },
+        {
+          "query_id": "PLAIN-1035",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "35be0fa611e43c36a6a8450b630e7c4704242638f4bc01682b51b05127962c47"
+        },
+        {
+          "query_id": "PLAIN-3256",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "155954c9dd1d262377842a7566fca55ec3f36c92d6b46329c68aeb89cd0fab57"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          574
+        ],
+        [
+          575,
+          1466
+        ],
+        [
+          1467,
+          2022
+        ],
+        [
+          2023,
+          2624
+        ],
+        [
+          2625,
+          3260
+        ]
+      ],
+      "record_ids": [
+        "MED-864",
+        "MED-4873",
+        "MED-4930",
+        "MED-4373",
+        "MED-3985"
+      ],
+      "record_text_sha256": [
+        "d664b5e5a0d9c6065eac81757a234decb261e6b9ef688dbded470cdd58b0f934",
+        "62168517789758511156321d169447ee31cc7e42e326595b265854b101da20c6",
+        "1e5c6ae72f86bccd3d55a6755e3225bea62608aa76001dc1b2381bca1757729e",
+        "7da39042264d7108ee8b3700155ce93ddf11d24ad8eb175ef8ae59cd1a09cdfa",
+        "8237827113b02c8c51e96d9bc7051fb1d13ab336be25439bcea24f1aa01bb2a3"
+      ],
+      "record_token_lengths": [
+        127,
+        174,
+        104,
+        109,
+        112
+      ],
+      "selection_adjacent_similarities": [
+        0.8421880006790161,
+        0.9191645383834839,
+        0.8471500873565674,
+        0.8505328893661499
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_nfcorpus_003",
+      "text_sha256": "978ee2d69f80f592f5b222fa3c04371fbbe1d5f28f49d23e7485f76cd7fb1baf"
+    },
+    {
+      "adjacent_similarities": [
+        0.8714581727981567,
+        0.890476644039154,
+        0.8878271579742432
+      ],
+      "bge_adjacent_similarities": [
+        0.8063575029373169,
+        0.8699055910110474,
+        0.8924087285995483
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 598,
+        "original_words": 598,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-2337",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "282959ab33d729b873d1033b6d4c6092edeff246bf21c32699e98a4bd541f17e"
+        },
+        {
+          "query_id": "PLAIN-2821",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "511e5c720f9576fdb363cf5e202001138a99bc2edefa9c4536a836bb934b5dc6"
+        },
+        {
+          "query_id": "PLAIN-2806",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "1a591053aa6d1da0a239d9417bef9646ec0d96a7df6e9f00ca895b83a6605c20"
+        },
+        {
+          "query_id": "PLAIN-2773",
+          "relevant_indices": [
+            1,
+            3
+          ],
+          "text_sha256": "b1f11115611be9fce0a6a68cdee1d9d8b2b7605f49a019d318f9795bfe50e1b2"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          822
+        ],
+        [
+          823,
+          2031
+        ],
+        [
+          2032,
+          3144
+        ],
+        [
+          3145,
+          4079
+        ]
+      ],
+      "record_ids": [
+        "MED-3140",
+        "MED-4643",
+        "MED-4069",
+        "MED-3862"
+      ],
+      "record_text_sha256": [
+        "e8419cf163ef11f08da8365cb102cdef827f58b32e4dd82a2617e8784569ec1b",
+        "3b594e9b3f73b870d11b2e3042adfce15bab90303f43cf37b358d583480b914e",
+        "ccfad2ce9d853a87de6e17bdf0c5f26c443486005de550c45b9828e88b3aa5fd",
+        "fd28f9ced200f9c79f6a684120c2fb73f940d08305d9a31049233f59f0776c48"
+      ],
+      "record_token_lengths": [
+        214,
+        232,
+        221,
+        195
+      ],
+      "selection_adjacent_similarities": [
+        0.8714581727981567,
+        0.890476644039154,
+        0.8878271579742432
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_nfcorpus_004",
+      "text_sha256": "448b04568ed76070b846de0b78b987c563778b5677ace889896c6bb9b2a4f2df"
+    },
+    {
+      "adjacent_similarities": [
+        0.8888174295425415,
+        0.8884772062301636,
+        0.8854968547821045,
+        0.9007037878036499,
+        0.8924371004104614
+      ],
+      "bge_adjacent_similarities": [
+        0.7939831614494324,
+        0.7807581424713135,
+        0.7359963655471802,
+        0.7862712144851685,
+        0.8365671038627625
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 875,
+        "original_words": 875,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "5069",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "b065f492ec52f1b213fe2ab4242c740e81568f87fb967c2fc6430580978d2216"
+        },
+        {
+          "query_id": "10733",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "96af6746f2fd1016435eb1c36334dd29e81541ca15ea06a396da7de09934080e"
+        },
+        {
+          "query_id": "8693",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "a578aba484395cd4ef8cce9e822777c692d0ff92635b6135c9f86960d2c60475"
+        },
+        {
+          "query_id": "9639",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "ca60f4bef189804279d222f91158de7370e02936a032ef00b5cbb5b2d6883ca1"
+        },
+        {
+          "query_id": "2170",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "b4832dd85eaf8a0b09aab4d94e8ef6a0f33f04beae4f03a0ead4f73e3feba78c"
+        },
+        {
+          "query_id": "4528",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "62963422e6980598a938c28c1fc060a40cd38399982fd846707d1d7a74139f87"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          949
+        ],
+        [
+          950,
+          1663
+        ],
+        [
+          1664,
+          2283
+        ],
+        [
+          2284,
+          3449
+        ],
+        [
+          3450,
+          4429
+        ],
+        [
+          4430,
+          4971
+        ]
+      ],
+      "record_ids": [
+        "489480",
+        "234979",
+        "136862",
+        "268553",
+        "513991",
+        "332846"
+      ],
+      "record_text_sha256": [
+        "18665f0f1941ebbefd6c58fe168d7f0646d8bb3085641b91c49249bb360bb70f",
+        "741f4cae6b83dc2b9ad727f01664e7d8ee9561177de01e77b5227d524253040b",
+        "d1d2e0571ac90adc42edaead61a6ffa2d19966691cca13e4d6f62637721e634e",
+        "7f1437c4359862f920a60268577d8d2143cfb0e923fe4dddc4b13e0f5d04e10a",
+        "37eeeb0110f369bed3b18850fb788ad2e59364ddc220ded37dc14325c4b9be96",
+        "b19bf1d7d1e5973384a76ccc0a34c4e07d1ee492d4ca5f4f94fd192a2c1075e3"
+      ],
+      "record_token_lengths": [
+        190,
+        141,
+        134,
+        238,
+        207,
+        120
+      ],
+      "selection_adjacent_similarities": [
+        0.8888174295425415,
+        0.8884772062301636,
+        0.8854968547821045,
+        0.9007037878036499,
+        0.8924371004104614
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_fiqa_000",
+      "text_sha256": "b2f46a340a5f56666268f82bde1bd64d7e66ac330c0db1e7e44eb85ad2bc162d"
+    },
+    {
+      "adjacent_similarities": [
+        0.8874082565307617,
+        0.8877045512199402
+      ],
+      "bge_adjacent_similarities": [
+        0.8327471613883972,
+        0.8251686096191406
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 227,
+        "original_words": 227,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "5432",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "31e09cfe7cccde6fffa9598139fe6d0d07e7b9fa76305086f471a20e8a794183"
+        },
+        {
+          "query_id": "10009",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "9b6436041fd2ebacfe86b6b6cafe43989e1526fa41986452210421332837bf6c"
+        },
+        {
+          "query_id": "2488",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "36ce73d2bfd33f4861f78ebab16bfcea668f80685ca708c2f97ca7ca6b43ddc1"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          557
+        ],
+        [
+          558,
+          929
+        ],
+        [
+          930,
+          1244
+        ]
+      ],
+      "record_ids": [
+        "451421",
+        "141876",
+        "392970"
+      ],
+      "record_text_sha256": [
+        "ec3259988d81471244ab5771a416e1ab7008f98aa3b6f5c5b953c53377bfb16c",
+        "bb59b4a6d03ff5410ab7f379105a2ad5cca2fa15e4657f27cbf04844defa6ce6",
+        "8624692775715d288959b956fe53fce42e7892df42bb709d7619b699ba7b63fd"
+      ],
+      "record_token_lengths": [
+        147,
+        106,
+        71
+      ],
+      "selection_adjacent_similarities": [
+        0.8874082565307617,
+        0.8877045512199402
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_fiqa_001",
+      "text_sha256": "5b1f2efebde4ddf45fa053ef4fb415e4f81642a36c57916feed9df28089a65a7"
+    },
+    {
+      "adjacent_similarities": [
+        0.8488385677337646,
+        0.8609736561775208
+      ],
+      "bge_adjacent_similarities": [
+        0.6821248531341553,
+        0.7485660314559937
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 415,
+        "original_words": 415,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "5034",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "e0a9b3a8c60da78bdeb379e66c97d1311b1e9ddbc2820cf471b3a77e1aaf7655"
+        },
+        {
+          "query_id": "3734",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "4ca76aea37a4dfcc43b60046d73aa8967db3776e0075275152e771c5e9fa5d9d"
+        },
+        {
+          "query_id": "3572",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "e79ed16835fd6d222d98f4a6c83b4c57146b557c2941079745bd0450cd706494"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          754
+        ],
+        [
+          755,
+          1446
+        ],
+        [
+          1447,
+          2231
+        ]
+      ],
+      "record_ids": [
+        "291793",
+        "51583",
+        "46433"
+      ],
+      "record_text_sha256": [
+        "33a8a36d6394ed3290eee5d4fd7b16146a89454d4b1a0e071c8992cdf94b8c94",
+        "1fb22dc0284797b9b8c616ee240bc19e498853c609f2b4200ac69e46c2bf4dd9",
+        "6ca6fb57b800e50124f6d7b12ea46792b6f629e9681c3e01d0a24e6422149ff2"
+      ],
+      "record_token_lengths": [
+        161,
+        150,
+        176
+      ],
+      "selection_adjacent_similarities": [
+        0.8488385677337646,
+        0.8609736561775208
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_fiqa_002",
+      "text_sha256": "7f0221dbd98374a4a985e8bf1562ceca1dcf9842e99f8f0e409fbd13a693b714"
+    },
+    {
+      "adjacent_similarities": [
+        0.9136056900024414,
+        0.9186466932296753
+      ],
+      "bge_adjacent_similarities": [
+        0.8427214026451111,
+        0.8065319657325745
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 459,
+        "original_words": 459,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "5923",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "d3a3c738af337bb500de44f2c52b99a5c845293a651b49892429521d430c3902"
+        },
+        {
+          "query_id": "9933",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "b2fe61429e647096032c1d1377cf8474647ae0520029517cdd8809e518f7fbb8"
+        },
+        {
+          "query_id": "9717",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "1db756f3e4fd5eb6fe17b9e3f8bd936580736d019552d137fecd9f7102dc3526"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          925
+        ],
+        [
+          926,
+          2031
+        ],
+        [
+          2032,
+          2527
+        ]
+      ],
+      "record_ids": [
+        "396097",
+        "419160",
+        "1219"
+      ],
+      "record_text_sha256": [
+        "89e01503714dd68888c3cba634f5756f844fbdc0108718fe43f7d91b03aadd93",
+        "8bc498cb9f096b02f3f76e0911303cf64ff66beb1a61e2f99171a45aeaa4d5b1",
+        "c24702a25d9b5fe51db697193ac17f1119f602098a827e7a8204d418b487e934"
+      ],
+      "record_token_lengths": [
+        206,
+        246,
+        103
+      ],
+      "selection_adjacent_similarities": [
+        0.9136056900024414,
+        0.9186466932296753
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_fiqa_003",
+      "text_sha256": "b21e0e0eee3e33df913079abec9a851debd24f4911861f78dfe3ad2a14d2bf9f"
+    },
+    {
+      "adjacent_similarities": [
+        0.8641843199729919,
+        0.8841607570648193,
+        0.874945878982544,
+        0.8638902902603149
+      ],
+      "bge_adjacent_similarities": [
+        0.7832117080688477,
+        0.8009512424468994,
+        0.8414185047149658,
+        0.793433427810669
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": null,
+        "observations": null,
+        "ocr_words": 590,
+        "original_words": 590,
+        "pages": null,
+        "uncontained_observations": null
+      },
+      "queries": [
+        {
+          "query_id": "2248",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "a7df52ff87462d1c1b1030199440f60f25ab57f3b27a3cd2d7bac38ebf76ffa0"
+        },
+        {
+          "query_id": "11092",
+          "relevant_indices": [
+            1,
+            2,
+            3
+          ],
+          "text_sha256": "ed7c8ade73600683f474898e7c43cb99be6bf35b4897a3f10ffa1e8ef143df93"
+        },
+        {
+          "query_id": "975",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "6f549fc85a0be35a5fcbf2478a60aeeaf10fda864f390c1b7a5e0e179fdc8d93"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          379
+        ],
+        [
+          380,
+          1273
+        ],
+        [
+          1274,
+          2069
+        ],
+        [
+          2070,
+          2765
+        ],
+        [
+          2766,
+          3347
+        ]
+      ],
+      "record_ids": [
+        "116082",
+        "83638",
+        "374410",
+        "478724",
+        "533613"
+      ],
+      "record_text_sha256": [
+        "925aa7add8a7e9a77a72ce5d25eaa73ce2dddef696d20adf589981c07a75e32b",
+        "3590811bf51239d89d6a59b6c80007dcd01587fc7733c5df5208d037d745e495",
+        "bfd1b25fb4007363355302e69e7b0c6322a285f2c2b7c3c9f530467eec827be6",
+        "22fce431258531c237310a97ea58b25ece85034580e1743c001e2bb853a6a04c",
+        "8dc04929acc1db2a820d561f0b90aa52302d7d3a31894a4bca6dc29348d18c4a"
+      ],
+      "record_token_lengths": [
+        85,
+        193,
+        153,
+        148,
+        120
+      ],
+      "selection_adjacent_similarities": [
+        0.8641843199729919,
+        0.8841607570648193,
+        0.874945878982544,
+        0.8638902902603149
+      ],
+      "selection_model": "intfloat/e5-base-v2",
+      "stream_id": "calibration_fiqa_004",
+      "text_sha256": "57cc7b77d9f873825ec74d3bf2b7b53fdf5cf7ed7b93c59a12daaec7b2a3f5d8"
+    }
+  ]
+}

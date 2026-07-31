@@ -21,7 +21,7 @@ from experiments.run_open_record_benchmark import (
     load_domain_records,
     serialize_stream,
 )
-from experiments.run_qasper_retrieval import (
+from experiments.model_utils import (
     BGE_MODEL,
     BGE_REVISION,
     CHUNKER_MODEL,

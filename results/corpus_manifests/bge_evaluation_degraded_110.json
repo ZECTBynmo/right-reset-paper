@@ -1,0 +1,5327 @@
+{
+  "condition": "degraded_110dpi",
+  "flattening": "OCR observations assigned to hidden source boxes for gold alignment, ordered top-to-bottom, then joined with one ASCII space; geometry and line/page breaks are withheld from chunkers.",
+  "format": "right_reset.text_free_corpus_manifest.v1",
+  "public_release_redacted": true,
+  "render": {
+    "dpi": 110,
+    "font": "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+    "font_size": 9.5,
+    "format": "jpeg",
+    "layout": "one column; records never split across pages",
+    "leading": 11.5,
+    "quality": 45,
+    "record_gap": 13.0
+  },
+  "source_file_sha256": "eed1a0f4f15e225501460844fa84e66fc363e2966afa15bd6dd7191c7c71cd0e",
+  "source_sha256": "74b9e784e4140ad72d28a86b44052ab738f30548dd9f34cf6c97c156a5520d09",
+  "source_streams": "results/open_record_benchmark_v2/streams.json",
+  "streams": [
+    {
+      "adjacent_similarities": [
+        0.6884562969207764,
+        0.7600973844528198,
+        0.7508202791213989,
+        0.7513895630836487,
+        0.8021381497383118
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9662863070539419,
+        "mean_confidence": 1.0,
+        "observations": 47,
+        "ocr_words": 803,
+        "original_words": 857,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "410",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "d902e5aa71c5dd4a845b40b39df19b8c9d440ca1995adb45706e113126f4cb0d"
+        },
+        {
+          "query_id": "1320",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "26364e91058f8205a7ed4c942a859a6f577896a3bd97a8719dc6be631d8ae4fa"
+        },
+        {
+          "query_id": "587",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "ffaecdee9468d9df686c108eba030ea3205a319555d8ba95440a83d950f9cfb2"
+        },
+        {
+          "query_id": "784",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "6f316db475364b66c163d36f36f3aecd0b65c677618c7a178653b4f00acd95b0"
+        },
+        {
+          "query_id": "985",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "1aa6930b3ca526b543d299c1559982fa8233af82d6ca4174540212b3d8ca578d"
+        },
+        {
+          "query_id": "880",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "739fa8f6e5c423f0de020ac9818f1352136b8689a558093e3a5a5463312f30c5"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          682
+        ],
+        [
+          683,
+          1377
+        ],
+        [
+          1378,
+          2363
+        ],
+        [
+          2364,
+          3428
+        ],
+        [
+          3429,
+          4554
+        ],
+        [
+          4555,
+          5596
+        ]
+      ],
+      "record_ids": [
+        "14924526",
+        "16284655",
+        "16999023",
+        "2356950",
+        "6828370",
+        "8426046"
+      ],
+      "record_text_sha256": [
+        "38b9ed8d1a620e999c091f9c0e6a0ea968eb44967ce79c981f172bbed128f074",
+        "fd5a04099c98cf9c36433b11f75e263fb8b528801ac6c120b6e712c41b83612d",
+        "4df1813becd7fcf8acc07871f24cf84bae2dd8e25d78242a4eab1fb64ac7fe16",
+        "b4570b7fe26d19dc99d94afb66ab6e50e353fedb402c4855822e984c0567aa0c",
+        "5f0be430f6532f93223da93945a97cc81bd6d4308372a1814fb26593f506c72a",
+        "6cfa2c24e6f935d077eb4aa57404e18f278233ab1203b2040c879d1414b4d07d"
+      ],
+      "record_token_lengths": [
+        134,
+        230,
+        209,
+        253,
+        236,
+        202
+      ],
+      "stream_id": "evaluation_scifact_000",
+      "text_sha256": "da823f7337b2063a7f451d8c6475b18b07400ebf038da32d1036d14501659d81"
+    },
+    {
+      "adjacent_similarities": [
+        0.6912806034088135,
+        0.8665728569030762
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9957140408023316,
+        "mean_confidence": 0.98,
+        "observations": 25,
+        "ocr_words": 409,
+        "original_words": 409,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "350",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "8a95bd545af0f4b9055dfe53a764e3803a886d723ff0fc51bdf5c5cf5e553173"
+        },
+        {
+          "query_id": "1274",
+          "relevant_indices": [
+            1,
+            2
+          ],
+          "text_sha256": "4d994cbd9dcabb9301821a78067a44d12c3a47621ef23b0fef53979fd956f234"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          780
+        ],
+        [
+          781,
+          1833
+        ],
+        [
+          1834,
+          2914
+        ]
+      ],
+      "record_ids": [
+        "16927286",
+        "27731651",
+        "12428814"
+      ],
+      "record_text_sha256": [
+        "48bd2d1a55fe1cbf102ebb37f2587a87c8564add5973cd5902a0029fbaf2e359",
+        "211ee3509c71c926245c573e9a38cde84f4d060f856bcdb0b2f21960f32f86a1",
+        "acdce184ca03d5af1c561124f02d146b834c7d0ac1c92b23d654ef5a8ca8aeb5"
+      ],
+      "record_token_lengths": [
+        187,
+        214,
+        213
+      ],
+      "stream_id": "evaluation_scifact_001",
+      "text_sha256": "d9580e23729cfe0d5cce8401f032d12419793f8ffe07c00da25ac18af4f0a799"
+    },
+    {
+      "adjacent_similarities": [
+        0.8229203224182129,
+        0.8484355211257935
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9979893986474137,
+        "mean_confidence": 1.0,
+        "observations": 22,
+        "ocr_words": 395,
+        "original_words": 396,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "1385",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "8eecfd9038e8ed7d9b94042c309eb07b9cde3b4b1bc9e02c834f53121a115387"
+        },
+        {
+          "query_id": "1132",
+          "relevant_indices": [
+            1,
+            2
+          ],
+          "text_sha256": "1ee7dad8c1e2fd790a3029647b65eb3fe7e53ab5e2fdca7e06ed7aa6fb2045e1"
+        },
+        {
+          "query_id": "551",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "4932063fb439a237b1dadadbea3e42a51f9f6f44c19ab88e772f4fa8a6ebde2c"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          773
+        ],
+        [
+          774,
+          1776
+        ],
+        [
+          1777,
+          2730
+        ]
+      ],
+      "record_ids": [
+        "306006",
+        "9283422",
+        "33499189"
+      ],
+      "record_text_sha256": [
+        "77ed0569c2b91f0fb1a0bc99bedf091f763510bd9375b3624b659bd1c8937910",
+        "fb845f0bfdfa7024cd2c4b57aa530f00b03481ae340018a9d02564e727d60b5b",
+        "c9bbe591d87ca4555d4218ffa3254df7c8c36422824cfdd3bc0b5c666e5b743e"
+      ],
+      "record_token_lengths": [
+        151,
+        224,
+        204
+      ],
+      "stream_id": "evaluation_scifact_002",
+      "text_sha256": "b038c9b065863f5b7162c0ae2ba7a71d73f84d272c902a9a456e7783e43264b5"
+    },
+    {
+      "adjacent_similarities": [
+        0.6717853546142578,
+        0.7670180797576904,
+        0.8009856343269348,
+        0.7185691595077515,
+        0.7598417401313782
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9988810741687979,
+        "mean_confidence": 1.0,
+        "observations": 52,
+        "ocr_words": 843,
+        "original_words": 843,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "452",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "f5ef7ccb155453a66931f7300762c90b6898aea802e6b702e32e2f3c792a7420"
+        },
+        {
+          "query_id": "388",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "d23d1a78a93ff99d25842de5feb65a702b864e0026495ab7d91297db95699ecc"
+        },
+        {
+          "query_id": "575",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "08338b09bb064ff9658dd8df0af066c07e0a9b88af5ad427a3f995758c6aeb97"
+        },
+        {
+          "query_id": "808",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "c358abeeb5204f0226789778478a6fdf875ab01b39c743b67113c93f5ef61c69"
+        },
+        {
+          "query_id": "718",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "63f306e86eb421485cb12d63f8b250c95cb4541fe7ba4df1ac72faf4584675a5"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          612
+        ],
+        [
+          613,
+          1700
+        ],
+        [
+          1701,
+          3004
+        ],
+        [
+          3005,
+          4076
+        ],
+        [
+          4077,
+          5061
+        ],
+        [
+          5062,
+          6255
+        ]
+      ],
+      "record_ids": [
+        "12804937",
+        "464511",
+        "1148122",
+        "10300888",
+        "36606083",
+        "17587795"
+      ],
+      "record_text_sha256": [
+        "c3ec2598a6fd20557ae01f33917c4df767078c17354d5f194be3bc9ca775e5f0",
+        "21c691c28d1c3e2e688d37bac1409341a64275b743c2b99b3111a2491bf03e55",
+        "63ed252e7c2ba5d987ac521c9819b9dd6b01d65c0141f7bcaeb2897c238579a9",
+        "9e082b99a5482bc421853232c49306314296d7f1f1c6f8d6d7489fa3fc52fde4",
+        "6403fb948a12a05e3754d3f181f5ab24b125263a69e7d726b445c20c514d9084",
+        "12e7d35855aa36630b10be1c95461ff24dafd9d736e81df2a4611880dd825c7c"
+      ],
+      "record_token_lengths": [
+        101,
+        191,
+        228,
+        198,
+        168,
+        224
+      ],
+      "stream_id": "evaluation_scifact_003",
+      "text_sha256": "ebcc5677f323c15d2cbb57a89e579e9e5e2921caa147070b994d68c0a8453005"
+    },
+    {
+      "adjacent_similarities": [
+        0.7108489871025085,
+        0.7504199743270874,
+        0.7894243001937866,
+        0.7479555606842041,
+        0.8626499176025391
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9882161722876879,
+        "mean_confidence": 0.9901960784313726,
+        "observations": 51,
+        "ocr_words": 812,
+        "original_words": 826,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "118",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "717d90fed7d3ee67f42b2115fd99152012680636d89be7aac769b12b7f3af23d"
+        },
+        {
+          "query_id": "249",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "c27e99d504bfe060fea34d6f8a67136eeb2fed4e8f7843502061bbd2af2423d9"
+        },
+        {
+          "query_id": "269",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "e5c834e87ac9e8d2c24ed9738e4ae3bae12d8576963103aa067a1c2812f246df"
+        },
+        {
+          "query_id": "1107",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "c2de28c28f8126a857f94514e157ccc2f48a6f9f7a07b4180acf66a7991cafd9"
+        },
+        {
+          "query_id": "727",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "a0178d087d664770f422494114a2465840ea66c04db76f1dc72216c0579b57e1"
+        },
+        {
+          "query_id": "183",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "3e727e9d35a08a64bc7f8a5eeef3a0fc2749876b32263011b2d84b58860fb5e8"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1056
+        ],
+        [
+          1057,
+          2002
+        ],
+        [
+          2003,
+          3060
+        ],
+        [
+          3061,
+          3789
+        ],
+        [
+          3790,
+          4943
+        ],
+        [
+          4944,
+          6087
+        ]
+      ],
+      "record_ids": [
+        "6372244",
+        "1568684",
+        "970012",
+        "20532591",
+        "7521113",
+        "12827098"
+      ],
+      "record_text_sha256": [
+        "7db596bee2c733bf3592a7089f89b5428a606cef93a3a013838a1a219bbdb89a",
+        "2498387de649fd1740b3ef0e49b7b5275e802698c460a9845f5d1ccaedbf59a9",
+        "6d308dbf6c35e65fd5b2d6c3c68784eed0e3a7d7b3347b62001eafb5efb086a0",
+        "cfe607d83be758dd6045ce4de69299641a2852add77d6171b937fce1c2cac4e1",
+        "7ff9aa0e472b2546aa5a408de25ad3235f72519aa2f8d846b50568c221f13cd6",
+        "8fd27dfd095ebbd28a19352d52deb753ac43ca0305c4dbe1c2aaa746901653b0"
+      ],
+      "record_token_lengths": [
+        196,
+        199,
+        255,
+        165,
+        223,
+        227
+      ],
+      "stream_id": "evaluation_scifact_004",
+      "text_sha256": "0f76b67f8fc8c40788c90a7e74206bc6ae6722ce4e5d4eab6b40811cf3ca02e8"
+    },
+    {
+      "adjacent_similarities": [
+        0.7672282457351685,
+        0.7820881009101868,
+        0.7366757392883301,
+        0.7692768573760986
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9954374132116643,
+        "mean_confidence": 0.9642857142857143,
+        "observations": 42,
+        "ocr_words": 714,
+        "original_words": 716,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "1088",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "3fe686fe7956a53d3ddb2effb35141851fa65f5d17ed344d46e5caff346e8f14"
+        },
+        {
+          "query_id": "354",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "9425404954a635ef65d5b0bc2ce4f31ba1cac9d0608a0f7cbfd16f4f1bf57dfa"
+        },
+        {
+          "query_id": "831",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "b20134e55d81ac21f58d4443fcc5d97346846b9b29c6fde0556bc368ae63f615"
+        },
+        {
+          "query_id": "437",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "6ff2eae73634c8e161d63c1b08d03e27c96ed53af24dd39edfd214d6adfbf822"
+        },
+        {
+          "query_id": "70",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "37faf49fd9befbc234ab9c1dd54e9813a5cbc46ec6a47405783546c1ed4cb97f"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          845
+        ],
+        [
+          846,
+          1897
+        ],
+        [
+          1898,
+          2932
+        ],
+        [
+          2933,
+          4025
+        ],
+        [
+          4026,
+          5030
+        ]
+      ],
+      "record_ids": [
+        "37549932",
+        "8774475",
+        "1897324",
+        "18399038",
+        "5956380"
+      ],
+      "record_text_sha256": [
+        "085ec57e868e094676ce9c48576406875252de3b352ecdab0d6d24247279fb8c",
+        "b5a974b401235335ca2018e1d9dda2a1402a7df58d62adb36380c42e4aeaba9f",
+        "a1879decb5943d155796aeb8441d3d1bf97e73af2e50ddd0ccbc0876cc2b6206",
+        "9a028a066357d8b5ebe6fee545925512d2be2ec8886da1c92d2a048dcd3a1734",
+        "c511bdd092887bc8a6e607b1113c1e7fc52e58eae9b1d584c534e9d9c1036f27"
+      ],
+      "record_token_lengths": [
+        160,
+        201,
+        208,
+        247,
+        248
+      ],
+      "stream_id": "evaluation_scifact_005",
+      "text_sha256": "9ef2e98cf2c2a65524bfa6d424ac101aeeba4e674a9e0e149fa3d3563ced58bd"
+    },
+    {
+      "adjacent_similarities": [
+        0.736664891242981,
+        0.7423669695854187,
+        0.7555229663848877,
+        0.7257928848266602
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9248207711683782,
+        "mean_confidence": 1.0,
+        "observations": 40,
+        "ocr_words": 653,
+        "original_words": 763,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "993",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "5984e064eaaef159ffa6a1a5c22b9480f6f705429ce681179494bbe991098e79"
+        },
+        {
+          "query_id": "1337",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "048ffde412f0a6588b56ed0bdab67206800509d5e40c8bc6659637e1c10d484c"
+        },
+        {
+          "query_id": "1163",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "476e93ae2f976bc9442c82d796e1c26a38df2ac27de85bc958922234557b09ff"
+        },
+        {
+          "query_id": "1262",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "a966720c1e72c85f4125421c94b3acd475cd63f9384423e9d6c8d8f83c877912"
+        },
+        {
+          "query_id": "508",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "e0baa69ee1fc7cd702f01853bf51ba7b57ca16e6290d91d5b6c620e53c01ef56"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1184
+        ],
+        [
+          1185,
+          2360
+        ],
+        [
+          2361,
+          3127
+        ],
+        [
+          3128,
+          3717
+        ],
+        [
+          3718,
+          4777
+        ]
+      ],
+      "record_ids": [
+        "16472469",
+        "20231138",
+        "15305881",
+        "44172171",
+        "13980338"
+      ],
+      "record_text_sha256": [
+        "65e2819d28d5338d5e2c09b737b755e3ce7e4d1843ee4e35dfb3f6bd3db38762",
+        "41f87fe721fc89a7e7a5c95304839efb4860931d0e80eb880634b47bff2337aa",
+        "2823a7b35ca72b8ac8846038fcb4baf403eaec674b8fb892bb97be8715d804d5",
+        "7aad8f15e822c0062e854eb0f21b461af307b7d44a28668248f958e1e642508b",
+        "7cb015978568e8344e7bb52397f1ff6a490c1bbe996c2f6b258a24fc3732a3fe"
+      ],
+      "record_token_lengths": [
+        244,
+        238,
+        230,
+        195,
+        197
+      ],
+      "stream_id": "evaluation_scifact_006",
+      "text_sha256": "13c75f7a36400b46a9d887d0bcf7308a287146a1c04206382cdec8e24bfb9f22"
+    },
+    {
+      "adjacent_similarities": [
+        0.7106371521949768,
+        0.7148534059524536
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 1.0,
+        "mean_confidence": 1.0,
+        "observations": 23,
+        "ocr_words": 383,
+        "original_words": 383,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "793",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "7e0b51e0b1775e2b69053acece16ff094b207ed894ecd6ab108935e7d50e5d90"
+        },
+        {
+          "query_id": "475",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "6625465278c997081ee501ab45feb03cb8ee33406b7743f44e7e513134ece353"
+        },
+        {
+          "query_id": "982",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "a47e4e20b77a8a6736c8cc81b9ea9df5d61846db2d6fa9e7ad25aabf26e845a8"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          648
+        ],
+        [
+          649,
+          1706
+        ],
+        [
+          1707,
+          2735
+        ]
+      ],
+      "record_ids": [
+        "8551160",
+        "18678095",
+        "2988714"
+      ],
+      "record_text_sha256": [
+        "370a1df32d1d5d671a83fe7b5ff6741cc65232b6a670c16618dac123876f564b",
+        "ee235617750f88ffa7ddfee6f988919026fd07cc161efb98a3c36ebd48ee087c",
+        "bc77d73b1c7d0b4869766c8e51cca8901fe98e0760812d5091eafb859673ac17"
+      ],
+      "record_token_lengths": [
+        117,
+        206,
+        205
+      ],
+      "stream_id": "evaluation_scifact_007",
+      "text_sha256": "16385b4936763745440a8d0ba8176147deca28b9c04e9e698482002cb51028ec"
+    },
+    {
+      "adjacent_similarities": [
+        0.7326604127883911,
+        0.7822802662849426,
+        0.8995174169540405
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9979286536248562,
+        "mean_confidence": 0.9861111111111112,
+        "observations": 36,
+        "ocr_words": 582,
+        "original_words": 582,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "549",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "1aeaf441becd8fe677df59c8fd1f897a4dfc4f7ecb22bff063b3cebfc70128de"
+        },
+        {
+          "query_id": "507",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "ec6e984ab05bf302291585d670ca79d1a9578dfd53505bb347b79e55ffad70f9"
+        },
+        {
+          "query_id": "783",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "7c5e879fbe1e0c88c84e784c17869bd96f0c8541600c8afb92373dfea1fee56d"
+        },
+        {
+          "query_id": "781",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "2e7a0a4dacda017e74dfd205e3bd3e1ef2800e8cff0a37626e897d491f99df16"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1153
+        ],
+        [
+          1154,
+          2162
+        ],
+        [
+          2163,
+          3177
+        ],
+        [
+          3178,
+          4342
+        ]
+      ],
+      "record_ids": [
+        "9433958",
+        "30774694",
+        "40632104",
+        "24338780"
+      ],
+      "record_text_sha256": [
+        "7ace86ef9e28974a929a2124d47d18e7d33db4f01a3edc74c8825790c01c4ca3",
+        "609226ca4955ba8556ab9d1bbcc993caa93bdfc79492c3a0ef35330e30630503",
+        "2d0a25f926feca4084a1e46dce15fa88ff2427e84994b805ff93409ef7d67496",
+        "c7252816d97d905ab0449db205ab60179b0a27ae1dcdd18ba1287179523d6fc0"
+      ],
+      "record_token_lengths": [
+        219,
+        219,
+        238,
+        246
+      ],
+      "stream_id": "evaluation_scifact_008",
+      "text_sha256": "c796e0fc7239dfed158b9ac2128b9ddc15f2c8104a9f7c1a2d11b587aefc2415"
+    },
+    {
+      "adjacent_similarities": [
+        0.679214596748352,
+        0.7575991749763489,
+        0.766289472579956
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9534023668639053,
+        "mean_confidence": 1.0,
+        "observations": 33,
+        "ocr_words": 547,
+        "original_words": 592,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "1352",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "364f086cf42ec71f978781a883f58a818178bddd736cb6fbaaa5b8c06b9a8c0c"
+        },
+        {
+          "query_id": "478",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "7c9547004e251aceae50c46a5e2b766205b1a5f6e2ee63b8cf556636a98e6b97"
+        },
+        {
+          "query_id": "832",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "d69443cb3e8b268e4d9f8f384f07960ed7e4b7a52ce4e2f85839d9ed07736923"
+        },
+        {
+          "query_id": "525",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "8c6cd074d8b6199f047f6672bacf92f7d4417d7a27864d54f294c0dc0d719012"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1025
+        ],
+        [
+          1026,
+          1963
+        ],
+        [
+          1964,
+          2740
+        ],
+        [
+          2741,
+          3867
+        ]
+      ],
+      "record_ids": [
+        "12885341",
+        "14767844",
+        "30303335",
+        "13639330"
+      ],
+      "record_text_sha256": [
+        "e9c3334b39605548e78584162331334f697fb428ac47eddd7d91a3045f8d16e5",
+        "2e43fcccf56a369702843b2878a0311841dc298e749f8711261852aab4ea5e20",
+        "63464dbf7d0e1fcb1552d301281e34ca12c3d7ebf89dd9341ee70676e73fbc38",
+        "898dea5299c8124a048359b9ed8b49d11309c8d6f6cb8a80a19348f0654f0c49"
+      ],
+      "record_token_lengths": [
+        245,
+        174,
+        247,
+        200
+      ],
+      "stream_id": "evaluation_scifact_009",
+      "text_sha256": "64f551f53860d33a591f9c9bf40254cf903e46a707db1741a9da2bd596f5e46f"
+    },
+    {
+      "adjacent_similarities": [
+        0.7082016468048096,
+        0.754460334777832,
+        0.7782344818115234,
+        0.7830689549446106
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.986284289276808,
+        "mean_confidence": 0.975609756097561,
+        "observations": 41,
+        "ocr_words": 651,
+        "original_words": 667,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "800",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "4594d2062b65b316da856c068dfde9ab8f23225f188d4e088afe64f190dc641f"
+        },
+        {
+          "query_id": "385",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "ab255cf79560704cf23d8adfc4c50ad2e03a7b98f9bfd6a71ac9356f3b07d6f8"
+        },
+        {
+          "query_id": "936",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "96a3f344f311ab277c566ee7cf648a7a1daeeec4baede20d737e04d25fabd950"
+        },
+        {
+          "query_id": "324",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "a6039abda28c2d358c1ef28cbd138cd1cba7a27d0f48d70ff3718ebaf1cbffea"
+        },
+        {
+          "query_id": "1389",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "ba472dbf3c478dcead941fa2a4678ac9674ba2b0789af2bba9809a1b4b0288fe"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          824
+        ],
+        [
+          825,
+          1764
+        ],
+        [
+          1765,
+          2784
+        ],
+        [
+          2785,
+          3917
+        ],
+        [
+          3918,
+          4751
+        ]
+      ],
+      "record_ids": [
+        "22543403",
+        "9955779",
+        "5483793",
+        "2014909",
+        "23895668"
+      ],
+      "record_text_sha256": [
+        "1826324756b5c315e410bf52bea5bc2e29df9224be5dfd52bad372a5d0aae817",
+        "d87882b2fe53bccd41927c0735a32af24c99220472de8e106daaeb15529b8358",
+        "c94e2ede409bb9397539b31250841b088fa1ff0ca367fef9b6917f46cb488867",
+        "1c6341bad3753adbd8df7197810ea8fac01ea98e98e430451ec23333e46d8ee4",
+        "890dc4ddbed1900479a90c6bfdb9dc5a74f48e272da93dbe1e1816d5900d3ab4"
+      ],
+      "record_token_lengths": [
+        148,
+        228,
+        222,
+        240,
+        168
+      ],
+      "stream_id": "evaluation_scifact_010",
+      "text_sha256": "1ec5d8f6617918145ef85e01a56a192a36f7387085458d3e1ee0bf5850de3e61"
+    },
+    {
+      "adjacent_similarities": [
+        0.7603910565376282,
+        0.7536909580230713
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.998019801980198,
+        "mean_confidence": 1.0,
+        "observations": 27,
+        "ocr_words": 486,
+        "original_words": 486,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "431",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "2e42cb2dfac47a8d50891164d81142d5aa584845fd551207b5dfd38a03dde43b"
+        },
+        {
+          "query_id": "1014",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "24f8ee1689159dc06c38ebe346f49381a84249d54401e5e148f33df0baf8d9ae"
+        },
+        {
+          "query_id": "148",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "bb97441eb718364034f5a215af616b3fde08ce901d8080a80d09174cc0640b24"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          990
+        ],
+        [
+          991,
+          1943
+        ],
+        [
+          1944,
+          3282
+        ]
+      ],
+      "record_ids": [
+        "28937856",
+        "6277638",
+        "1084345"
+      ],
+      "record_text_sha256": [
+        "bde2da446d2490d6e81226fce98019485f4e4fbec4585c03c68ed0a7c8db0d6c",
+        "a378ceca2fba326ae6c8f7d4907be4270305a5798723c94e2a62725cf0969bee",
+        "db41d1435450ad0b04cfeb134c281a401b2501fcd7f2ef3cb4ad05d560e9a8eb"
+      ],
+      "record_token_lengths": [
+        207,
+        183,
+        240
+      ],
+      "stream_id": "evaluation_scifact_011",
+      "text_sha256": "dbf1897cbbb5bda84305d857ad9f8c4f100b96dca3cedcbdd983a5f75df7c7ef"
+    },
+    {
+      "adjacent_similarities": [
+        0.7497768402099609,
+        0.7630273103713989,
+        0.7641291618347168,
+        0.7865768671035767
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9855603448275863,
+        "mean_confidence": 0.9871794871794872,
+        "observations": 39,
+        "ocr_words": 628,
+        "original_words": 644,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "1344",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "c4487c5e05ec121906648b9f27d1d18f9d788b3e802154343d2cda6e5edef3f3"
+        },
+        {
+          "query_id": "1395",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "3001b50e79142ae936072e47d6674466816269b29704fb5e583a3eb5ad0b1d20"
+        },
+        {
+          "query_id": "1221",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "c31c43ce66d96f7ea5aee254d4d4ef06299beeddf633bcf4ddadbcd0c50ec494"
+        },
+        {
+          "query_id": "132",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "4216d9d958d10391a1a37caf20f35592af8ed6835761ffb280c9cc0505dc5c93"
+        },
+        {
+          "query_id": "907",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "941ae02061293eab3f56e44241c0a0ed4f2778b574265d40fdc3d2f2d185ceb2"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          728
+        ],
+        [
+          729,
+          1647
+        ],
+        [
+          1648,
+          2989
+        ],
+        [
+          2990,
+          4068
+        ],
+        [
+          4069,
+          4577
+        ]
+      ],
+      "record_ids": [
+        "9559146",
+        "17717391",
+        "19736671",
+        "7975937",
+        "6923961"
+      ],
+      "record_text_sha256": [
+        "b9d42f82099c77e9d4d0aafa01f14176c1b11cf99edd4b6c931b0c110fbeba27",
+        "ec06c18a7db607d9dd4cf0d59126c5570889504ea57550dc3c088e3f4c49da2a",
+        "f4f1a263038a362f2a55a97dd641bc0b5423f1c939f6e8d5d76d5ee3f92e7425",
+        "ea8e68c3a5d6b82ec89516c4e0e280b6c493df3e12b6467a0671e04fa03cef33",
+        "d7d8a5b400cdc342769dd69d5a875f5f29ca285c53af7452531b72cd6a686a64"
+      ],
+      "record_token_lengths": [
+        133,
+        239,
+        245,
+        235,
+        103
+      ],
+      "stream_id": "evaluation_scifact_012",
+      "text_sha256": "87fd9d98b165f1c2ae69626969f2c6bb7bd581c926fdb04d643e3f06d28098ba"
+    },
+    {
+      "adjacent_similarities": [
+        0.5540648698806763,
+        0.7107112407684326,
+        0.9453941583633423,
+        0.8747739791870117,
+        0.6935280561447144
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9992150706436421,
+        "mean_confidence": 0.9905660377358491,
+        "observations": 53,
+        "ocr_words": 980,
+        "original_words": 980,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "641",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "e846de4e73864b6522368d2207b7eb28ca53e61460a1ac695a24f517700e629a"
+        },
+        {
+          "query_id": "491",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "ea9e9a46f2689277412eb2163905746b3a8837bcf3d79f7075b5a21f46866c22"
+        },
+        {
+          "query_id": "873",
+          "relevant_indices": [
+            2,
+            3,
+            4
+          ],
+          "text_sha256": "8c6e0029144db00c95dbad301074ea503fb47a026fbf78e78cae4184984a6123"
+        },
+        {
+          "query_id": "1379",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "bdb0e883f83ed5b7ddcaeec12ccc8e32d8c11680f042c7c8f59d6134f3fb9c54"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1342
+        ],
+        [
+          1343,
+          2070
+        ],
+        [
+          2071,
+          3256
+        ],
+        [
+          3257,
+          4507
+        ],
+        [
+          4508,
+          5196
+        ],
+        [
+          5197,
+          6370
+        ]
+      ],
+      "record_ids": [
+        "31554917",
+        "56893404",
+        "29025270",
+        "1180972",
+        "3315558",
+        "27123743"
+      ],
+      "record_text_sha256": [
+        "126a25d4be081922aefee57e14c541b7e86f98feee3f24063d67c869b544cb32",
+        "8ae69926ba51e43966900850a382fda57ecec9b99ebedfb5af5af09aa1e4315f",
+        "7dcc31e63aaafa2e8d262e7547a31c62bef8224e2da9a080042572146d0edaf8",
+        "2cccf5ac7e5006428549053db726692a830ab3cc203a60d3933b69020596ba74",
+        "0e0b09acc3abc0751b95caa7c0027aa42472adca086e061c8fc1d79f3815f6d6",
+        "8afc1f1458ce217660fe7a3bfa48273ae793ed3d1e2ecf686e791ea891a12eab"
+      ],
+      "record_token_lengths": [
+        239,
+        164,
+        250,
+        250,
+        130,
+        242
+      ],
+      "stream_id": "evaluation_scifact_013",
+      "text_sha256": "6447ced9363e5230ce6f65550ac6d0a2dc7dce1c05f1fd0d810f05323878b18c"
+    },
+    {
+      "adjacent_similarities": [
+        0.6891603469848633,
+        0.7870742678642273
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9956989247311828,
+        "mean_confidence": 1.0,
+        "observations": 23,
+        "ocr_words": 395,
+        "original_words": 394,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "1279",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "44570f235b3d2b44278151f3b8e63a180f189bd24b5c9486538d60ae695a418c"
+        },
+        {
+          "query_id": "1029",
+          "relevant_indices": [
+            1,
+            2
+          ],
+          "text_sha256": "93ae53e6501bc2e921e55df8213f0e1f65209176410cab6b4bc9283c01958db4"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1023
+        ],
+        [
+          1024,
+          1875
+        ],
+        [
+          1876,
+          2790
+        ]
+      ],
+      "record_ids": [
+        "11335781",
+        "13923140",
+        "13940200"
+      ],
+      "record_text_sha256": [
+        "06a75aa628a55836aed5870bb77e2868f89e166fb33084a3318826ea7c45bc52",
+        "a3c31234bba653c1e58c17c7f56dfade398b16ab68b434ed0df23446939f3bb5",
+        "427d5825392d55dc93ab0a0c9b994e9fabeecc591e0b143eb759ce6d26f07359"
+      ],
+      "record_token_lengths": [
+        187,
+        174,
+        239
+      ],
+      "stream_id": "evaluation_scifact_014",
+      "text_sha256": "3a24829d1f9248ae84a526f0d772a8c9b0e35244af2e4b958ed29e5f5135106f"
+    },
+    {
+      "adjacent_similarities": [
+        0.6835421323776245,
+        0.6802873611450195
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9294161123429416,
+        "mean_confidence": 0.9761904761904762,
+        "observations": 21,
+        "ocr_words": 359,
+        "original_words": 418,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "540",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "3863f355898194ce4eee76e2e02ac463cd3cc61dc8404b440df6f3cd521f7bfe"
+        },
+        {
+          "query_id": "1272",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "1bee5b4f714c59d82d356071451e93f3486e87d5b5d154be4aa87c5d9ce38727"
+        },
+        {
+          "query_id": "956",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "fe628455754ee25b33f25d611318fe6fa8ff20c9a6250f8c00ca7c77184c10ea"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          685
+        ],
+        [
+          686,
+          1478
+        ],
+        [
+          1479,
+          2517
+        ]
+      ],
+      "record_ids": [
+        "25007443",
+        "17081238",
+        "12956194"
+      ],
+      "record_text_sha256": [
+        "df8b83a2547a8c8364a7e6b0564ff7b61544f2857e196c02e21adb286c0140c6",
+        "47a4b61bf9622a364184870fd441c7b83b3ebe47d71d4c66029ee74fd60aee32",
+        "fbd73e6181d392a7ff33328395678c205f7bc1c2b8b433f8cbe76ca7d6c2cc61"
+      ],
+      "record_token_lengths": [
+        238,
+        151,
+        177
+      ],
+      "stream_id": "evaluation_scifact_015",
+      "text_sha256": "b2907f3e907e39f90ab37631a028f715a7324c286d26e9022b9464a54a705e76"
+    },
+    {
+      "adjacent_similarities": [
+        0.7250528335571289,
+        0.7273752689361572,
+        0.7597182989120483,
+        0.7951443791389465,
+        0.7721002101898193
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9977683724509426,
+        "mean_confidence": 0.9814814814814815,
+        "observations": 54,
+        "ocr_words": 911,
+        "original_words": 909,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "1049",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "0a9422defcde1603f93caad6513d9f3804a6b6e0ab1492630bdaa9b98a52ef69"
+        },
+        {
+          "query_id": "72",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "1d8f3b8c04a2cd17b5506d345d3997da5c5d619627f0f8e1107e1fa1c788c3f0"
+        },
+        {
+          "query_id": "1207",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "84b73e95cdce35470bb6441ff5f15092cea1cbf3dc696a756e5f0d528904b726"
+        },
+        {
+          "query_id": "527",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "6ab4948be5c8d290c5260791af7d5263b4c25ad6c143e3dad43e66846108055d"
+        },
+        {
+          "query_id": "1150",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "6c15db570d4d8ebcb5c6336ef1c2168e71c2efb3410ff92b1b8da8309dc8456b"
+        },
+        {
+          "query_id": "859",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "dae8dc46893fe3cd9e090c9718613d17fc57524d3eb765dd53c64ab84045daa0"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1081
+        ],
+        [
+          1082,
+          2196
+        ],
+        [
+          2197,
+          3297
+        ],
+        [
+          3298,
+          4442
+        ],
+        [
+          4443,
+          5440
+        ],
+        [
+          5441,
+          6498
+        ]
+      ],
+      "record_ids": [
+        "12486491",
+        "6076903",
+        "18909530",
+        "3863543",
+        "11369420",
+        "1982286"
+      ],
+      "record_text_sha256": [
+        "e17b837ca175b56efdfb2b219ee9f935968fbd57336f12e3b2f6d09005215022",
+        "f26d2708753de1e2549491cca2cf67cf3a0083f1c1cc088c11ce63d2ccb4d886",
+        "3c70c7260bf8610f1081b9587e005aa56f9c9d0ff52659a4c7982291ec0dd22c",
+        "fe30e2cecc71b9cfeaf4ea4ee6e46584b4b00558302efe267c46010d0f12ec6e",
+        "cf6adeaa60cc606df593a5d28125897c851f41f119058bb22e8d6e85f5cdb1e6",
+        "ed17e7ee550df7fd9259654c8c549a58a3d2ddf9acfcffc5e8fc53805e8eb7f7"
+      ],
+      "record_token_lengths": [
+        213,
+        230,
+        249,
+        233,
+        213,
+        230
+      ],
+      "stream_id": "evaluation_scifact_016",
+      "text_sha256": "a43db3dd074462dd50bf0257e4525bde88f3740eb4e4d3556e8526a3174672ad"
+    },
+    {
+      "adjacent_similarities": [
+        0.7419059872627258,
+        0.7401159405708313,
+        0.7282212972640991,
+        0.7395535707473755,
+        0.7607380747795105
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9965028851197761,
+        "mean_confidence": 0.9791666666666666,
+        "observations": 48,
+        "ocr_words": 780,
+        "original_words": 772,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "729",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "7b6c1ba808e759842286a6c5298fe415e6c53b96e85d2b9a7d8b9b3e4e5e07cc"
+        },
+        {
+          "query_id": "723",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "c7091bde577e30e9a6ab474f5b4f6c83cbcf8a2b3ffaddf009c4edc759418beb"
+        },
+        {
+          "query_id": "1130",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "8d0b9d31ee487ea7a39a2dfa0e8c24a51db2bddeb943674f0f1d3f75528c71b1"
+        },
+        {
+          "query_id": "1202",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "e421173e98a76a0e954b1f20c7d789384964b26980a4af18b9a6bda043de0c06"
+        },
+        {
+          "query_id": "721",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "dc0b22f7cbc25a2f9cc21f4f8956ec2755a489c89c29a6c27fb72f3fd268e295"
+        },
+        {
+          "query_id": "845",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "f744e0dd6df457fe03fd05829f539703df9b6ab08438a2b8293df0b7848743b1"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          893
+        ],
+        [
+          894,
+          1884
+        ],
+        [
+          1885,
+          2850
+        ],
+        [
+          2851,
+          4082
+        ],
+        [
+          4083,
+          5169
+        ],
+        [
+          5170,
+          5723
+        ]
+      ],
+      "record_ids": [
+        "26851674",
+        "5531479",
+        "17997584",
+        "3475317",
+        "1834762",
+        "17741440"
+      ],
+      "record_text_sha256": [
+        "49e003d22f8a5faf5ef7f49cf55b9f88b1ff6a471d4ea544f8abb4fca338aad6",
+        "12c67e685a5bfa693cd6dfeb6eff6c33143bcc5b3b551979c4db813b9107bd69",
+        "1a5002b2022680071d3c716d5b1cb7f0951671d7fb89856abe1f17cca84638f4",
+        "5d81511430b64e17d202b54eb3307deeb6cef5857c086de20745f1b087a6a831",
+        "0027e6b484d6b62e8cb7ea41a72050b6e0cb984cc72e6ebe85471e398759e905",
+        "b24dfde9d22bd859bed1558a236befcabd3df348ec620b42a5af9cb37ca255ff"
+      ],
+      "record_token_lengths": [
+        249,
+        206,
+        200,
+        225,
+        214,
+        133
+      ],
+      "stream_id": "evaluation_scifact_017",
+      "text_sha256": "ee318b3c1f5ff5f70f00cfe6f42abee6f23ca782190cafc9f979bde443ef589c"
+    },
+    {
+      "adjacent_similarities": [
+        0.6874077320098877,
+        0.6781847476959229,
+        0.6899365186691284,
+        0.7504865527153015,
+        0.6996719837188721
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9752479671164328,
+        "mean_confidence": 0.9891304347826086,
+        "observations": 46,
+        "ocr_words": 773,
+        "original_words": 805,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "554",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "f8373b263039cf4ee5e281c4a4a0939d7a8d0f4232d5fa777caeef9b360c5caa"
+        },
+        {
+          "query_id": "1175",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "ba58f9b4867234765aed2630997a27b03a174a31fb3dd70fc1d61aaac19a7b06"
+        },
+        {
+          "query_id": "913",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "21d5ab23074c4c0b37076733242d82a4733356b2f1bd2bc72c4e5ea4ebde0dbd"
+        },
+        {
+          "query_id": "715",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "e737d3bd851459984855d87e8d95b3b2bfdd35b0be850c432aac209104a6a459"
+        },
+        {
+          "query_id": "238",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "da762337ae79e7cd6bb3f0cea128e70017e06a2963093bfb33bc4c759241c25b"
+        },
+        {
+          "query_id": "49",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "e7a7fd0383b268309fcab86c367b88971381ddc54579f3ae4cb7452d1d979d59"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1226
+        ],
+        [
+          1227,
+          1917
+        ],
+        [
+          1918,
+          2961
+        ],
+        [
+          2962,
+          4030
+        ],
+        [
+          4031,
+          4493
+        ],
+        [
+          4494,
+          5468
+        ]
+      ],
+      "record_ids": [
+        "1049501",
+        "31272411",
+        "3203590",
+        "18421962",
+        "2251426",
+        "5953485"
+      ],
+      "record_text_sha256": [
+        "c643dca0acb847c8078b163c243ed97f8d9047c6b772007b649f3866b4c1bc19",
+        "c39502316175813313fbb684f7da41984322da791915d49bdc3f3dacaff1ce9e",
+        "4fd0de9ceca2ab93fe2a7fdc73b22b9807205c7024ef1799244fec995186c262",
+        "16f7f87f497431244c814ebf9a527bdad02248c2a9f21fba706499d556b5c69c",
+        "f834a0f22d26e0efc3b0ecd8933dc0b40da276e17a75e8e84981d144d1441499",
+        "f674e1cd99ceca98660c8e8af6cca167021cba96562d24b6e85b35260fe344e3"
+      ],
+      "record_token_lengths": [
+        253,
+        195,
+        221,
+        217,
+        86,
+        222
+      ],
+      "stream_id": "evaluation_scifact_018",
+      "text_sha256": "28791124990da7d5ee7dad357ee010a27372aaafca7613ee255d9628cfb484d2"
+    },
+    {
+      "adjacent_similarities": [
+        0.7395434975624084,
+        0.7806881666183472,
+        0.6917626857757568,
+        0.772574782371521,
+        0.828187882900238
+      ],
+      "domain": "scifact",
+      "ocr": {
+        "character_sequence_ratio": 0.9632042253521127,
+        "mean_confidence": 0.9891304347826086,
+        "observations": 46,
+        "ocr_words": 742,
+        "original_words": 800,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "619",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "20b24b5c414157ab7ec23e9e2a651b36e144cf7d653e88fc77d538f4fbf55af5"
+        },
+        {
+          "query_id": "1382",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "a1a8b8b52272e28251c83057cf80f2f4cff31787ffaa129c5fc2486d2716f29f"
+        },
+        {
+          "query_id": "744",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "172a843b4049387ba40f533b9e4e794e0093fbbd367c52b6ff3e13584b960a62"
+        },
+        {
+          "query_id": "133",
+          "relevant_indices": [
+            3,
+            4,
+            5
+          ],
+          "text_sha256": "b23a4d971446ae76c5fe1ffb3fc9e619aa7b59ac5264efc18f7c0967f5b8d1e0"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          879
+        ],
+        [
+          880,
+          1569
+        ],
+        [
+          1570,
+          2588
+        ],
+        [
+          2589,
+          3399
+        ],
+        [
+          3400,
+          4345
+        ],
+        [
+          4346,
+          5486
+        ]
+      ],
+      "record_ids": [
+        "20888849",
+        "17755060",
+        "8460275",
+        "38485364",
+        "17934082",
+        "12640810"
+      ],
+      "record_text_sha256": [
+        "d916510ef440d729ca01762db2319c607f614437e8b1966df9220cf9415df864",
+        "981ad76caea022895d53ee837f592c7c640114473b32c72415f1f6e08638b93e",
+        "00f3a5c9067bf984fd3358ee025117a67f767e4a646202ec879f85df100dad12",
+        "9deb7fc10ab26a959b02932af950b4d7243fff582fba321c7d916e71bfd4b02a",
+        "06ea9ea7c968bcff8ff84e673cbb39e07245d1e8f451da58f454fce41d71b17c",
+        "cff262c8ab758aa8ab544c0357dc993cd7173162998c9581a5b6909470b550f3"
+      ],
+      "record_token_lengths": [
+        182,
+        199,
+        219,
+        185,
+        188,
+        242
+      ],
+      "stream_id": "evaluation_scifact_019",
+      "text_sha256": "9cc53280201102273940480744b7f748e8a624bf8245fd12bbfea1cf864c5664"
+    },
+    {
+      "adjacent_similarities": [
+        0.7529189586639404,
+        0.7353976964950562
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9998166819431714,
+        "mean_confidence": 1.0,
+        "observations": 23,
+        "ocr_words": 385,
+        "original_words": 385,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-2880",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "7bdde594354ab60507f10b4e00e7e5e6311cb0bbeb56b344a1d6cea56c5ac152"
+        },
+        {
+          "query_id": "PLAIN-2730",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text_sha256": "fd4c483ffb313f12f6cde1b10fdd709bb30d85ba0f78b866255fabfd5d0b54ab"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          689
+        ],
+        [
+          690,
+          1617
+        ],
+        [
+          1618,
+          2727
+        ]
+      ],
+      "record_ids": [
+        "MED-4226",
+        "MED-4224",
+        "MED-3550"
+      ],
+      "record_text_sha256": [
+        "7ddd8159518a77665aaae773c11632ca5a412971e5dbed16e10bb87fb73a9c00",
+        "bfc12017902c60d943c7fdb2df4fb31bbe05c41af7f39083cf43043ef0569f14",
+        "c92c5910b4b7674d16097d6778805dd4a7d51675f3211ae33ffefa4c4eb2f17b"
+      ],
+      "record_token_lengths": [
+        144,
+        157,
+        218
+      ],
+      "stream_id": "evaluation_nfcorpus_000",
+      "text_sha256": "660016a22ef4f431ef934fff195f146197c839a125592ee18b08199b96be273d"
+    },
+    {
+      "adjacent_similarities": [
+        0.7229124307632446,
+        0.7662711143493652
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9992294652488827,
+        "mean_confidence": 1.0,
+        "observations": 27,
+        "ocr_words": 533,
+        "original_words": 533,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-1419",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "769a2a3dfa591a96822d13cc0cdb6291ec8e2a8da88c221a9dda8ed6b1fcc946"
+        },
+        {
+          "query_id": "PLAIN-1066",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "4cb6b4a965b801a90f70fde9589bc538aec5dd16ebc4e7e0dfde788cf181f1bf"
+        },
+        {
+          "query_id": "PLAIN-2780",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "34d34cfe3687ad3853028730d10828ae39442023044d01a28d647d853661718c"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1001
+        ],
+        [
+          1002,
+          1957
+        ],
+        [
+          1958,
+          3243
+        ]
+      ],
+      "record_ids": [
+        "MED-5029",
+        "MED-4001",
+        "MED-4292"
+      ],
+      "record_text_sha256": [
+        "7c491a72bbfb53b4f5795f61be69cddf37b2457c6ff2ef9e705cb7a25b942249",
+        "92192b8ecc4cfa742946482db9fa20c8792f91c2346f3c6b3b980903050fd8fa",
+        "d585099d8180f7c35578f5f236a6aae114d33d4cd9abf9cbe1a51c0e5e188924"
+      ],
+      "record_token_lengths": [
+        252,
+        207,
+        233
+      ],
+      "stream_id": "evaluation_nfcorpus_001",
+      "text_sha256": "786144df34327e79d7e5bc161b484773e8fdd18892662716249b0f6d087b3c7b"
+    },
+    {
+      "adjacent_similarities": [
+        0.8050882816314697,
+        0.9344174265861511,
+        0.8578351140022278,
+        0.8423570394515991,
+        0.8228780031204224
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9991993594875901,
+        "mean_confidence": 1.0,
+        "observations": 51,
+        "ocr_words": 881,
+        "original_words": 881,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-2440",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "774970baa13299df3044d466e25b9b1a5775380c3f859d06df4ee8dc7df77c2a"
+        },
+        {
+          "query_id": "PLAIN-2970",
+          "relevant_indices": [
+            1,
+            2
+          ],
+          "text_sha256": "34ed848b3cef4cd84bc6c34ebf870a411a6b220427571064359ee099b08e4606"
+        },
+        {
+          "query_id": "PLAIN-3171",
+          "relevant_indices": [
+            3,
+            4
+          ],
+          "text_sha256": "1df87f55ca7815317176b76c52e12ebbc42cf2e33b92ac8e52d8d926d50d9d62"
+        },
+        {
+          "query_id": "PLAIN-1485",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "b39d13e9c9d9814c80f41a3a71f23da3a400c6418f23bcd0c41004088e09e3cd"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          583
+        ],
+        [
+          584,
+          1704
+        ],
+        [
+          1705,
+          2624
+        ],
+        [
+          2625,
+          3597
+        ],
+        [
+          3598,
+          4949
+        ],
+        [
+          4950,
+          6245
+        ]
+      ],
+      "record_ids": [
+        "MED-5340",
+        "MED-4984",
+        "MED-4389",
+        "MED-1541",
+        "MED-1540",
+        "MED-4831"
+      ],
+      "record_text_sha256": [
+        "1b07f7cbda18bbd3ec8d46ea11b5b7033980152760a24f01612bb420d243f603",
+        "29ceeead9ae66b8772de53fbd52062fbd62c0cdc4c205d04d6c266b0dba95f06",
+        "c64dd363608c64f93e1a94cb572ebdea31d862368d075aa62a33937ec3d8297b",
+        "c5ae0f8c73068b37040bd532d648a3799f0b9a956fae08280ab8b4a2afc1c942",
+        "6dda3bc8566958858daa235b91de1403a4610dabc9a730ac9887cf40fb405ed4",
+        "9ac9f4beeb998ee2ebec23dc3eae56571d0cad63216a2193ccba62974fc8fd61"
+      ],
+      "record_token_lengths": [
+        122,
+        191,
+        147,
+        188,
+        242,
+        215
+      ],
+      "stream_id": "evaluation_nfcorpus_002",
+      "text_sha256": "0f345804759ba1d3b808758b81de96a33756d6898fb5873266fa735201b9235c"
+    },
+    {
+      "adjacent_similarities": [
+        0.8250257968902588,
+        0.8733290433883667
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9995724668661822,
+        "mean_confidence": 0.9833333333333333,
+        "observations": 30,
+        "ocr_words": 506,
+        "original_words": 506,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-2051",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text_sha256": "aac1e7d5ccf97261aac26e48dd335869042396e9d244420f3447450e1780e2d0"
+        },
+        {
+          "query_id": "PLAIN-3201",
+          "relevant_indices": [
+            1,
+            2
+          ],
+          "text_sha256": "6efc62af98a9c94e868b2879b7d3aa2a2fe8ae517a0e0536383d11df0ff2c309"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1269
+        ],
+        [
+          1270,
+          2607
+        ],
+        [
+          2608,
+          3508
+        ]
+      ],
+      "record_ids": [
+        "MED-1784",
+        "MED-1764",
+        "MED-1766"
+      ],
+      "record_text_sha256": [
+        "5db55aebd3808794a0ed1a5fea25a0fbe61a5286f407d8817826c93c2128c561",
+        "22b97424a996f75e2993aa94797fa3db23d0fa9cf8da8cc78d47fbbee19a0a47",
+        "81b7ae449a82d62d65de18cbaa47071a08e66bd5a54039ea20a6a8c887f82a59"
+      ],
+      "record_token_lengths": [
+        247,
+        241,
+        183
+      ],
+      "stream_id": "evaluation_nfcorpus_003",
+      "text_sha256": "4b5e811ff2fd1b57d75e4cfb822b7698edf136c3a6298911adb4fe4f40cb668f"
+    },
+    {
+      "adjacent_similarities": [
+        0.8207733631134033,
+        0.8056402206420898,
+        0.8585168123245239
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9717639914988362,
+        "mean_confidence": 0.9625,
+        "observations": 40,
+        "ocr_words": 682,
+        "original_words": 719,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-2061",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "65cd9e48ef4dc4a01b903e7070fca99f8b781e095f1e782f84b21017316aca72"
+        },
+        {
+          "query_id": "PLAIN-2145",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "3cef0039daeee00701d5a19299093842cf1b58dd88a98e5d369ebfef3491ecb2"
+        },
+        {
+          "query_id": "PLAIN-1710",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "0cf0a1bbe40949f54e9035af8b8b7edf5848f84894ad876a59a5fb2fbae84ec9"
+        },
+        {
+          "query_id": "PLAIN-1635",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "8825e76530f87ff5c737b3254c6936bc0a90bba3a10a91bbba739268208d378a"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1054
+        ],
+        [
+          1055,
+          2380
+        ],
+        [
+          2381,
+          3498
+        ],
+        [
+          3499,
+          4807
+        ]
+      ],
+      "record_ids": [
+        "MED-4719",
+        "MED-3920",
+        "MED-3173",
+        "MED-4900"
+      ],
+      "record_text_sha256": [
+        "89c39856386c5335b179acfc89b7f2f058ed73f19fbbef335acad13d0f524e10",
+        "68d504afbc24b49c048878af296ba8e65cd58c66de93a2c1199ff641ae0cafb2",
+        "cb995b4c28b24b8bacd36ebb8c3a3586d653858ababee5474cabd7848d697f2b",
+        "0ace31d8f770d75dc0c0009793da665c7fbe795e407db194d5a7cb7e9311389f"
+      ],
+      "record_token_lengths": [
+        256,
+        255,
+        240,
+        225
+      ],
+      "stream_id": "evaluation_nfcorpus_004",
+      "text_sha256": "a00540278d709e39219634ab31d36a22c7288c563df1e59bab5a36631efe7e5f"
+    },
+    {
+      "adjacent_similarities": [
+        0.880864143371582,
+        0.6931015253067017,
+        0.7638046741485596,
+        0.773543119430542
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9993639486070475,
+        "mean_confidence": 0.9848484848484849,
+        "observations": 33,
+        "ocr_words": 582,
+        "original_words": 582,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-1419",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "text_sha256": "769a2a3dfa591a96822d13cc0cdb6291ec8e2a8da88c221a9dda8ed6b1fcc946"
+        },
+        {
+          "query_id": "PLAIN-1547",
+          "relevant_indices": [
+            2,
+            3
+          ],
+          "text_sha256": "0311c51ff9e7dbfdf8001ab139eef4b9c5a3bdb56c35e9ac891ac47052504675"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          867
+        ],
+        [
+          868,
+          1458
+        ],
+        [
+          1459,
+          1739
+        ],
+        [
+          1740,
+          2818
+        ],
+        [
+          2819,
+          3930
+        ]
+      ],
+      "record_ids": [
+        "MED-2361",
+        "MED-2360",
+        "MED-2365",
+        "MED-2355",
+        "MED-2354"
+      ],
+      "record_text_sha256": [
+        "aaf3cf423ee235f01484cfcedf6202fc3115025f9932ba192395c57e03a81881",
+        "dbdf70f1cf255c37fac323ad736ffbfabd48da844e1fbdb9bd01fad3ebc01a38",
+        "ff21fe791617883d329ac7c7b5b8f21904f76d3465cc887867faa9be32db6fa7",
+        "7764dd2bb39eccecde705488eea87358513a346c235f9e18b9abce6382f7829f",
+        "787a7d09ab2660dcf211b96c17e1b0bcfa64330ff74ba41d1f91639f92087123"
+      ],
+      "record_token_lengths": [
+        183,
+        125,
+        70,
+        247,
+        238
+      ],
+      "stream_id": "evaluation_nfcorpus_005",
+      "text_sha256": "a614f4d68f0cc1e083f8305ded7d1e719e1316cdd267b47ce2639e556dd7c06a"
+    },
+    {
+      "adjacent_similarities": [
+        0.8595879673957825,
+        0.8292332887649536
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9990228649599374,
+        "mean_confidence": 1.0,
+        "observations": 21,
+        "ocr_words": 374,
+        "original_words": 374,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-660",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text_sha256": "6eb228fb5b59ab49a45a48bdd9e5f0ed65b43afb52ec72cc825a567986630827"
+        },
+        {
+          "query_id": "PLAIN-1857",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "5dad997c334f8d4bec9b81ee9c78e095acb9916918febebcd4ca940fa37cc7d2"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          706
+        ],
+        [
+          707,
+          1174
+        ],
+        [
+          1175,
+          2559
+        ]
+      ],
+      "record_ids": [
+        "MED-1416",
+        "MED-1414",
+        "MED-2544"
+      ],
+      "record_text_sha256": [
+        "04b99d31aa9b5bf386e0a522c810adf07209d9fb3ec49f4df5a984004deb2bb0",
+        "12b7e79064d7c878f4af9ee0f9e98efdb687dbb0c8f5ef129b54ffd654177f7b",
+        "03d4216fd53de6a6b80860012cbfa6f5ffee16b67ef5105eb952ecc1e3f6303f"
+      ],
+      "record_token_lengths": [
+        146,
+        89,
+        247
+      ],
+      "stream_id": "evaluation_nfcorpus_006",
+      "text_sha256": "bcecef78dd2b6630b74f4acafefb8be78444251917b8478ed620b14c29bd5df1"
+    },
+    {
+      "adjacent_similarities": [
+        0.8975553512573242,
+        0.8798595666885376,
+        0.8582130670547485,
+        0.7983760833740234
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9664886970351017,
+        "mean_confidence": 1.0,
+        "observations": 36,
+        "ocr_words": 640,
+        "original_words": 682,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-1506",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "b754e6401a70856cd417a73a139c8539b78c3925281a8356273fb4b1980b3f9d"
+        },
+        {
+          "query_id": "PLAIN-12",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "9ec0f75bf054eb47191e3b4dc8f3e6fc82d5cfb84b0bd7d740dbd83cdc5aa989"
+        },
+        {
+          "query_id": "PLAIN-1983",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "text_sha256": "9bf92e0693c2c1808d7ddba3e8132ac18a48742c419ec5b6e5ec62795eb09040"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          771
+        ],
+        [
+          772,
+          1136
+        ],
+        [
+          1137,
+          1955
+        ],
+        [
+          1956,
+          3215
+        ],
+        [
+          3216,
+          4270
+        ]
+      ],
+      "record_ids": [
+        "MED-2504",
+        "MED-5237",
+        "MED-2127",
+        "MED-2130",
+        "MED-2134"
+      ],
+      "record_text_sha256": [
+        "1be513c1a2b9b289bd5422a0337429587a0954796aaf561ad651e3cc402a3820",
+        "f84a5282672b22821beaf0bd9e26a790ec5de279ae2c8106eb0d3647bdb0cded",
+        "5524a652b177c06718b0fe835a49e9cdf77b78a572c12e581857a669b057ca7f",
+        "a2060006ac7d61983c8ea36a40ba1b8730c200a5c5928133ebd6fe5046fbb9a4",
+        "6e3749d74266c2ab2324a8c868e594d7da4ab1c09c1f5bb24af44687cdfb4288"
+      ],
+      "record_token_lengths": [
+        161,
+        137,
+        168,
+        242,
+        203
+      ],
+      "stream_id": "evaluation_nfcorpus_007",
+      "text_sha256": "b45e02002120ffecad004873c926d286a8246fb46dc764443eca8371249d610a"
+    },
+    {
+      "adjacent_similarities": [
+        0.8581329584121704,
+        0.8074758052825928,
+        0.8121664524078369,
+        0.8438585996627808,
+        0.8078222274780273
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.999509975498775,
+        "mean_confidence": 1.0,
+        "observations": 59,
+        "ocr_words": 1035,
+        "original_words": 1035,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-1557",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "9041bd65105f2c7670ad5032f308ffe7e83b7f5ae1321e50b306b46de86d80d7"
+        },
+        {
+          "query_id": "PLAIN-3362",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "3fdf7760e8425a5df25f554ea3f995caf0f5fad275cecee1c0ad2da79a3a0ac5"
+        },
+        {
+          "query_id": "PLAIN-1527",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "25117708e7d30b283d6e69965d18dc447f202c20ae9ca4ac61144a46b0bb02c6"
+        },
+        {
+          "query_id": "PLAIN-645",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "cc2d6b5ca25bb33218e9b6d05bc3a9fbc4f0be442b2eeaaca2cd7e44e6eecc2d"
+        },
+        {
+          "query_id": "PLAIN-1741",
+          "relevant_indices": [
+            0,
+            1,
+            4
+          ],
+          "text_sha256": "9093f2bb8d45a4d70a44fdf56e0b62f7d6c9d7cb0748093b0cf3ff9d35b3ebbe"
+        },
+        {
+          "query_id": "PLAIN-3191",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "2ce31199d9cce487c38c6048a7c4216488b0d752fcaefcbe5eefa712803eefef"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1082
+        ],
+        [
+          1083,
+          2407
+        ],
+        [
+          2408,
+          3528
+        ],
+        [
+          3529,
+          4714
+        ],
+        [
+          4715,
+          5950
+        ],
+        [
+          5951,
+          7142
+        ]
+      ],
+      "record_ids": [
+        "MED-4314",
+        "MED-4286",
+        "MED-1308",
+        "MED-2022",
+        "MED-1234",
+        "MED-2755"
+      ],
+      "record_text_sha256": [
+        "b00b436b01318dd8cee1a054213b56cb39cb9aba9ebb7bf24afbe7371771388d",
+        "3c7d3dee0a0d2cb5ce0cde80ace10028f66d5bd14ab7f06ddfbf6f4708f40c35",
+        "30c771b49d0cd0d3363c21d8b3e82e4d44048b70d8ea37714f58bac234d4044e",
+        "dbafd4ffafe3f02eecfc9f315c6cf0786b4634c877d370a78b7fc07b5a95788c",
+        "b90f44cc08e5051a0fd7034ee03bc7b297dc845445ab8030f422aa2f85fb409f",
+        "f9f623d5324d328b0df8cbcb8a5d8b90fafd9547afa00fbb2ad034eba58e3622"
+      ],
+      "record_token_lengths": [
+        177,
+        230,
+        200,
+        218,
+        210,
+        241
+      ],
+      "stream_id": "evaluation_nfcorpus_008",
+      "text_sha256": "edc2a7ac7b4eb153c45207b98e1912cac421bd26106e919ecdb101be84fd6038"
+    },
+    {
+      "adjacent_similarities": [
+        0.7794093489646912,
+        0.7681963443756104,
+        0.8079930543899536,
+        0.8112496733665466,
+        0.8422223329544067
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9564842740198191,
+        "mean_confidence": 1.0,
+        "observations": 37,
+        "ocr_words": 655,
+        "original_words": 711,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-12",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text_sha256": "9ec0f75bf054eb47191e3b4dc8f3e6fc82d5cfb84b0bd7d740dbd83cdc5aa989"
+        },
+        {
+          "query_id": "PLAIN-1506",
+          "relevant_indices": [
+            2,
+            4,
+            5
+          ],
+          "text_sha256": "b754e6401a70856cd417a73a139c8539b78c3925281a8356273fb4b1980b3f9d"
+        },
+        {
+          "query_id": "PLAIN-1983",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "text_sha256": "9bf92e0693c2c1808d7ddba3e8132ac18a48742c419ec5b6e5ec62795eb09040"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          986
+        ],
+        [
+          987,
+          1712
+        ],
+        [
+          1713,
+          2438
+        ],
+        [
+          2439,
+          3160
+        ],
+        [
+          3161,
+          3712
+        ],
+        [
+          3713,
+          4448
+        ]
+      ],
+      "record_ids": [
+        "MED-2514",
+        "MED-2520",
+        "MED-2517",
+        "MED-2137",
+        "MED-2498",
+        "MED-2502"
+      ],
+      "record_text_sha256": [
+        "8091557496f4df13dbfde4a5b327544e58ce8fcabdd9181d5ef1257a1b44c159",
+        "6e2dc5175f8a6be9e590088d905365475ef64196330bd2210a1996084f00402e",
+        "161d13bea084f36dc4f65a53750e76ed97340e1158161a9b6789e83ab54b94de",
+        "c4a6fb3cf266224c412b637ed5373065aad5f83720b1644170d2536a1dddbed7",
+        "f8eb10b61cd19791c4367c918f1f9549316be04402fa39ac3019a0078454ec24",
+        "c75ef2e06ea390e65e48e7cea7446187dce9f5bbdb137d8cb270f1c1e57a81e5"
+      ],
+      "record_token_lengths": [
+        194,
+        146,
+        131,
+        139,
+        163,
+        135
+      ],
+      "stream_id": "evaluation_nfcorpus_009",
+      "text_sha256": "0e1f2148fdf02268caf11640bdf2f063be98f0d17efd678b98fab552cb97b29a"
+    },
+    {
+      "adjacent_similarities": [
+        0.7522000074386597,
+        0.7200936079025269,
+        0.8045580387115479
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9993135011441647,
+        "mean_confidence": 0.9861111111111112,
+        "observations": 36,
+        "ocr_words": 625,
+        "original_words": 625,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-1151",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "fc40ddac0319b13d6967160589fe1ed6cfe5ebdb9c568e9849fe5822edabfe33"
+        },
+        {
+          "query_id": "PLAIN-2450",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "01f1f0e6d2dd07e0f419b859592c7323ef5b1d67f7af1643cd744c83330f9871"
+        },
+        {
+          "query_id": "PLAIN-2650",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "3f8823b860dfc41c02bf9da442231ac7b5afb2f2f1ceddfe8ce18d56216d6a3d"
+        },
+        {
+          "query_id": "PLAIN-2870",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "9ec81635cfb6f28b840bebb49a79cfd43bb24d4c7f33a3e99bb2e4f1f77d111b"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1233
+        ],
+        [
+          1234,
+          2039
+        ],
+        [
+          2040,
+          3119
+        ],
+        [
+          3120,
+          4369
+        ]
+      ],
+      "record_ids": [
+        "MED-1981",
+        "MED-3884",
+        "MED-3705",
+        "MED-4202"
+      ],
+      "record_text_sha256": [
+        "f7b51c1f827ffb746fdc6c0856bfdd8eb798ff9c9379aadcf7d9ec7e80b3d6be",
+        "838c58ea6ee5e1d28b3c262edef9fe1d020ba45547a4ebb830ce36d1399eb51c",
+        "6d9e65d6bdacd89dc9184bc21d92d4bec8dacdd98cb9e27bfffc1df5b7391680",
+        "829319291809583b960e3a566362a89d11bb2ab19dabc239de371754a1a876f9"
+      ],
+      "record_token_lengths": [
+        217,
+        156,
+        174,
+        243
+      ],
+      "stream_id": "evaluation_nfcorpus_010",
+      "text_sha256": "f4ac091c77f0d981c0cf9b6a1cf376d707e45aa67b43d55dd013f746ee2643e8"
+    },
+    {
+      "adjacent_similarities": [
+        0.8344624638557434,
+        0.861158549785614,
+        0.7856004238128662,
+        0.7692535519599915,
+        0.7442395091056824
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9743687470223916,
+        "mean_confidence": 0.984090909090909,
+        "observations": 44,
+        "ocr_words": 769,
+        "original_words": 788,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-68",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text_sha256": "b7f46b1f004b7cb6f0c57f87e9135a1efde2fe633b704382b8f9b738d306c0ff"
+        },
+        {
+          "query_id": "PLAIN-1151",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "text_sha256": "fc40ddac0319b13d6967160589fe1ed6cfe5ebdb9c568e9849fe5822edabfe33"
+        },
+        {
+          "query_id": "PLAIN-1919",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "ccdeb2fa14a955d572c7c5d3407f852b271665ad19ecc522c5144ef29ebde713"
+        },
+        {
+          "query_id": "PLAIN-1731",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "7efcef872add18f81b59692170ef7805df99f983b4e5cd3cbc3be1a4f797ee55"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          737
+        ],
+        [
+          738,
+          1064
+        ],
+        [
+          1065,
+          2119
+        ],
+        [
+          2120,
+          3195
+        ],
+        [
+          3196,
+          4275
+        ],
+        [
+          4276,
+          5167
+        ]
+      ],
+      "record_ids": [
+        "MED-4138",
+        "MED-4141",
+        "MED-4140",
+        "MED-4805",
+        "MED-3321",
+        "MED-2747"
+      ],
+      "record_text_sha256": [
+        "e6e08a75e0ceb0f7059b90ae2ffcbc55f728d2b516b7af1a5365c7f34f33422c",
+        "59596efd7974baa3573857382a1bf576f1739d621b32f01eb2c2be5e17836f3b",
+        "522a569badd2c20923e9a4d706b305db306f710e77b996428372dbf7bac7982b",
+        "37b484db774283028488a6eb25c0e420c962fdecffb26edd5c997d08525e37c7",
+        "35ec4b4d4b9472e2b59c0c9b9d29bcf7ef712b820f3b332616b47dedd48a3c0d",
+        "393504ea1f69e3b33d83f3f27829c41e313f38f358b927c72096a6ac51c895b6"
+      ],
+      "record_token_lengths": [
+        144,
+        72,
+        195,
+        229,
+        187,
+        188
+      ],
+      "stream_id": "evaluation_nfcorpus_011",
+      "text_sha256": "03a8d6904ed20786879f8eb70cfec3f41fcc862ad09da58ce2a725dff2efcb5a"
+    },
+    {
+      "adjacent_similarities": [
+        0.7567467093467712,
+        0.895186185836792,
+        0.78375244140625,
+        0.9075222611427307
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9987258827812159,
+        "mean_confidence": 1.0,
+        "observations": 45,
+        "ocr_words": 779,
+        "original_words": 779,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-1537",
+          "relevant_indices": [
+            0,
+            2
+          ],
+          "text_sha256": "8afd8f4f058bdaedad03ac0abfdd90da06a437bddc4b30a3af5399c77c2f5895"
+        },
+        {
+          "query_id": "PLAIN-2840",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "5d164e5a471110727ff6c2d666d8df8c125e2968e83641bd2c35eca61ce0c526"
+        },
+        {
+          "query_id": "PLAIN-1141",
+          "relevant_indices": [
+            3,
+            4
+          ],
+          "text_sha256": "5a418f1ba4ac8f24ed4144e29843e4b28f7f97cd0361d75e618aa84e5dd994c3"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          619
+        ],
+        [
+          620,
+          1960
+        ],
+        [
+          1961,
+          3195
+        ],
+        [
+          3196,
+          4259
+        ],
+        [
+          4260,
+          5494
+        ]
+      ],
+      "record_ids": [
+        "MED-1476",
+        "MED-4469",
+        "MED-1479",
+        "MED-1506",
+        "MED-1502"
+      ],
+      "record_text_sha256": [
+        "28faa3507f93e60f441c7af7bbfc91b02d3307e59557d0d156528160cbc2ce6d",
+        "991fdb44fc073d538b784f1a2b76de8dc0b28bb88927322c09edfa8d2ebf11b1",
+        "124f081ab959e843fcd8847f354ad4fd7486a71ba47d19f06dab8f7d102705a8",
+        "5305e5b435e458fe5d57602d571a8c034b94527883d16731e8becb5ff41f3fc8",
+        "3900928cb24a46c358863121251d7cd529db5c079567f9867133cecb84a24fb8"
+      ],
+      "record_token_lengths": [
+        144,
+        237,
+        204,
+        180,
+        242
+      ],
+      "stream_id": "evaluation_nfcorpus_012",
+      "text_sha256": "7ef7350d982ed9f59206ccb30ba4fb8594fdbb03ecfc48f2d4daa5f6c907a515"
+    },
+    {
+      "adjacent_similarities": [
+        0.7970259785652161,
+        0.8003604412078857,
+        0.7421678304672241
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9996912627354122,
+        "mean_confidence": 1.0,
+        "observations": 26,
+        "ocr_words": 451,
+        "original_words": 451,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-3352",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "8604644f19ad5fce9da109f35a0c61a577e072a42f5209ae7b4da17b360ada33"
+        },
+        {
+          "query_id": "PLAIN-613",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "cf676b9749afd1e542e2ea00b6602eb924d6f2e90796347077cb6b06b6435a95"
+        },
+        {
+          "query_id": "PLAIN-33",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "9b703c84a027a20f69dd591d366cabfb76f6659eca9dab8618a5b208db878618"
+        },
+        {
+          "query_id": "PLAIN-2408",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "1dede0a0afd67ea0beddb1c2ce8d737c42263cf5647a61b4fe7225ee584a4b44"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          761
+        ],
+        [
+          762,
+          1876
+        ],
+        [
+          1877,
+          2762
+        ],
+        [
+          2763,
+          3239
+        ]
+      ],
+      "record_ids": [
+        "MED-3429",
+        "MED-1198",
+        "MED-2724",
+        "MED-1358"
+      ],
+      "record_text_sha256": [
+        "bf3db8a0ab07878c5f2acc53979ed1bc1517e46c846f1b86cdd0c2d938dae07f",
+        "fccba9a9226b67eec4e923890a344a1405ae76ad18677c271b140169f8e28c3e",
+        "d0a5fdb66ffa39fca53a4702cc6c6fada209c697bab5b0a273274ca92e9605cd",
+        "c5ea0675c864df54c7591423df475f9caeffed26d176ab8b2488bac0d40a651b"
+      ],
+      "record_token_lengths": [
+        127,
+        232,
+        161,
+        86
+      ],
+      "stream_id": "evaluation_nfcorpus_013",
+      "text_sha256": "c81a57f238437e52e11fc470825251993a123ec79c39e6a7bf077156ffbb5e6e"
+    },
+    {
+      "adjacent_similarities": [
+        0.7611798048019409,
+        0.8350584506988525,
+        0.804824709892273
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.99939997599904,
+        "mean_confidence": 1.0,
+        "observations": 34,
+        "ocr_words": 625,
+        "original_words": 626,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-2920",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "dfe0db5d06839896eaab7daddbdf65ef03df96c514a107a9d1829d2542ff9950"
+        },
+        {
+          "query_id": "PLAIN-1288",
+          "relevant_indices": [
+            1,
+            3
+          ],
+          "text_sha256": "8286ee4ea8f54f0276bcd4a125de6fd38a58534eebe24df396f05febeee3a91a"
+        },
+        {
+          "query_id": "PLAIN-2810",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "d8adf0e3a1d8803e69973b317e1bfc930f6514cf8e403bb93a86f1bb4204ce48"
+        },
+        {
+          "query_id": "PLAIN-2430",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "6d07ab4e819337dfc389cd8e717ea54c6fa788aa85dbad8fa23baa61ae4ee0e7"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          877
+        ],
+        [
+          878,
+          1908
+        ],
+        [
+          1909,
+          2879
+        ],
+        [
+          2880,
+          4165
+        ]
+      ],
+      "record_ids": [
+        "MED-4995",
+        "MED-4267",
+        "MED-5071",
+        "MED-2670"
+      ],
+      "record_text_sha256": [
+        "0030022bd1ffb7a3a418b99d4eafbfdafcb89c8705ed1fd410b160baf66a48d1",
+        "261f8bfd288d22b30f34313977dd234891604fb7c280274736d597a2dfef0752",
+        "d033debd5dc3eeb7b6d57b0f1bb55babdcdb24f30382a2a190cdba9f7a2485b5",
+        "777927ad9fceafa909c28e620b5f643d9ff704d70431e87b9e4626e8e6cecb90"
+      ],
+      "record_token_lengths": [
+        203,
+        227,
+        234,
+        234
+      ],
+      "stream_id": "evaluation_nfcorpus_014",
+      "text_sha256": "546d0da3660844a6e19d3205c538863a456b2f44665c1dcbb5f8c2613bfa8b53"
+    },
+    {
+      "adjacent_similarities": [
+        0.9350724816322327,
+        0.8984845876693726,
+        0.850395679473877,
+        0.8383346796035767
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9566401816118048,
+        "mean_confidence": 1.0,
+        "observations": 36,
+        "ocr_words": 599,
+        "original_words": 652,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-1225",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "ebfd8396e9cacde74ea176f629d2057502be8a44c9a6fd9ab1c35e8ea5d47fc1"
+        },
+        {
+          "query_id": "PLAIN-645",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "text_sha256": "cc2d6b5ca25bb33218e9b6d05bc3a9fbc4f0be442b2eeaaca2cd7e44e6eecc2d"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          1094
+        ],
+        [
+          1095,
+          2138
+        ],
+        [
+          2139,
+          2546
+        ],
+        [
+          2547,
+          3483
+        ],
+        [
+          3484,
+          4218
+        ]
+      ],
+      "record_ids": [
+        "MED-2037",
+        "MED-2031",
+        "MED-2028",
+        "MED-2034",
+        "MED-2035"
+      ],
+      "record_text_sha256": [
+        "92ee263dd81370115f099ddca98ad450f6976f1c9c1838c55e2f3eb716e2e224",
+        "c91744915c3499747a4f1e4183394bf603faf3c643e4d4b657a2295dba8eaa15",
+        "631ebe4f5d200858cad2b630fe964e3995dd3ddf13c5fa6e4baa5238d4f3ccaf",
+        "e1a29545567075a7ef2c191391965923a428182be0cbbfce102229383455d12e",
+        "94ffefacb73135f91e8fc609f37345f9445bac36d51b3af0c1c105f20b0c4514"
+      ],
+      "record_token_lengths": [
+        183,
+        203,
+        149,
+        172,
+        135
+      ],
+      "stream_id": "evaluation_nfcorpus_015",
+      "text_sha256": "aab313b2d119dcf1b4345fc0462177cdf7dd1c32c88b591be7cb85489a4c46fc"
+    },
+    {
+      "adjacent_similarities": [
+        0.6407641172409058,
+        0.8206534385681152
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9997904881625812,
+        "mean_confidence": 1.0,
+        "observations": 20,
+        "ocr_words": 350,
+        "original_words": 351,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-1919",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "ccdeb2fa14a955d572c7c5d3407f852b271665ad19ecc522c5144ef29ebde713"
+        },
+        {
+          "query_id": "PLAIN-1590",
+          "relevant_indices": [
+            1,
+            2
+          ],
+          "text_sha256": "305e90920200416655d53b1b34e1c1ee0c4a48929b0fc505971e852f4c053e69"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          508
+        ],
+        [
+          509,
+          1336
+        ],
+        [
+          1337,
+          2386
+        ]
+      ],
+      "record_ids": [
+        "MED-3308",
+        "MED-3608",
+        "MED-3610"
+      ],
+      "record_text_sha256": [
+        "4cd07ed1c3fcabfd57af82a040f283e80efe8d51f8eeacbd8ffe97b0bf1428bb",
+        "b3affe2149814a07bd373945652d1b7080b0679d3986051eebfccd6ca89e8a98",
+        "4effe1dcd3b8bd851fc65f0b69ebae91c2f6506fdb8008de7311160b0c7a332b"
+      ],
+      "record_token_lengths": [
+        109,
+        169,
+        233
+      ],
+      "stream_id": "evaluation_nfcorpus_016",
+      "text_sha256": "871df941b044930961903a68311438952694980610466a54b698761af1c20b37"
+    },
+    {
+      "adjacent_similarities": [
+        0.7823969125747681,
+        0.8101119995117188
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9992175273865415,
+        "mean_confidence": 1.0,
+        "observations": 23,
+        "ocr_words": 383,
+        "original_words": 383,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-3281",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text_sha256": "de150fefffe50e6e06e21c2f20b90ab19326dbae6791410c14d98aecdb0c2e03"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          617
+        ],
+        [
+          618,
+          1780
+        ],
+        [
+          1781,
+          2556
+        ]
+      ],
+      "record_ids": [
+        "MED-2261",
+        "MED-2263",
+        "MED-2260"
+      ],
+      "record_text_sha256": [
+        "1fc596362960f12f580596a9e555fde3c2b721a42be87aa825ed945b37c62708",
+        "2ba03c416504d78356146bd79c1e7a9b418f79e26597af6aaf9140ddc88f9d6e",
+        "55581356f82f44daede203756e2022daa315c84e67a72333edf42e9d3fa32581"
+      ],
+      "record_token_lengths": [
+        144,
+        218,
+        188
+      ],
+      "stream_id": "evaluation_nfcorpus_017",
+      "text_sha256": "636b2b7d49339a0933854f7aef6efb16a5c5e7be5c1e85966da2a75f7b76bc46"
+    },
+    {
+      "adjacent_similarities": [
+        0.810592770576477,
+        0.8320571184158325,
+        0.7595282793045044,
+        0.8276030421257019
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9627151051625239,
+        "mean_confidence": 1.0,
+        "observations": 41,
+        "ocr_words": 749,
+        "original_words": 801,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-806",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text_sha256": "a23745615a803f418316a4e37bc4425555f682599e97f1eacdea920f1f91a6e2"
+        },
+        {
+          "query_id": "PLAIN-1506",
+          "relevant_indices": [
+            1,
+            2
+          ],
+          "text_sha256": "b754e6401a70856cd417a73a139c8539b78c3925281a8356273fb4b1980b3f9d"
+        },
+        {
+          "query_id": "PLAIN-1050",
+          "relevant_indices": [
+            3,
+            4
+          ],
+          "text_sha256": "04ea62404fd2fcc3578c722248b23d007cb5054d5ea2d14a7fd1989c2a35ce37"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          572
+        ],
+        [
+          573,
+          1687
+        ],
+        [
+          1688,
+          3079
+        ],
+        [
+          3080,
+          4027
+        ],
+        [
+          4028,
+          5038
+        ]
+      ],
+      "record_ids": [
+        "MED-2324",
+        "MED-2510",
+        "MED-2519",
+        "MED-1928",
+        "MED-1933"
+      ],
+      "record_text_sha256": [
+        "aa55d08428bfdcd01d354363b8991901174afb10b715989b717d88b1e46d44aa",
+        "b56517440f2f77d882f919768648150f6e5aedccc6383d9697588eae9f8cc1e0",
+        "91f7561b7574aa5d10e5f9a05bb7339509685903e9364a94e708b20446e9de7d",
+        "be169c093ba42db8f3921bb51e4e918c56a2e6f231e409bf79445cb486075d81",
+        "5155c9bdbf74c7ca9b4384cf92aff538ab7fd8d894ee3f55acc0efdc2ff5f004"
+      ],
+      "record_token_lengths": [
+        111,
+        211,
+        254,
+        252,
+        179
+      ],
+      "stream_id": "evaluation_nfcorpus_018",
+      "text_sha256": "f137c369c2a600a944b71a938bcdd20e941e6dd608c77fd21212c9510b8a57ea"
+    },
+    {
+      "adjacent_similarities": [
+        0.7966153621673584,
+        0.8003593683242798,
+        0.8183279037475586,
+        0.8198580741882324
+      ],
+      "domain": "nfcorpus",
+      "ocr": {
+        "character_sequence_ratio": 0.9972959439158738,
+        "mean_confidence": 1.0,
+        "observations": 40,
+        "ocr_words": 703,
+        "original_words": 704,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "PLAIN-1721",
+          "relevant_indices": [
+            0,
+            4
+          ],
+          "text_sha256": "eceb2db26b50d9916de336ec736fe07525348daac872faaff3c7d998d51261ab"
+        },
+        {
+          "query_id": "PLAIN-956",
+          "relevant_indices": [
+            1,
+            2
+          ],
+          "text_sha256": "7bd832d39fb974901d546cdcae2949fe769cddcd167d6a460da40c42f9033fc8"
+        },
+        {
+          "query_id": "PLAIN-2830",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "59a8df63a45da3ef983594a4f6350fa87aaa8282342723df2e20d45a83c1c895"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          762
+        ],
+        [
+          763,
+          1769
+        ],
+        [
+          1770,
+          2782
+        ],
+        [
+          2783,
+          3884
+        ],
+        [
+          3885,
+          4990
+        ]
+      ],
+      "record_ids": [
+        "MED-1607",
+        "MED-3350",
+        "MED-3352",
+        "MED-4120",
+        "MED-1630"
+      ],
+      "record_text_sha256": [
+        "8e8f2e597ba7ce4810a580b7060db8f4f553b020a5d553c09cfa1031a900ce31",
+        "73a620f505f6329992c2dab9661c80f8e6e16532726fb921a2121ad4650a3457",
+        "cd2941387d92ba319aa7eade139755bef4875899bda14a0fb13b0973cd64826c",
+        "592c2032cd941b7a986df29674b9f160994e5738c5f85aa21d0933c3968677b3",
+        "2833b07e04fa2d123686368a5939ca18b07950a5742d4d0b1d3d62c23bcd3c5c"
+      ],
+      "record_token_lengths": [
+        181,
+        213,
+        179,
+        220,
+        228
+      ],
+      "stream_id": "evaluation_nfcorpus_019",
+      "text_sha256": "2b8ddf3c2dbe6f85913d78529d19bb5589864fa709e0a625d9febcbf73c13459"
+    },
+    {
+      "adjacent_similarities": [
+        0.7891408801078796,
+        0.8156041502952576
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9964243146603099,
+        "mean_confidence": 1.0,
+        "observations": 14,
+        "ocr_words": 311,
+        "original_words": 312,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "8475",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "f2b33aafd402208896839c69c671a1f7950fc1b32f63cb2401f47b88da84fa30"
+        },
+        {
+          "query_id": "3724",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "78336d990e9a99ac081e6bc9cb79d2868ad9c5a6e83d555a5ffaa033648c4a20"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          505
+        ],
+        [
+          506,
+          1330
+        ],
+        [
+          1331,
+          1678
+        ]
+      ],
+      "record_ids": [
+        "240562",
+        "481728",
+        "341146"
+      ],
+      "record_text_sha256": [
+        "654d2cd3358e71b737976635a4938c2f683cef5e9b1bdbd3fdfd9d0272f66f6b",
+        "8debc145405e7b6413127a0b37393e0ef490df0e6c76dc0f378a011f1f692395",
+        "b1200350362ad1e28d21c69cfa791a724dee70c44e51ba266007363015627e08"
+      ],
+      "record_token_lengths": [
+        109,
+        209,
+        92
+      ],
+      "stream_id": "evaluation_fiqa_000",
+      "text_sha256": "f6545e19cb77acadd6245048feb9348f0ab56714f0154963ef3f0891e16dad89"
+    },
+    {
+      "adjacent_similarities": [
+        0.847260594367981,
+        0.8263918161392212,
+        0.8278613686561584
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.997638167217761,
+        "mean_confidence": 1.0,
+        "observations": 18,
+        "ocr_words": 408,
+        "original_words": 408,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "4823",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text_sha256": "025b066c8d12b614d0f7f45bef3bda5524ba874d54fe5355dc765cee6159b343"
+        },
+        {
+          "query_id": "6252",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "9e834657d1b30c72f8c8a4bf1b6e76e316f9f8569d905c80ff82db0d1518e15e"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          774
+        ],
+        [
+          775,
+          1201
+        ],
+        [
+          1202,
+          1719
+        ],
+        [
+          1720,
+          2117
+        ]
+      ],
+      "record_ids": [
+        "104726",
+        "362919",
+        "561929",
+        "243268"
+      ],
+      "record_text_sha256": [
+        "790d5fdc98dccb36c7b30251c186e87f24549ba2d89302568efe7f42ab56cb47",
+        "f79b164b3dd9d9fe08e0a5eaff058f3c9f44c916e6b0f02d62a2be02c5650faa",
+        "6b279818fe6314b97d4f7aa56562b3265a7dde1547ef1f42490a4deea5dc6eea",
+        "44e48bf1088d763d3ae70e31bc6fdd8815a3a7deaf2b253eabde3425d948a89a"
+      ],
+      "record_token_lengths": [
+        231,
+        107,
+        111,
+        111
+      ],
+      "stream_id": "evaluation_fiqa_001",
+      "text_sha256": "b51432419d002e7c0cecc1840dcb3eeb2a2823ceb9ee8b175c1038e575ef76d1"
+    },
+    {
+      "adjacent_similarities": [
+        0.8570027947425842,
+        0.8114404082298279,
+        0.8088117837905884,
+        0.8406264185905457
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9978238792978383,
+        "mean_confidence": 1.0,
+        "observations": 29,
+        "ocr_words": 612,
+        "original_words": 613,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "9174",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "9589205aa0e85e04d79c296db9e0505487fadbdf25af85971381dd5ab67d74db"
+        },
+        {
+          "query_id": "4019",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "5254a9f91704724752d13e6497177d4ad7de764742c10bfe3bd87d7e97292cc7"
+        },
+        {
+          "query_id": "2857",
+          "relevant_indices": [
+            3,
+            4
+          ],
+          "text_sha256": "ee7456b51b52fc6ad30b91bb0b916634fc1452a3e02334b578cea929a8aaa027"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          383
+        ],
+        [
+          384,
+          756
+        ],
+        [
+          757,
+          1659
+        ],
+        [
+          1660,
+          2640
+        ],
+        [
+          2641,
+          3446
+        ]
+      ],
+      "record_ids": [
+        "535317",
+        "431652",
+        "6881",
+        "233732",
+        "501384"
+      ],
+      "record_text_sha256": [
+        "37a27078caa90dfb50abd61c6ff39ff80bdc591b678a03fbabd274b1e241353d",
+        "3b9fb38b845bef993fdbe0ac13adf43b8cff244e15b65537fccbe0891dc0d03c",
+        "e53942a3649c3d3d7b0a101fd22a85f46bb1b0af324321a92c08ca0a02e8a715",
+        "de5914af77926843489468f7418ec234d16d0f2789ab27ad4234f3eb63680f16",
+        "abbd3e8360d41bb4436de48b3721b8214973f45a6a643a75803546e4c414be87"
+      ],
+      "record_token_lengths": [
+        86,
+        84,
+        194,
+        187,
+        173
+      ],
+      "stream_id": "evaluation_fiqa_002",
+      "text_sha256": "44fcd57b26722d393031a96d27386cfe7c5570607852b331423464fc694974f0"
+    },
+    {
+      "adjacent_similarities": [
+        0.8378552794456482,
+        0.8305739164352417,
+        0.8443681001663208
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9989185848910861,
+        "mean_confidence": 1.0,
+        "observations": 27,
+        "ocr_words": 607,
+        "original_words": 607,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "6221",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "0cb573fea11c85a3e24f5e6bfa4dd7919ef4b16934793b9de72e7990ff3d6da8"
+        },
+        {
+          "query_id": "5853",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "a5f4c448e2fb3cc16c61fe82299778688efe9817dcaa8ec80770503d4442abd5"
+        },
+        {
+          "query_id": "10462",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "b12168c24383809cd6671529a45f7cbdcac8263a232f363b1cd0932f9094c5a3"
+        },
+        {
+          "query_id": "8974",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "51f300c02603a05c18b98f1a2c4a1c5d08ba0f7fe7beef37becbac35b6a9677f"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          997
+        ],
+        [
+          998,
+          1358
+        ],
+        [
+          1359,
+          2441
+        ],
+        [
+          2442,
+          3236
+        ]
+      ],
+      "record_ids": [
+        "76414",
+        "476663",
+        "8266",
+        "134931"
+      ],
+      "record_text_sha256": [
+        "171ebdfd7d9724b3b93d302bf50ae606aff1bbaffe01e0828715a68c12496240",
+        "d25d3f9dd082678f797ae21f5d5336156317dafb7a0e00c2a0d1d24a2155c926",
+        "f036a204fd9e3e2787b790a5727565b1465c789a1fee3df42122703d4388460b",
+        "10616e6d8e5da5ace10678d06174afad8dee2086232bdb01973d79fce0a8f66b"
+      ],
+      "record_token_lengths": [
+        233,
+        85,
+        236,
+        188
+      ],
+      "stream_id": "evaluation_fiqa_003",
+      "text_sha256": "8154447b5d70dcc524e3811e3ddbf1d9a7286f66e39c7162df1f955caafd2072"
+    },
+    {
+      "adjacent_similarities": [
+        0.8227828741073608,
+        0.7961125373840332
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9964353113860348,
+        "mean_confidence": 1.0,
+        "observations": 20,
+        "ocr_words": 412,
+        "original_words": 412,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "3394",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "d5f7290a92909979ca23fcc896981cbccb72d98ab8d3c4b86dd7b79b127e2bcb"
+        },
+        {
+          "query_id": "2549",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "84d9551b971cb71bddb5b9dc1802d681a5e5c3f8bf55f87dff0e294c20a58477"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          675
+        ],
+        [
+          676,
+          1587
+        ],
+        [
+          1588,
+          2384
+        ]
+      ],
+      "record_ids": [
+        "129319",
+        "445971",
+        "58451"
+      ],
+      "record_text_sha256": [
+        "1383d056397de91483e0b7aa8c585bf4b4f47f48939617c598d313bfde21e32c",
+        "d76641f848fcfb8ef32f049d3a2ecfcca4c67636d18f245c86564e1a70abe094",
+        "975c92011341da2abcea91fe88de629552787ba3be323222eff40631dc1a56eb"
+      ],
+      "record_token_lengths": [
+        143,
+        224,
+        206
+      ],
+      "stream_id": "evaluation_fiqa_004",
+      "text_sha256": "f1dec3b2eb70357459acf350659a81b6c31e11ba96a9f02bc5983c1a48fdda89"
+    },
+    {
+      "adjacent_similarities": [
+        0.7817614674568176,
+        0.8191640377044678,
+        0.8499292135238647,
+        0.7526519298553467,
+        0.7802322506904602
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9966375252185609,
+        "mean_confidence": 1.0,
+        "observations": 37,
+        "ocr_words": 772,
+        "original_words": 772,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "3909",
+          "relevant_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "text_sha256": "b058b9145ed2c753bbc20fd2faf37ebe56b477d9e126367c87bde77e660b70ef"
+        },
+        {
+          "query_id": "11039",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "1954e19824f5660ef4d24d32ff0c1e70d5ddd0648b1af240b82226812abbd5b4"
+        },
+        {
+          "query_id": "7992",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "5f3b15a6531afc2fc73684a7e89e732be79f0228cccb1efebb59eb5d4f15241e"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          273
+        ],
+        [
+          274,
+          1426
+        ],
+        [
+          1427,
+          2133
+        ],
+        [
+          2134,
+          2990
+        ],
+        [
+          2991,
+          3580
+        ],
+        [
+          3581,
+          4463
+        ]
+      ],
+      "record_ids": [
+        "200690",
+        "404352",
+        "404356",
+        "312248",
+        "53544",
+        "264476"
+      ],
+      "record_text_sha256": [
+        "463b363b7c64ad9539a2d76611196cd85ab41bf0c2682d532c04b06b28524f4c",
+        "63981c2a396290ebcd6126a9cd519e461bcd8dfab6973827359b5a37088314e9",
+        "ff450f27e7205373665f7113bbf549102336c25033c60d7085b01e168e015f8b",
+        "485a01e33cb1434a37558773bbfe5210c0d5819134bdbd1243cfd3fd8a042cdb",
+        "daf64631878ab602b4472b49916a0a4c5adc82d3fecdf601df66c959c95a8d3b",
+        "3a8c669ff1fa73c55fac8fad9af6e66b2f8b2f6f38b27fa8ae7b9fe327c3c2d2"
+      ],
+      "record_token_lengths": [
+        66,
+        256,
+        170,
+        184,
+        128,
+        169
+      ],
+      "stream_id": "evaluation_fiqa_005",
+      "text_sha256": "969a8626c1c127f3cb5ee325e4873e13922fe5e4740cbc8e05eeb8d3b16ce98e"
+    },
+    {
+      "adjacent_similarities": [
+        0.8594108819961548,
+        0.800082266330719,
+        0.8344448804855347,
+        0.7390941381454468,
+        0.7482724785804749
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9935593632276096,
+        "mean_confidence": 1.0,
+        "observations": 34,
+        "ocr_words": 695,
+        "original_words": 696,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "5185",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "9ddc8bf89e884626adf9a42dfab8e7d860c12f7e12bfd48794c6e720260684fb"
+        },
+        {
+          "query_id": "7702",
+          "relevant_indices": [
+            2,
+            3
+          ],
+          "text_sha256": "eba485045e97dd30a6fd5074a727d862501948687a503c4b5d969a0fe37b9ed1"
+        },
+        {
+          "query_id": "4845",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "8a402320fe3dd21c587cc7bfa75789c7eec482c0a533ed7179db0b75516323cf"
+        },
+        {
+          "query_id": "9871",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "c192026f3ba98570a6002669480cea8552be38071ff5c0aa0f34a3f2eb5a78b0"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          862
+        ],
+        [
+          863,
+          1310
+        ],
+        [
+          1311,
+          1992
+        ],
+        [
+          1993,
+          2372
+        ],
+        [
+          2373,
+          3241
+        ],
+        [
+          3242,
+          4117
+        ]
+      ],
+      "record_ids": [
+        "210236",
+        "317354",
+        "387277",
+        "558924",
+        "339928",
+        "448890"
+      ],
+      "record_text_sha256": [
+        "caaf4e009496b0cfb1ad4ef79bad1bb99b38ecd0ec59d8e1f4aa55bf9806743b",
+        "33f539563cbade5d4c7cea247b3b34a7c9c3d082520e98ee40f93d1af23731d0",
+        "d644d6b006c946450634863634f8b40c15ef15bed77ebf70155964ddb4519f53",
+        "b3e96dc2d1dc0c77c5f7f85cee9b65f043b52ca0713a124b5d921dbdcb5a6f09",
+        "98bb45d9b5a39cd8ef76b7350339e67a1498ea6c838dcbdba2c8c0faa276a347",
+        "279d629c96292479c6c9fb0e2887a8b07bb5613ab716528c838d8e9479c9830f"
+      ],
+      "record_token_lengths": [
+        183,
+        98,
+        151,
+        83,
+        184,
+        186
+      ],
+      "stream_id": "evaluation_fiqa_006",
+      "text_sha256": "300795c1c80e65b86f4df2f5972da9851b7212b987da150f7e3472e21291a302"
+    },
+    {
+      "adjacent_similarities": [
+        0.8126590251922607,
+        0.8015187382698059,
+        0.7803817391395569
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9981408799834744,
+        "mean_confidence": 0.9761904761904762,
+        "observations": 21,
+        "ocr_words": 413,
+        "original_words": 413,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "3683",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text_sha256": "ce9e8b10813c8479691b03e23a00a03f90ecc787e9fa70af6cf3f8fa03e25e94"
+        },
+        {
+          "query_id": "10039",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "7eb33e0a203b91e4414f37c4a7cba7d0633625535fb51038613a84901d4b1924"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          534
+        ],
+        [
+          535,
+          1131
+        ],
+        [
+          1132,
+          1690
+        ],
+        [
+          1691,
+          2421
+        ]
+      ],
+      "record_ids": [
+        "105973",
+        "276975",
+        "185909",
+        "67785"
+      ],
+      "record_text_sha256": [
+        "da74459d8789d936a0f267c8dd80e1a7da3064bd3b9907ef546305f8976ffb84",
+        "45e08ed875b503fd107935fd6b681820833eeb871201168ec4146eceb65a72d4",
+        "46c3443b62af21fa7d5b861fd83053c3ec257f181a64837be276121d9e745af7",
+        "b9055149f6dc00661f8043c8f9785b92c4a971d4134df2f56f4d07c30b4efb2b"
+      ],
+      "record_token_lengths": [
+        128,
+        126,
+        119,
+        156
+      ],
+      "stream_id": "evaluation_fiqa_007",
+      "text_sha256": "fbf7653172cdccdfdd50589de615dc51cbd24d7890725394922d2e2dd48c4269"
+    },
+    {
+      "adjacent_similarities": [
+        0.841610848903656,
+        0.765884518623352,
+        0.7968067526817322,
+        0.7885160446166992,
+        0.8191704750061035
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9975028812908183,
+        "mean_confidence": 1.0,
+        "observations": 42,
+        "ocr_words": 935,
+        "original_words": 935,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "2075",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "0bb95a0121862a6d1270f0ed67106c150cf18bba14bb03f4cf6ac45812f9d6c6"
+        },
+        {
+          "query_id": "9633",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "389efeb4b0bcba735d7b8f0ba6956057b6965fbac3e0d21514e9dcce86ed8061"
+        },
+        {
+          "query_id": "1306",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "7ec16ad4ed361f7e3b63db5f88fbc72e941648b16e703a1e071bb4d6b9617bde"
+        },
+        {
+          "query_id": "8855",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "f64a1d885637f0ff8f8a9000a1daa6b460126fd13de03f2505e67281dd4984c2"
+        },
+        {
+          "query_id": "8102",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "7f1e4a7d109187ee36ccadc2ab83248615b6777157d8144f440d4c8cecf77ad5"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          750
+        ],
+        [
+          751,
+          1382
+        ],
+        [
+          1383,
+          2234
+        ],
+        [
+          2235,
+          3227
+        ],
+        [
+          3228,
+          4161
+        ],
+        [
+          4162,
+          5206
+        ]
+      ],
+      "record_ids": [
+        "170042",
+        "359580",
+        "534418",
+        "167684",
+        "208165",
+        "552707"
+      ],
+      "record_text_sha256": [
+        "b7e51ce07288e442edc63d73b8af7f70267fd8d4c01fb6e623f961e8e4521fe6",
+        "682a44a83089c6b42dca53c90e4701298b3a627f3c83a8fad005c6f9a0576094",
+        "606cd07fccd7d42d9d8b18ad73a41c2a0aa993e8790cd14407fafee5a6513eda",
+        "3778a7a358c48420d55dc38c8ddec316908128340e507e66aaa632c1834192ee",
+        "33f690251716dbe83d3912af180a9bf6159e20d327393c6e0c8a177fa90db7f3",
+        "529c77123e8d94d17cc56874b1aeb6d2001cb7b16d4fad3717a64601744546d4"
+      ],
+      "record_token_lengths": [
+        161,
+        128,
+        173,
+        197,
+        222,
+        256
+      ],
+      "stream_id": "evaluation_fiqa_008",
+      "text_sha256": "ad38534c3c08aff5fa2a50e871b83c401daa591be417091c548dd7ed48e3239f"
+    },
+    {
+      "adjacent_similarities": [
+        0.8364149332046509,
+        0.8144590854644775,
+        0.8226174116134644,
+        0.8133689165115356,
+        0.8078187108039856
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9981412639405205,
+        "mean_confidence": 1.0,
+        "observations": 36,
+        "ocr_words": 784,
+        "original_words": 785,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "5206",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "b0e1d37550a1f6cde8352cca04ef86594fe4ce579da1fdb545e6db2b106a77b4"
+        },
+        {
+          "query_id": "6005",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "1bebd989998bcec5b5dc19e4f81bdbbea446626e5be3d5457e1b532e75382247"
+        },
+        {
+          "query_id": "2790",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "6080eab8d570a2137f9483814e6f05c0273d1eee585ec34dee32ec0ee494ead9"
+        },
+        {
+          "query_id": "10462",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "b12168c24383809cd6671529a45f7cbdcac8263a232f363b1cd0932f9094c5a3"
+        },
+        {
+          "query_id": "3724",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "78336d990e9a99ac081e6bc9cb79d2868ad9c5a6e83d555a5ffaa033648c4a20"
+        },
+        {
+          "query_id": "3369",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "37e303a18a2d97e596c9425f044dcba1328ce19e1ec7e28ad64ad055fa34d325"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          894
+        ],
+        [
+          895,
+          2000
+        ],
+        [
+          2001,
+          2758
+        ],
+        [
+          2759,
+          3590
+        ],
+        [
+          3591,
+          3892
+        ],
+        [
+          3893,
+          4303
+        ]
+      ],
+      "record_ids": [
+        "28230",
+        "384626",
+        "100483",
+        "204035",
+        "508921",
+        "163834"
+      ],
+      "record_text_sha256": [
+        "ce6a37f53108bec22cd9c1ec5f6cd35bfd7bfd3ecdc838f1831e9d78b1ade982",
+        "2ce15057632acebf5df07c56bf2ecb26dbd32731e852f538b618e437de724578",
+        "b744f03bdfcc959411d2f2202fe61a6995a0047eb8a6b6e697481ed53817c7ce",
+        "c29be9d120870170512cfc5a0020fa433e75b09e5211351d7f2d7a920d6ed1c9",
+        "095d32acd09acc86bce662661dfe6631fd5c9eb610e8bcc49109c9bd5f3f4ad9",
+        "92e282ff001f67c3188cb1ca262cdf4a11395fb46dada4dd5dbe2a6f984cc840"
+      ],
+      "record_token_lengths": [
+        244,
+        252,
+        193,
+        189,
+        68,
+        99
+      ],
+      "stream_id": "evaluation_fiqa_009",
+      "text_sha256": "2981e999bf0633cfe7ec6b5ed8b3da65861a6f5c06af815c5349bf01cf72886f"
+    },
+    {
+      "adjacent_similarities": [
+        0.7439693212509155,
+        0.7730858325958252,
+        0.7735385894775391,
+        0.7727763652801514
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9604818569120024,
+        "mean_confidence": 1.0,
+        "observations": 27,
+        "ocr_words": 584,
+        "original_words": 624,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "4306",
+          "relevant_indices": [
+            0,
+            1,
+            2
+          ],
+          "text_sha256": "c9de12d4a73de6d2583dfcec2c9fee0fdb5f46322acbce6e857e4e0025d9be20"
+        },
+        {
+          "query_id": "10136",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "87bd2cba46b6c121847038a32d43da7e830890ee104e361ebe673601c7da7ce4"
+        },
+        {
+          "query_id": "9403",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "91c4e3aceebfa0e9fdc23def7ee3f62fc48f4459b4af23a70c36867ea373b7bd"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          506
+        ],
+        [
+          507,
+          1405
+        ],
+        [
+          1406,
+          2004
+        ],
+        [
+          2005,
+          2825
+        ],
+        [
+          2826,
+          3278
+        ]
+      ],
+      "record_ids": [
+        "233718",
+        "450694",
+        "221435",
+        "290930",
+        "6666"
+      ],
+      "record_text_sha256": [
+        "05db712ca0052e3cdfb9aefbc913e2e25e1ead5ae91bd7d66567e61dc11c2bc9",
+        "10465ec64b604e7552d04aed15a40a8395696de22696bf00b1307279cc1cd649",
+        "435d25d4a2d84b10b119c8da09c3300ac9806004cba313574c19eb32bb913ce7",
+        "847b4e7c06f6b8b9973f53195b4eb88daf28511f0a049ad7ce90d77a7de7a125",
+        "1aa34b225427e5b81759e3d85bfd7e44b4909c82d6f0c2fc7d10ca6ff07c838d"
+      ],
+      "record_token_lengths": [
+        105,
+        248,
+        123,
+        175,
+        99
+      ],
+      "stream_id": "evaluation_fiqa_010",
+      "text_sha256": "a7d71bf0a8a514fe71e0e80b86ed227b9222a6be9db4a2448e8b46785bf7bcc8"
+    },
+    {
+      "adjacent_similarities": [
+        0.838946521282196,
+        0.7915554642677307,
+        0.8513457775115967
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9941236068895644,
+        "mean_confidence": 1.0,
+        "observations": 21,
+        "ocr_words": 466,
+        "original_words": 467,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "659",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "ae458f9b8c5bd1541432036eaac4b5504002b011ffcab14aa2db973982c3bb42"
+        },
+        {
+          "query_id": "5862",
+          "relevant_indices": [
+            2,
+            3
+          ],
+          "text_sha256": "041f74dbf043eac90c0cd2bf58cf7a04742aba9f0402e7c51753156af4b17fe2"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          356
+        ],
+        [
+          357,
+          787
+        ],
+        [
+          788,
+          1740
+        ],
+        [
+          1741,
+          2468
+        ]
+      ],
+      "record_ids": [
+        "439467",
+        "264297",
+        "130209",
+        "269898"
+      ],
+      "record_text_sha256": [
+        "a17b79b2d7a5a4dc9806b50705218bbe92da153eb2c1ed6e42c101c79310efba",
+        "03ebb5361afd7fd2775819ccb54cfaaf1a7547fb8e9912fe89f1322988813b4a",
+        "c7875e8be97ccd92c5d707d1470878bb2b7b07d8edaa8ecd649f64b4bbdd920c",
+        "75f75fce190411e032aa4fe3551c42d51b4ca69e6b65fd27e0db035e56ed5bbe"
+      ],
+      "record_token_lengths": [
+        68,
+        102,
+        237,
+        165
+      ],
+      "stream_id": "evaluation_fiqa_011",
+      "text_sha256": "59aef46f30a517e7b9ec789a16847bdb03822c344aff43549e81fb4946b20209"
+    },
+    {
+      "adjacent_similarities": [
+        0.7972385883331299,
+        0.828522801399231
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9920649566340654,
+        "mean_confidence": 1.0,
+        "observations": 22,
+        "ocr_words": 499,
+        "original_words": 499,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "9115",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "dbd1ab3099e3de860717f434616fcc8af7335868bd8c9942cd36f55b30820710"
+        },
+        {
+          "query_id": "8544",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "c88af6364eb43f0d4efdf5079a09eba4e49e0bad45cb1f07bd6a4e9027fe7339"
+        },
+        {
+          "query_id": "8332",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "b46bf94f900353c91330757cda20e4cbee05f0d86018ced34ec8001ef7aa591e"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          866
+        ],
+        [
+          867,
+          1753
+        ],
+        [
+          1754,
+          2712
+        ]
+      ],
+      "record_ids": [
+        "422467",
+        "267113",
+        "328794"
+      ],
+      "record_text_sha256": [
+        "b8140252b0e1043648ad163b3f97fe1bc6fc93dae7b84d9fbf5e817f4cb8edf8",
+        "bf2155c5a0d93c0dd8ed113f4f882822eefd5d6d44236b20c678a878bba22360",
+        "c0756d4850e40557cd9f9da256b33c3f6dfeb092339408dbb702803d72dc0e46"
+      ],
+      "record_token_lengths": [
+        184,
+        203,
+        237
+      ],
+      "stream_id": "evaluation_fiqa_012",
+      "text_sha256": "a5b901ccae13fee45a223bd4e9def71155af1b9841c6fc53b09a069711153d70"
+    },
+    {
+      "adjacent_similarities": [
+        0.7521529197692871,
+        0.8098100423812866,
+        0.7774615287780762,
+        0.8728433847427368,
+        0.846523106098175
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9782372143634385,
+        "mean_confidence": 0.981081081081081,
+        "observations": 37,
+        "ocr_words": 840,
+        "original_words": 865,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "4125",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "a66bb6422be0f8a7f8ce83f77d00697f738b6b746f841ae0ae7c76ac503fa2fb"
+        },
+        {
+          "query_id": "1310",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "c73cc3d725fc13add69fd3757118a523f06b24de4c255872c95019180f9e2e23"
+        },
+        {
+          "query_id": "104",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "3cdf67bcf73045f3e348ae9e9c282dd20b30718517eaf4800d089d75b24fc7e1"
+        },
+        {
+          "query_id": "6110",
+          "relevant_indices": [
+            3,
+            5
+          ],
+          "text_sha256": "2bf9292bbcaf58307d5eda94d67876769c9247b6796769927bd2abbd5a729694"
+        },
+        {
+          "query_id": "8635",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "f4f7050b24a2a1e0cb1c27837338a142d86af20d236fb8762abec9a720c1df2f"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          958
+        ],
+        [
+          959,
+          1781
+        ],
+        [
+          1782,
+          2546
+        ],
+        [
+          2547,
+          3168
+        ],
+        [
+          3169,
+          3898
+        ],
+        [
+          3899,
+          4523
+        ]
+      ],
+      "record_ids": [
+        "344648",
+        "535651",
+        "575869",
+        "320450",
+        "67107",
+        "118039"
+      ],
+      "record_text_sha256": [
+        "e579cf6e7c4c9cc4885758505bea904956dd80ff8774ca9eed9d31c7998c2b62",
+        "e67ccbd5f456dc86da99e4853dc3dbb0c60a4696a8d3d81dc46468c88f96ac80",
+        "796f18352ed1797a47574a0d6914643af35c5b5c7d88ea588f582b59e5082d58",
+        "b705216825bdea45c3f0245169a660f517020ae1c136fd55d4e5a776cb025201",
+        "565d7be44405d540f8b422aa085d6519fa7361388dbec6f5ca2831598d74a708",
+        "fa6699a0395152d53ea43b9cded40177182fde03d437babcbe3c0f3c1660670e"
+      ],
+      "record_token_lengths": [
+        190,
+        178,
+        159,
+        142,
+        193,
+        169
+      ],
+      "stream_id": "evaluation_fiqa_013",
+      "text_sha256": "4d0bdfabfaa6cd0df81923a68e75005ca5081853956c7b1f38a8b0efe6529b1f"
+    },
+    {
+      "adjacent_similarities": [
+        0.7991936206817627,
+        0.846028208732605
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9989944695827049,
+        "mean_confidence": 1.0,
+        "observations": 17,
+        "ocr_words": 335,
+        "original_words": 335,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "9487",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "264bd5998e4034bb116a21af08225e3bc1b29b4b59690d9c2ed60460783b4933"
+        },
+        {
+          "query_id": "6635",
+          "relevant_indices": [
+            1,
+            2
+          ],
+          "text_sha256": "91a27dc036ec2fa604d7c87ff526999e96f65fa55034b8df2524cf05876589c5"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          420
+        ],
+        [
+          421,
+          989
+        ],
+        [
+          990,
+          1989
+        ]
+      ],
+      "record_ids": [
+        "165544",
+        "3656",
+        "587137"
+      ],
+      "record_text_sha256": [
+        "5fde10a1dbc82b454508011da520eddcb42982b20367a7e7ef3de5494df77d32",
+        "8fc45a7abbe7bf248d323860c339b04f0b0a71d83b409bc597d56f183eea6bb5",
+        "7efd65e8ad3d77a279543b178bbfc24043b474cb95947d19f6f941ba2873a392"
+      ],
+      "record_token_lengths": [
+        89,
+        104,
+        190
+      ],
+      "stream_id": "evaluation_fiqa_014",
+      "text_sha256": "ab88e59ef2221fc5b32ee3cd6252f354465fad9d46fff36a8469c19acbafe96b"
+    },
+    {
+      "adjacent_similarities": [
+        0.7809029221534729,
+        0.85941481590271,
+        0.8433561325073242,
+        0.8122162222862244
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9843922821678751,
+        "mean_confidence": 1.0,
+        "observations": 32,
+        "ocr_words": 766,
+        "original_words": 784,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "9108",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "bcc48f708802081c862db95d915c3b0c88c306a61bdd97a77f56bcb2b4a814b0"
+        },
+        {
+          "query_id": "7141",
+          "relevant_indices": [
+            1
+          ],
+          "text_sha256": "4011322e61d1f5471ac77fa84c708e7bd4fb4b4148ed57d6e05c5b472c12932e"
+        },
+        {
+          "query_id": "9060",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "ce765e778d4aa20d0816716c4b3bfc520ed8e92eff0141348be0b678fb1ed088"
+        },
+        {
+          "query_id": "8937",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "d90585bdcd66209f3a636aa9fb95c3e5da4fc036da7f56043ebad0d4567163b9"
+        },
+        {
+          "query_id": "6625",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "d5e30c55e48044c916fedf2f0c35f9eb4a62f3428286553fdf25f780a35dd01f"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          572
+        ],
+        [
+          573,
+          1241
+        ],
+        [
+          1242,
+          2012
+        ],
+        [
+          2013,
+          2903
+        ],
+        [
+          2904,
+          4021
+        ]
+      ],
+      "record_ids": [
+        "472585",
+        "255927",
+        "40447",
+        "469888",
+        "88892"
+      ],
+      "record_text_sha256": [
+        "923646bf9240db1c23fdebd27651310f9acc50177da86d30cdaa86d41fe015c8",
+        "f6abd607abc1a03701f991cffe7b55d0c9c6e1f37021c559c273121442fd9eed",
+        "6b663be74eb0a468a7ded89f74dba41ae5ea085155460669ec04cd6875ab9e77",
+        "a0bebe57a42e39898f894bdbd2deff9fdd9db28fddfbae84cf08a72ba9bccdb8",
+        "6d63e20098f08ad74c2c1a08ca76ea692df3c6b4f024fa1c31abfe05987543db"
+      ],
+      "record_token_lengths": [
+        135,
+        167,
+        196,
+        249,
+        249
+      ],
+      "stream_id": "evaluation_fiqa_015",
+      "text_sha256": "0c362abbf85f19052bf332039a3b008dd438276b0d9db1ecb69ac5774ab6f088"
+    },
+    {
+      "adjacent_similarities": [
+        0.808573842048645,
+        0.8188635110855103,
+        0.8109415769577026,
+        0.8040889501571655
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.99895751889497,
+        "mean_confidence": 1.0,
+        "observations": 30,
+        "ocr_words": 714,
+        "original_words": 714,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "5993",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "6ce1b9792b5b871c6688452bea9607560356214c8b56f90c0119952da93b1e14"
+        },
+        {
+          "query_id": "5782",
+          "relevant_indices": [
+            1,
+            3
+          ],
+          "text_sha256": "e115cad05429305e7db58bb325dc84406c6ae2199cd99a4ead70f349fd3ac444"
+        },
+        {
+          "query_id": "5511",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "0e9c2472465c32ade79fde87036db8ea31bb1d6f65efeacd0f3cd84acfd424c7"
+        },
+        {
+          "query_id": "6005",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "1bebd989998bcec5b5dc19e4f81bdbbea446626e5be3d5457e1b532e75382247"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          622
+        ],
+        [
+          623,
+          1107
+        ],
+        [
+          1108,
+          2053
+        ],
+        [
+          2054,
+          2796
+        ],
+        [
+          2797,
+          3837
+        ]
+      ],
+      "record_ids": [
+        "55084",
+        "448614",
+        "169893",
+        "595455",
+        "414288"
+      ],
+      "record_text_sha256": [
+        "f7bd43853fb40f3115bc642e89f852756c1ca1dd182e01925e3294098b3a9938",
+        "734714fa4252d0fc3347dc651f45108e272f871d446c193ffb3756e511444bb9",
+        "87aae26d1e92380255b13b537971f2c26f812200681535dc661fd46a1362814d",
+        "22e6747be4a34ac54f2ac7a6c7d6a041bf367e6c8553fa2afbc186eb7b32b3d6",
+        "b0af08783eb441b609cc438c6b0170a34919c7fe7030d2adcd5a3918ebe822ae"
+      ],
+      "record_token_lengths": [
+        163,
+        101,
+        208,
+        170,
+        208
+      ],
+      "stream_id": "evaluation_fiqa_016",
+      "text_sha256": "be3150e5b16338caf0f1638235850070b8d9b0a5d8848a132487c781d21486d0"
+    },
+    {
+      "adjacent_similarities": [
+        0.8198424577713013,
+        0.8368350267410278,
+        0.8173346519470215,
+        0.7993392944335938
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.992475899365154,
+        "mean_confidence": 0.9794117647058823,
+        "observations": 34,
+        "ocr_words": 770,
+        "original_words": 775,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "8974",
+          "relevant_indices": [
+            0
+          ],
+          "text_sha256": "51f300c02603a05c18b98f1a2c4a1c5d08ba0f7fe7beef37becbac35b6a9677f"
+        },
+        {
+          "query_id": "2895",
+          "relevant_indices": [
+            1,
+            3
+          ],
+          "text_sha256": "0f1e463f6b3d0391ccc5d2e3f911dcfa848216646444bdb395fe68579005b93f"
+        },
+        {
+          "query_id": "4523",
+          "relevant_indices": [
+            2
+          ],
+          "text_sha256": "c770d5fab03f593af57270dafd8e3175a2d73fd62945cd3e4383d75dae5c2a2f"
+        },
+        {
+          "query_id": "5080",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "dd532194ecfc5e8a86d1cc99d1aa9a25c4be2533425d68b1b0056707233a2794"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          784
+        ],
+        [
+          785,
+          1746
+        ],
+        [
+          1747,
+          2794
+        ],
+        [
+          2795,
+          3706
+        ],
+        [
+          3707,
+          4241
+        ]
+      ],
+      "record_ids": [
+        "170625",
+        "521996",
+        "393009",
+        "328691",
+        "256055"
+      ],
+      "record_text_sha256": [
+        "5adef450b8b6ff96352e5bce054ca10b9856d19cce70973d50510307e96d4951",
+        "924f893f7a2bc3eb108d1d80a46a9b5c7ae98443cb49ac6d72f45f477f8608b5",
+        "7093f63c0ea0aac79cee11435ec861d9a186895db46d6fa64fd3d6ce7496b3a0",
+        "1b11a48cee48b7eb21d82bd142eeac531b1de1290ae2d3836fe72b17c757f39c",
+        "f9ee8f7bc18205924c63ca267f9372d3ba736d033ff1a7ce5eb9939f66a3bfec"
+      ],
+      "record_token_lengths": [
+        180,
+        188,
+        212,
+        204,
+        135
+      ],
+      "stream_id": "evaluation_fiqa_017",
+      "text_sha256": "a57addf7838a02fd919766888610ccf38a3ff9dab0d1be4c2773696743cfac9c"
+    },
+    {
+      "adjacent_similarities": [
+        0.8631818294525146,
+        0.8581982851028442,
+        0.8295900821685791,
+        0.767452597618103,
+        0.7963922619819641
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.99860529986053,
+        "mean_confidence": 1.0,
+        "observations": 37,
+        "ocr_words": 822,
+        "original_words": 824,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "1393",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "76377dcaa935e53a4e4b0057faea5856a8c72d9f198b778463345b3d072ea2c9"
+        },
+        {
+          "query_id": "1676",
+          "relevant_indices": [
+            2,
+            3
+          ],
+          "text_sha256": "6d0742e325a54f2cd09e18b709470d6a00834c215d350955f735fdf43dd314fe"
+        },
+        {
+          "query_id": "3357",
+          "relevant_indices": [
+            4
+          ],
+          "text_sha256": "500c1e1ef7df59cdb3fbf9eb00efa969960496dd83f9a66d419bbaa8cb88b5e8"
+        },
+        {
+          "query_id": "2903",
+          "relevant_indices": [
+            5
+          ],
+          "text_sha256": "1b2dbb7e8949e35b4122ee56c2e5dc5f9da0ff123f341162a0f8b2038814712c"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          394
+        ],
+        [
+          395,
+          1524
+        ],
+        [
+          1525,
+          2418
+        ],
+        [
+          2419,
+          2808
+        ],
+        [
+          2809,
+          3968
+        ],
+        [
+          3969,
+          4657
+        ]
+      ],
+      "record_ids": [
+        "220022",
+        "352640",
+        "234436",
+        "394871",
+        "209974",
+        "527776"
+      ],
+      "record_text_sha256": [
+        "d0d1ff2e304a615c059900996f4c657b667b7efb7dd0136d1d6b0a45bbe0f719",
+        "9022ccc2776e353d670fa60dce23de6b8f487a386f2ebb0f1830dc572171db43",
+        "79bf5a2102e1a91299f65007d4dd912833b52ba417b7ac480c80c0c9fae617bd",
+        "1d3e187c433fc1e75923b00111b61935fc2997d8acda62278c2198f9150aa6dd",
+        "740cc5512fdf373b29f4be817b8d239e6ff231a72dada54733c813c25d0c2215",
+        "7dcf69398f085280dd7bdaa7ed905bb16bc366aa283c04af1b12756fffcbe114"
+      ],
+      "record_token_lengths": [
+        92,
+        247,
+        207,
+        90,
+        234,
+        134
+      ],
+      "stream_id": "evaluation_fiqa_018",
+      "text_sha256": "57069b8f68e3a71b0733383f716154cb8959d8756c2597871b9fd9941b07bd62"
+    },
+    {
+      "adjacent_similarities": [
+        0.7656784653663635,
+        0.7906245589256287,
+        0.8473469018936157,
+        0.7874615788459778
+      ],
+      "domain": "fiqa",
+      "ocr": {
+        "character_sequence_ratio": 0.9959781671933352,
+        "mean_confidence": 1.0,
+        "observations": 28,
+        "ocr_words": 633,
+        "original_words": 634,
+        "pages": 1,
+        "uncontained_observations": 0
+      },
+      "queries": [
+        {
+          "query_id": "5206",
+          "relevant_indices": [
+            0,
+            1
+          ],
+          "text_sha256": "b0e1d37550a1f6cde8352cca04ef86594fe4ce579da1fdb545e6db2b106a77b4"
+        },
+        {
+          "query_id": "11039",
+          "relevant_indices": [
+            2,
+            4
+          ],
+          "text_sha256": "1954e19824f5660ef4d24d32ff0c1e70d5ddd0648b1af240b82226812abbd5b4"
+        },
+        {
+          "query_id": "5993",
+          "relevant_indices": [
+            3
+          ],
+          "text_sha256": "6ce1b9792b5b871c6688452bea9607560356214c8b56f90c0119952da93b1e14"
+        }
+      ],
+      "record_char_spans": [
+        [
+          0,
+          452
+        ],
+        [
+          453,
+          1224
+        ],
+        [
+          1225,
+          2120
+        ],
+        [
+          2121,
+          2631
+        ],
+        [
+          2632,
+          3476
+        ]
+      ],
+      "record_ids": [
+        "201982",
+        "287157",
+        "293531",
+        "367375",
+        "79363"
+      ],
+      "record_text_sha256": [
+        "a5df962d8786fa05b930d1e29d929e241631935d8cf7bc12f9afbcaa3658fc30",
+        "e4a8f3f8941658e87ec0859bce572e885644cf6a5ee613cdcedb2499951472fb",
+        "adca0028b7a7859425877aa57d307f30a49fba9b697d5f0624f1ab32b2b5d63a",
+        "d1637baa2830bf02fa8b6d1bb94e185298f2609afdb0b48ad7e8224f27107772",
+        "8a61344173a24ca260614dae469124816dc69fe125ee914f21323a5a016137c5"
+      ],
+      "record_token_lengths": [
+        102,
+        175,
+        197,
+        116,
+        188
+      ],
+      "stream_id": "evaluation_fiqa_019",
+      "text_sha256": "c3e8bb72e33eb16ad6e79dfff92da48155a1182ff07c9fdec9ff31fbaa85c239"
+    }
+  ]
+}

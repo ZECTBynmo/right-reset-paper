@@ -39,6 +39,7 @@ uv run --extra experiment python -m experiments.audit_independent_adjacency_cont
 uv run --extra experiment python -m experiments.audit_qwen3_application_runtime
 uv run --extra experiment python -m experiments.summarize_native_atom_sweep \
   --output-dir tmp/native_atom_sweep_check
+uv run python -m experiments.audit_public_release
 ```
 
 The first audit covers the frozen flattened-original, primary OCR, and degraded
@@ -50,7 +51,8 @@ cross-condition audit.
 
 The source records come from BEIR SciFact, NFCorpus, and FiQA. Dataset URLs and
 MD5 hashes are pinned in `experiments/open_record_benchmark_protocol_v2.json`.
-Raw archives are not committed. Extract them under:
+Raw archives, source text, rendered pages, and OCR transcriptions are not
+committed. Extract the archives under:
 
 ```text
 data/beir/scifact/
@@ -58,9 +60,10 @@ data/beir/nfcorpus/
 data/beir/fiqa/
 ```
 
-The released `results/ocr_curation_corpora/` and
-`results/independent_adjacency_v1/` directories preserve the exact stream
-membership, record order, text, joins, and hashes used in the paper.
+The text-free manifests in `results/corpus_manifests/` preserve exact stream
+membership, record order, structural metadata, and SHA-256 hashes. The saved
+score and metric artifacts remain directly auditable without reconstructing
+the text. See `DATA_PROVENANCE.md` for source licenses and release scope.
 
 To recreate Apple Vision OCR, compile the included Swift helper and then run
 the corpus builder:
@@ -69,6 +72,14 @@ the corpus builder:
 mkdir -p tmp/pdfs
 swiftc experiments/vision_ocr.swift -o tmp/pdfs/vision_ocr
 uv run --extra experiment python -m experiments.build_ocr_curation_corpus --help
+```
+
+The builders recreate the ignored local corpus files under
+`results/ocr_curation_corpora/` and `results/independent_adjacency_v1/`.
+Release maintainers with those files can regenerate the public manifests with:
+
+```bash
+uv run python -m experiments.prepare_public_artifacts
 ```
 
 ## Full model reruns

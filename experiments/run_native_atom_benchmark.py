@@ -34,8 +34,8 @@ from experiments.run_cut_damage import (
     stable_hash,
     write_csv,
 )
-from right_reset_atomizer.hidden import HFHiddenBackend, model_num_hidden_layers
-from right_reset_atomizer.right_reset import RightResetConfig, right_reset_boundary_strengths
+from right_reset.hidden import HFHiddenBackend, model_num_hidden_layers
+from right_reset.right_reset import RightResetConfig, right_reset_boundary_strengths
 
 
 MODEL = "Qwen/Qwen3-4B-Base"

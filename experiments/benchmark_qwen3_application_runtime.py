@@ -15,12 +15,12 @@ from typing import Any
 
 import torch
 
-from experiments.run_hidden_record_boundary import stream_candidate_edges
+from experiments.application_utils import stream_candidate_edges
 from experiments.run_ocr_curation_benchmark import load_ocr_streams
 from experiments.run_open_record_benchmark import open_segments
-from experiments.run_qasper_retrieval import CHUNKER_MODEL, CHUNKER_REVISION, encode_offsets, resolved_device
-from right_reset_atomizer.hidden import HFHiddenBackend
-from right_reset_atomizer.right_reset import RightResetConfig, right_reset_boundary_strengths
+from experiments.model_utils import CHUNKER_MODEL, CHUNKER_REVISION, encode_offsets, resolved_device
+from right_reset.hidden import HFHiddenBackend
+from right_reset.right_reset import RightResetConfig, right_reset_boundary_strengths
 
 
 PROTOCOL_PATH = Path("experiments/qwen3_application_runtime_protocol_v1.json")
