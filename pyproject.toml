@@ -11,7 +11,7 @@ license = "MIT"
 keywords = ["chunking", "language-models", "segmentation", "hidden-states"]
 dependencies = [
   "torch>=2.1",
-  "transformers>=4.40",
+  "transformers>=4.51,<5",
 ]
 
 [project.urls]
@@ -28,6 +28,9 @@ experiment = [
   "pillow>=10.0",
   "reportlab>=4.0",
   "sentence-transformers>=3.0",
+]
+apple-llm = [
+  "mlx-lm==0.29.1; platform_system == 'Darwin' and platform_machine == 'arm64'",
 ]
 
 [project.scripts]

@@ -1,0 +1,3382 @@
+{
+  "evaluation_fiqa_000": {
+    "diagnostics": {
+      "accepted_scores": 63,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.5547445255474452,
+      "partition_f1": 0.6710774329846044,
+      "partition_purity": 0.8491484184914841,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.6607970407336664,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      47,
+      127,
+      200,
+      275
+    ],
+    "spans": [
+      [
+        0,
+        48
+      ],
+      [
+        48,
+        128
+      ],
+      [
+        128,
+        201
+      ],
+      [
+        201,
+        276
+      ],
+      [
+        276,
+        411
+      ]
+    ]
+  },
+  "evaluation_fiqa_001": {
+    "diagnostics": {
+      "accepted_scores": 85,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.8003565062388592,
+      "partition_f1": 0.7949729422955485,
+      "partition_purity": 0.7896613190730838,
+      "predicted_chunks": 4.0,
+      "record_reconstruction_f1": 0.7184172003271102,
+      "tolerant_f1_8": 0.3333333333333333
+    },
+    "selected_edges": [
+      63,
+      223,
+      407
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        224
+      ],
+      [
+        224,
+        408
+      ],
+      [
+        408,
+        561
+      ]
+    ]
+  },
+  "evaluation_fiqa_002": {
+    "diagnostics": {
+      "accepted_scores": 110,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": 1.0,
+      "exact_f1": 0.22222222222222224,
+      "partition_completeness": 0.7034482758620689,
+      "partition_f1": 0.7474137931034482,
+      "partition_purity": 0.7972413793103448,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.7139956708065196,
+      "tolerant_f1_8": 0.22222222222222224
+    },
+    "selected_edges": [
+      63,
+      279,
+      363,
+      431,
+      591
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        280
+      ],
+      [
+        280,
+        364
+      ],
+      [
+        364,
+        432
+      ],
+      [
+        432,
+        592
+      ],
+      [
+        592,
+        725
+      ]
+    ]
+  },
+  "evaluation_fiqa_003": {
+    "diagnostics": {
+      "accepted_scores": 121,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 3.0,
+      "count_signed_bias": 3.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.553306342780027,
+      "partition_f1": 0.6305253811743016,
+      "partition_purity": 0.7327935222672065,
+      "predicted_chunks": 7.0,
+      "record_reconstruction_f1": 0.5556681307403235,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      87,
+      135,
+      189,
+      251,
+      438,
+      687
+    ],
+    "spans": [
+      [
+        0,
+        88
+      ],
+      [
+        88,
+        136
+      ],
+      [
+        136,
+        190
+      ],
+      [
+        190,
+        252
+      ],
+      [
+        252,
+        439
+      ],
+      [
+        439,
+        688
+      ],
+      [
+        688,
+        741
+      ]
+    ]
+  },
+  "evaluation_fiqa_004": {
+    "diagnostics": {
+      "accepted_scores": 90,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": 1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6655052264808362,
+      "partition_f1": 0.6646330046899046,
+      "partition_purity": 0.6637630662020906,
+      "predicted_chunks": 4.0,
+      "record_reconstruction_f1": 0.5951556374458775,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      63,
+      199,
+      502
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        200
+      ],
+      [
+        200,
+        503
+      ],
+      [
+        503,
+        574
+      ]
+    ]
+  },
+  "evaluation_fiqa_005": {
+    "diagnostics": {
+      "accepted_scores": 163,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.16666666666666666,
+      "clean_unit_yield_90": 0.16666666666666666,
+      "count_mae": 3.0,
+      "count_signed_bias": 3.0,
+      "exact_f1": 0.15384615384615385,
+      "partition_completeness": 0.635523613963039,
+      "partition_f1": 0.6925338205097233,
+      "partition_purity": 0.7607802874743327,
+      "predicted_chunks": 9.0,
+      "record_reconstruction_f1": 0.6919876795547951,
+      "tolerant_f1_8": 0.3076923076923077
+    },
+    "selected_edges": [
+      63,
+      125,
+      443,
+      544,
+      600,
+      676,
+      743,
+      879
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        126
+      ],
+      [
+        126,
+        444
+      ],
+      [
+        444,
+        545
+      ],
+      [
+        545,
+        601
+      ],
+      [
+        601,
+        677
+      ],
+      [
+        677,
+        744
+      ],
+      [
+        744,
+        880
+      ],
+      [
+        880,
+        974
+      ]
+    ]
+  },
+  "evaluation_fiqa_006": {
+    "diagnostics": {
+      "accepted_scores": 132,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": -1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7392776523702032,
+      "partition_f1": 0.6892694656165544,
+      "partition_purity": 0.6455981941309256,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.6468134215248126,
+      "tolerant_f1_8": 0.22222222222222224
+    },
+    "selected_edges": [
+      135,
+      287,
+      599,
+      791
+    ],
+    "spans": [
+      [
+        0,
+        136
+      ],
+      [
+        136,
+        288
+      ],
+      [
+        288,
+        600
+      ],
+      [
+        600,
+        792
+      ],
+      [
+        792,
+        886
+      ]
+    ]
+  },
+  "evaluation_fiqa_007": {
+    "diagnostics": {
+      "accepted_scores": 88,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.25,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 4.0,
+      "count_signed_bias": 4.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6011342155009451,
+      "partition_f1": 0.7170890387955436,
+      "partition_purity": 0.888468809073724,
+      "predicted_chunks": 8.0,
+      "record_reconstruction_f1": 0.7489524189557668,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      103,
+      151,
+      231,
+      289,
+      359,
+      415,
+      479
+    ],
+    "spans": [
+      [
+        0,
+        104
+      ],
+      [
+        104,
+        152
+      ],
+      [
+        152,
+        232
+      ],
+      [
+        232,
+        290
+      ],
+      [
+        290,
+        360
+      ],
+      [
+        360,
+        416
+      ],
+      [
+        416,
+        480
+      ],
+      [
+        480,
+        529
+      ]
+    ]
+  },
+  "evaluation_fiqa_008": {
+    "diagnostics": {
+      "accepted_scores": 197,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 3.0,
+      "count_signed_bias": 3.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.630377524143986,
+      "partition_f1": 0.6978059657812781,
+      "partition_purity": 0.781387181738367,
+      "predicted_chunks": 9.0,
+      "record_reconstruction_f1": 0.6824836822439432,
+      "tolerant_f1_8": 0.15384615384615385
+    },
+    "selected_edges": [
+      55,
+      207,
+      349,
+      480,
+      544,
+      655,
+      711,
+      999
+    ],
+    "spans": [
+      [
+        0,
+        56
+      ],
+      [
+        56,
+        208
+      ],
+      [
+        208,
+        350
+      ],
+      [
+        350,
+        481
+      ],
+      [
+        481,
+        545
+      ],
+      [
+        545,
+        656
+      ],
+      [
+        656,
+        712
+      ],
+      [
+        712,
+        1000
+      ],
+      [
+        1000,
+        1139
+      ]
+    ]
+  },
+  "evaluation_fiqa_009": {
+    "diagnostics": {
+      "accepted_scores": 167,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.16666666666666666,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6864244741873805,
+      "partition_f1": 0.7397689580516534,
+      "partition_purity": 0.8021032504780115,
+      "predicted_chunks": 8.0,
+      "record_reconstruction_f1": 0.6925459240464303,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      159,
+      207,
+      447,
+      623,
+      743,
+      791,
+      919
+    ],
+    "spans": [
+      [
+        0,
+        160
+      ],
+      [
+        160,
+        208
+      ],
+      [
+        208,
+        448
+      ],
+      [
+        448,
+        624
+      ],
+      [
+        624,
+        744
+      ],
+      [
+        744,
+        792
+      ],
+      [
+        792,
+        920
+      ],
+      [
+        920,
+        1046
+      ]
+    ]
+  },
+  "evaluation_fiqa_010": {
+    "diagnostics": {
+      "accepted_scores": 120,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.8133333333333334,
+      "partition_f1": 0.7335373537353735,
+      "partition_purity": 0.668,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.650497686434848,
+      "tolerant_f1_8": 0.25
+    },
+    "selected_edges": [
+      63,
+      127,
+      199,
+      479
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        128
+      ],
+      [
+        128,
+        200
+      ],
+      [
+        200,
+        480
+      ],
+      [
+        480,
+        750
+      ]
+    ]
+  },
+  "evaluation_fiqa_011": {
+    "diagnostics": {
+      "accepted_scores": 99,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": -1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.867595818815331,
+      "partition_f1": 0.6953295010000127,
+      "partition_purity": 0.5801393728222997,
+      "predicted_chunks": 3.0,
+      "record_reconstruction_f1": 0.7169404783256632,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      52,
+      231
+    ],
+    "spans": [
+      [
+        0,
+        53
+      ],
+      [
+        53,
+        232
+      ],
+      [
+        232,
+        574
+      ]
+    ]
+  },
+  "evaluation_fiqa_012": {
+    "diagnostics": {
+      "accepted_scores": 99,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.3333333333333333,
+      "clean_unit_yield_90": 0.3333333333333333,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7824,
+      "partition_f1": 0.8503394957983194,
+      "partition_purity": 0.9312,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.8791762280981406,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      167,
+      215,
+      359,
+      447
+    ],
+    "spans": [
+      [
+        0,
+        168
+      ],
+      [
+        168,
+        216
+      ],
+      [
+        216,
+        360
+      ],
+      [
+        360,
+        448
+      ],
+      [
+        448,
+        625
+      ]
+    ]
+  },
+  "evaluation_fiqa_013": {
+    "diagnostics": {
+      "accepted_scores": 166,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 5.0,
+      "count_signed_bias": 5.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.5746124031007752,
+      "partition_f1": 0.6795553988428189,
+      "partition_purity": 0.8313953488372093,
+      "predicted_chunks": 11.0,
+      "record_reconstruction_f1": 0.683438840576729,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      50,
+      163,
+      306,
+      383,
+      460,
+      550,
+      743,
+      823,
+      895,
+      983
+    ],
+    "spans": [
+      [
+        0,
+        51
+      ],
+      [
+        51,
+        164
+      ],
+      [
+        164,
+        307
+      ],
+      [
+        307,
+        384
+      ],
+      [
+        384,
+        461
+      ],
+      [
+        461,
+        551
+      ],
+      [
+        551,
+        744
+      ],
+      [
+        744,
+        824
+      ],
+      [
+        824,
+        896
+      ],
+      [
+        896,
+        984
+      ],
+      [
+        984,
+        1032
+      ]
+    ]
+  },
+  "evaluation_fiqa_014": {
+    "diagnostics": {
+      "accepted_scores": 58,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": -1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.9347258485639687,
+      "partition_f1": 0.7758835475008106,
+      "partition_purity": 0.6631853785900783,
+      "predicted_chunks": 2.0,
+      "record_reconstruction_f1": 0.6916296538540454,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      63
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        383
+      ]
+    ]
+  },
+  "evaluation_fiqa_015": {
+    "diagnostics": {
+      "accepted_scores": 164,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7048192771084337,
+      "partition_f1": 0.6904770243765761,
+      "partition_purity": 0.6767068273092369,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.6746214070577992,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      191,
+      386,
+      663,
+      815
+    ],
+    "spans": [
+      [
+        0,
+        192
+      ],
+      [
+        192,
+        387
+      ],
+      [
+        387,
+        664
+      ],
+      [
+        664,
+        816
+      ],
+      [
+        816,
+        996
+      ]
+    ]
+  },
+  "evaluation_fiqa_016": {
+    "diagnostics": {
+      "accepted_scores": 131,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": 1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6517647058823529,
+      "partition_f1": 0.6621836798662627,
+      "partition_purity": 0.6729411764705883,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.5914898204718088,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      63,
+      391,
+      527,
+      663,
+      775
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        392
+      ],
+      [
+        392,
+        528
+      ],
+      [
+        528,
+        664
+      ],
+      [
+        664,
+        776
+      ],
+      [
+        776,
+        850
+      ]
+    ]
+  },
+  "evaluation_fiqa_017": {
+    "diagnostics": {
+      "accepted_scores": 137,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 7,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 3.0,
+      "count_signed_bias": 3.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6608695652173913,
+      "partition_f1": 0.75098814229249,
+      "partition_purity": 0.8695652173913043,
+      "predicted_chunks": 8.0,
+      "record_reconstruction_f1": 0.7544434041073091,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      55,
+      191,
+      335,
+      455,
+      631,
+      759,
+      871
+    ],
+    "spans": [
+      [
+        0,
+        56
+      ],
+      [
+        56,
+        192
+      ],
+      [
+        192,
+        336
+      ],
+      [
+        336,
+        456
+      ],
+      [
+        456,
+        632
+      ],
+      [
+        632,
+        760
+      ],
+      [
+        760,
+        872
+      ],
+      [
+        872,
+        920
+      ]
+    ]
+  },
+  "evaluation_fiqa_018": {
+    "diagnostics": {
+      "accepted_scores": 159,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.3333333333333333,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 3.0,
+      "count_signed_bias": 3.0,
+      "exact_f1": 0.15384615384615385,
+      "partition_completeness": 0.75,
+      "partition_f1": 0.8146237864077671,
+      "partition_purity": 0.8914342629482072,
+      "predicted_chunks": 9.0,
+      "record_reconstruction_f1": 0.7906094160814449,
+      "tolerant_f1_8": 0.15384615384615385
+    },
+    "selected_edges": [
+      119,
+      338,
+      463,
+      511,
+      567,
+      615,
+      830,
+      943
+    ],
+    "spans": [
+      [
+        0,
+        120
+      ],
+      [
+        120,
+        339
+      ],
+      [
+        339,
+        464
+      ],
+      [
+        464,
+        512
+      ],
+      [
+        512,
+        568
+      ],
+      [
+        568,
+        616
+      ],
+      [
+        616,
+        831
+      ],
+      [
+        831,
+        944
+      ],
+      [
+        944,
+        1004
+      ]
+    ]
+  },
+  "evaluation_fiqa_019": {
+    "diagnostics": {
+      "accepted_scores": 119,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "fiqa",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": -1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7467866323907455,
+      "partition_f1": 0.6810582209256424,
+      "partition_purity": 0.6259640102827764,
+      "predicted_chunks": 4.0,
+      "record_reconstruction_f1": 0.6185229601125857,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      191,
+      543,
+      655
+    ],
+    "spans": [
+      [
+        0,
+        192
+      ],
+      [
+        192,
+        544
+      ],
+      [
+        544,
+        656
+      ],
+      [
+        656,
+        778
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_000": {
+    "diagnostics": {
+      "accepted_scores": 82,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.5915221579961464,
+      "partition_f1": 0.6700575857526969,
+      "partition_purity": 0.7726396917148363,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.5972567776252574,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      63,
+      167,
+      394,
+      454
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        168
+      ],
+      [
+        168,
+        395
+      ],
+      [
+        395,
+        455
+      ],
+      [
+        455,
+        519
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_001": {
+    "diagnostics": {
+      "accepted_scores": 106,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.3333333333333333,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 3.0,
+      "count_signed_bias": 3.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.5852601156069365,
+      "partition_f1": 0.7107135448495485,
+      "partition_purity": 0.9046242774566474,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.7132397535445296,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      144,
+      295,
+      367,
+      436,
+      503
+    ],
+    "spans": [
+      [
+        0,
+        145
+      ],
+      [
+        145,
+        296
+      ],
+      [
+        296,
+        368
+      ],
+      [
+        368,
+        437
+      ],
+      [
+        437,
+        504
+      ],
+      [
+        504,
+        692
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_002": {
+    "diagnostics": {
+      "accepted_scores": 169,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.16666666666666666,
+      "clean_unit_yield_90": 0.16666666666666666,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.838475499092559,
+      "partition_f1": 0.811307019233694,
+      "partition_purity": 0.7858439201451906,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.7664149548311591,
+      "tolerant_f1_8": 0.20000000000000004
+    },
+    "selected_edges": [
+      127,
+      199,
+      327,
+      657,
+      815
+    ],
+    "spans": [
+      [
+        0,
+        128
+      ],
+      [
+        128,
+        200
+      ],
+      [
+        200,
+        328
+      ],
+      [
+        328,
+        658
+      ],
+      [
+        658,
+        816
+      ],
+      [
+        816,
+        1102
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_003": {
+    "diagnostics": {
+      "accepted_scores": 101,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.6666666666666666,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 3.0,
+      "count_signed_bias": 3.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6587183308494784,
+      "partition_f1": 0.7675716905271542,
+      "partition_purity": 0.9195230998509687,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.7486153925042339,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      63,
+      135,
+      207,
+      268,
+      519
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        136
+      ],
+      [
+        136,
+        208
+      ],
+      [
+        208,
+        269
+      ],
+      [
+        269,
+        520
+      ],
+      [
+        520,
+        671
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_004": {
+    "diagnostics": {
+      "accepted_scores": 142,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6451282051282051,
+      "partition_f1": 0.6591745424093791,
+      "partition_purity": 0.6738461538461539,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.571615119862755,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      58,
+      391,
+      463,
+      615,
+      911
+    ],
+    "spans": [
+      [
+        0,
+        59
+      ],
+      [
+        59,
+        392
+      ],
+      [
+        392,
+        464
+      ],
+      [
+        464,
+        616
+      ],
+      [
+        616,
+        912
+      ],
+      [
+        912,
+        975
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_005": {
+    "diagnostics": {
+      "accepted_scores": 128,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": 1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.679814385150812,
+      "partition_f1": 0.7191605553524667,
+      "partition_purity": 0.7633410672853829,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.6357261621741006,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      55,
+      143,
+      327,
+      528,
+      796
+    ],
+    "spans": [
+      [
+        0,
+        56
+      ],
+      [
+        56,
+        144
+      ],
+      [
+        144,
+        328
+      ],
+      [
+        328,
+        529
+      ],
+      [
+        529,
+        797
+      ],
+      [
+        797,
+        862
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_006": {
+    "diagnostics": {
+      "accepted_scores": 71,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": 1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7572614107883817,
+      "partition_f1": 0.7715109534645072,
+      "partition_purity": 0.7863070539419087,
+      "predicted_chunks": 4.0,
+      "record_reconstruction_f1": 0.6731946144430845,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      52,
+      248,
+      431
+    ],
+    "spans": [
+      [
+        0,
+        53
+      ],
+      [
+        53,
+        249
+      ],
+      [
+        249,
+        432
+      ],
+      [
+        432,
+        482
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_007": {
+    "diagnostics": {
+      "accepted_scores": 133,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": 1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6956043956043956,
+      "partition_f1": 0.7069545838776609,
+      "partition_purity": 0.7186813186813187,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.663258131400094,
+      "tolerant_f1_8": 0.22222222222222224
+    },
+    "selected_edges": [
+      63,
+      302,
+      551,
+      775,
+      855
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        303
+      ],
+      [
+        303,
+        552
+      ],
+      [
+        552,
+        776
+      ],
+      [
+        776,
+        856
+      ],
+      [
+        856,
+        910
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_008": {
+    "diagnostics": {
+      "accepted_scores": 195,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.16666666666666666,
+      "clean_unit_yield_90": 0.16666666666666666,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.16666666666666666,
+      "partition_completeness": 0.7786499215070644,
+      "partition_f1": 0.7962942054426924,
+      "partition_purity": 0.814756671899529,
+      "predicted_chunks": 8.0,
+      "record_reconstruction_f1": 0.7473944442043124,
+      "tolerant_f1_8": 0.5
+    },
+    "selected_edges": [
+      124,
+      183,
+      399,
+      479,
+      822,
+      1127,
+      1175
+    ],
+    "spans": [
+      [
+        0,
+        125
+      ],
+      [
+        125,
+        184
+      ],
+      [
+        184,
+        400
+      ],
+      [
+        400,
+        480
+      ],
+      [
+        480,
+        823
+      ],
+      [
+        823,
+        1128
+      ],
+      [
+        1128,
+        1176
+      ],
+      [
+        1176,
+        1274
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_009": {
+    "diagnostics": {
+      "accepted_scores": 139,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7610619469026548,
+      "partition_f1": 0.7115811392092934,
+      "partition_purity": 0.668141592920354,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.6704680325517631,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      54,
+      127,
+      366,
+      447,
+      815
+    ],
+    "spans": [
+      [
+        0,
+        55
+      ],
+      [
+        55,
+        128
+      ],
+      [
+        128,
+        367
+      ],
+      [
+        367,
+        448
+      ],
+      [
+        448,
+        816
+      ],
+      [
+        816,
+        904
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_010": {
+    "diagnostics": {
+      "accepted_scores": 123,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.25,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 3.0,
+      "count_signed_bias": 3.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6455696202531646,
+      "partition_f1": 0.754916917494743,
+      "partition_purity": 0.9088607594936708,
+      "predicted_chunks": 7.0,
+      "record_reconstruction_f1": 0.7744051644941751,
+      "tolerant_f1_8": 0.2222222222222222
+    },
+    "selected_edges": [
+      55,
+      208,
+      351,
+      423,
+      503,
+      647
+    ],
+    "spans": [
+      [
+        0,
+        56
+      ],
+      [
+        56,
+        209
+      ],
+      [
+        209,
+        352
+      ],
+      [
+        352,
+        424
+      ],
+      [
+        424,
+        504
+      ],
+      [
+        504,
+        648
+      ],
+      [
+        648,
+        790
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_011": {
+    "diagnostics": {
+      "accepted_scores": 154,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.16666666666666666,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.20000000000000004,
+      "partition_completeness": 0.8098522167487685,
+      "partition_f1": 0.7993735374193021,
+      "partition_purity": 0.7891625615763547,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.713656861110782,
+      "tolerant_f1_8": 0.20000000000000004
+    },
+    "selected_edges": [
+      190,
+      520,
+      607,
+      826,
+      965
+    ],
+    "spans": [
+      [
+        0,
+        191
+      ],
+      [
+        191,
+        521
+      ],
+      [
+        521,
+        608
+      ],
+      [
+        608,
+        827
+      ],
+      [
+        827,
+        966
+      ],
+      [
+        966,
+        1015
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_012": {
+    "diagnostics": {
+      "accepted_scores": 142,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6292246520874751,
+      "partition_f1": 0.6832879976458937,
+      "partition_purity": 0.7475149105367793,
+      "predicted_chunks": 7.0,
+      "record_reconstruction_f1": 0.6421270859139204,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      62,
+      311,
+      391,
+      471,
+      545,
+      887
+    ],
+    "spans": [
+      [
+        0,
+        63
+      ],
+      [
+        63,
+        312
+      ],
+      [
+        312,
+        392
+      ],
+      [
+        392,
+        472
+      ],
+      [
+        472,
+        546
+      ],
+      [
+        546,
+        888
+      ],
+      [
+        888,
+        1006
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_013": {
+    "diagnostics": {
+      "accepted_scores": 90,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6716171617161716,
+      "partition_f1": 0.6529611294462779,
+      "partition_purity": 0.6353135313531353,
+      "predicted_chunks": 4.0,
+      "record_reconstruction_f1": 0.5704979379968675,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      55,
+      205,
+      294
+    ],
+    "spans": [
+      [
+        0,
+        56
+      ],
+      [
+        56,
+        206
+      ],
+      [
+        206,
+        295
+      ],
+      [
+        295,
+        606
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_014": {
+    "diagnostics": {
+      "accepted_scores": 130,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.25,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6841517857142857,
+      "partition_f1": 0.7622558190545002,
+      "partition_purity": 0.8604910714285714,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.7716885041230372,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      151,
+      311,
+      463,
+      701,
+      846
+    ],
+    "spans": [
+      [
+        0,
+        152
+      ],
+      [
+        152,
+        312
+      ],
+      [
+        312,
+        464
+      ],
+      [
+        464,
+        702
+      ],
+      [
+        702,
+        847
+      ],
+      [
+        847,
+        896
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_015": {
+    "diagnostics": {
+      "accepted_scores": 126,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6864608076009501,
+      "partition_f1": 0.7132801408987428,
+      "partition_purity": 0.7422802850356295,
+      "predicted_chunks": 7.0,
+      "record_reconstruction_f1": 0.668362372810985,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      63,
+      223,
+      519,
+      599,
+      679,
+      758
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        224
+      ],
+      [
+        224,
+        520
+      ],
+      [
+        520,
+        600
+      ],
+      [
+        600,
+        680
+      ],
+      [
+        680,
+        759
+      ],
+      [
+        759,
+        842
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_016": {
+    "diagnostics": {
+      "accepted_scores": 70,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7925636007827789,
+      "partition_f1": 0.7257208874637493,
+      "partition_purity": 0.6692759295499021,
+      "predicted_chunks": 3.0,
+      "record_reconstruction_f1": 0.6834935118610952,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      143,
+      439
+    ],
+    "spans": [
+      [
+        0,
+        144
+      ],
+      [
+        144,
+        440
+      ],
+      [
+        440,
+        511
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_017": {
+    "diagnostics": {
+      "accepted_scores": 76,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": 1.0,
+      "exact_f1": 0.4,
+      "partition_completeness": 0.7418181818181818,
+      "partition_f1": 0.8019656019656018,
+      "partition_purity": 0.8727272727272727,
+      "predicted_chunks": 4.0,
+      "record_reconstruction_f1": 0.7665228585944698,
+      "tolerant_f1_8": 0.4
+    },
+    "selected_edges": [
+      71,
+      143,
+      431
+    ],
+    "spans": [
+      [
+        0,
+        72
+      ],
+      [
+        72,
+        144
+      ],
+      [
+        144,
+        432
+      ],
+      [
+        432,
+        550
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_018": {
+    "diagnostics": {
+      "accepted_scores": 152,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7340637450199203,
+      "partition_f1": 0.6908214841782295,
+      "partition_purity": 0.6523904382470119,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.6726902176374743,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      159,
+      367,
+      439,
+      671
+    ],
+    "spans": [
+      [
+        0,
+        160
+      ],
+      [
+        160,
+        368
+      ],
+      [
+        368,
+        440
+      ],
+      [
+        440,
+        672
+      ],
+      [
+        672,
+        1004
+      ]
+    ]
+  },
+  "evaluation_nfcorpus_019": {
+    "diagnostics": {
+      "accepted_scores": 152,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "nfcorpus",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7551420176297747,
+      "partition_f1": 0.7452189950590813,
+      "partition_purity": 0.7355533790401567,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.7014038025442673,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      135,
+      519,
+      678,
+      838
+    ],
+    "spans": [
+      [
+        0,
+        136
+      ],
+      [
+        136,
+        520
+      ],
+      [
+        520,
+        679
+      ],
+      [
+        679,
+        839
+      ],
+      [
+        839,
+        1021
+      ]
+    ]
+  },
+  "evaluation_scifact_000": {
+    "diagnostics": {
+      "accepted_scores": 189,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.3333333333333333,
+      "clean_unit_yield_90": 0.16666666666666666,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.8496835443037974,
+      "partition_f1": 0.814245724318285,
+      "partition_purity": 0.7816455696202531,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.7726013935106488,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      296,
+      535,
+      848,
+      1076,
+      1215
+    ],
+    "spans": [
+      [
+        0,
+        297
+      ],
+      [
+        297,
+        536
+      ],
+      [
+        536,
+        849
+      ],
+      [
+        849,
+        1077
+      ],
+      [
+        1077,
+        1216
+      ],
+      [
+        1216,
+        1264
+      ]
+    ]
+  },
+  "evaluation_scifact_001": {
+    "diagnostics": {
+      "accepted_scores": 86,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.3333333333333333,
+      "clean_unit_yield_90": 0.3333333333333333,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7003257328990228,
+      "partition_f1": 0.7673390259524518,
+      "partition_purity": 0.8485342019543974,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.7121924552015262,
+      "tolerant_f1_8": 0.3333333333333333
+    },
+    "selected_edges": [
+      182,
+      247,
+      311,
+      558
+    ],
+    "spans": [
+      [
+        0,
+        183
+      ],
+      [
+        183,
+        248
+      ],
+      [
+        248,
+        312
+      ],
+      [
+        312,
+        559
+      ],
+      [
+        559,
+        614
+      ]
+    ]
+  },
+  "evaluation_scifact_002": {
+    "diagnostics": {
+      "accepted_scores": 84,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.3333333333333333,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.616580310880829,
+      "partition_f1": 0.7152331606217616,
+      "partition_purity": 0.8514680483592401,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.7666216982797708,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      129,
+      207,
+      295,
+      439
+    ],
+    "spans": [
+      [
+        0,
+        130
+      ],
+      [
+        130,
+        208
+      ],
+      [
+        208,
+        296
+      ],
+      [
+        296,
+        440
+      ],
+      [
+        440,
+        579
+      ]
+    ]
+  },
+  "evaluation_scifact_003": {
+    "diagnostics": {
+      "accepted_scores": 167,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 0.0,
+      "count_signed_bias": 0.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7186654643823264,
+      "partition_f1": 0.697309772288278,
+      "partition_purity": 0.6771866546438232,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.6588124807527135,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      57,
+      342,
+      607,
+      655,
+      999
+    ],
+    "spans": [
+      [
+        0,
+        58
+      ],
+      [
+        58,
+        343
+      ],
+      [
+        343,
+        608
+      ],
+      [
+        608,
+        656
+      ],
+      [
+        656,
+        1000
+      ],
+      [
+        1000,
+        1109
+      ]
+    ]
+  },
+  "evaluation_scifact_004": {
+    "diagnostics": {
+      "accepted_scores": 192,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 3.0,
+      "count_signed_bias": 3.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6677215189873418,
+      "partition_f1": 0.6850599311941682,
+      "partition_purity": 0.7033227848101266,
+      "predicted_chunks": 9.0,
+      "record_reconstruction_f1": 0.6152641760373256,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      55,
+      119,
+      167,
+      550,
+      599,
+      732,
+      975,
+      1215
+    ],
+    "spans": [
+      [
+        0,
+        56
+      ],
+      [
+        56,
+        120
+      ],
+      [
+        120,
+        168
+      ],
+      [
+        168,
+        551
+      ],
+      [
+        551,
+        600
+      ],
+      [
+        600,
+        733
+      ],
+      [
+        733,
+        976
+      ],
+      [
+        976,
+        1216
+      ],
+      [
+        1216,
+        1264
+      ]
+    ]
+  },
+  "evaluation_scifact_005": {
+    "diagnostics": {
+      "accepted_scores": 156,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.2,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": 1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7612781954887218,
+      "partition_f1": 0.7889034006789728,
+      "partition_purity": 0.818609022556391,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.7448484443652682,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      55,
+      375,
+      526,
+      677,
+      847
+    ],
+    "spans": [
+      [
+        0,
+        56
+      ],
+      [
+        56,
+        376
+      ],
+      [
+        376,
+        527
+      ],
+      [
+        527,
+        678
+      ],
+      [
+        678,
+        848
+      ],
+      [
+        848,
+        1064
+      ]
+    ]
+  },
+  "evaluation_scifact_006": {
+    "diagnostics": {
+      "accepted_scores": 166,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6431159420289855,
+      "partition_f1": 0.6889626638610061,
+      "partition_purity": 0.7418478260869565,
+      "predicted_chunks": 7.0,
+      "record_reconstruction_f1": 0.6480323009873731,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      63,
+      143,
+      255,
+      559,
+      831,
+      991
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        144
+      ],
+      [
+        144,
+        256
+      ],
+      [
+        256,
+        560
+      ],
+      [
+        560,
+        832
+      ],
+      [
+        832,
+        992
+      ],
+      [
+        992,
+        1104
+      ]
+    ]
+  },
+  "evaluation_scifact_007": {
+    "diagnostics": {
+      "accepted_scores": 82,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.5606060606060606,
+      "partition_f1": 0.6497933884297521,
+      "partition_purity": 0.7727272727272727,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.6488093845588617,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      71,
+      247,
+      415,
+      467
+    ],
+    "spans": [
+      [
+        0,
+        72
+      ],
+      [
+        72,
+        248
+      ],
+      [
+        248,
+        416
+      ],
+      [
+        416,
+        468
+      ],
+      [
+        468,
+        528
+      ]
+    ]
+  },
+  "evaluation_scifact_008": {
+    "diagnostics": {
+      "accepted_scores": 133,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.25,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 3.0,
+      "count_signed_bias": 3.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7364425162689805,
+      "partition_f1": 0.8217854641178597,
+      "partition_purity": 0.9295010845986985,
+      "predicted_chunks": 7.0,
+      "record_reconstruction_f1": 0.8318300778533357,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      150,
+      230,
+      463,
+      623,
+      702,
+      863
+    ],
+    "spans": [
+      [
+        0,
+        151
+      ],
+      [
+        151,
+        231
+      ],
+      [
+        231,
+        464
+      ],
+      [
+        464,
+        624
+      ],
+      [
+        624,
+        703
+      ],
+      [
+        703,
+        864
+      ],
+      [
+        864,
+        922
+      ]
+    ]
+  },
+  "evaluation_scifact_009": {
+    "diagnostics": {
+      "accepted_scores": 127,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.5,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7222222222222222,
+      "partition_f1": 0.7936622543120738,
+      "partition_purity": 0.8807870370370371,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.7921477607241811,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      214,
+      367,
+      527,
+      606,
+      687
+    ],
+    "spans": [
+      [
+        0,
+        215
+      ],
+      [
+        215,
+        368
+      ],
+      [
+        368,
+        528
+      ],
+      [
+        528,
+        607
+      ],
+      [
+        607,
+        688
+      ],
+      [
+        688,
+        864
+      ]
+    ]
+  },
+  "evaluation_scifact_010": {
+    "diagnostics": {
+      "accepted_scores": 146,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6461232604373758,
+      "partition_f1": 0.7048617386589553,
+      "partition_purity": 0.7753479125248509,
+      "predicted_chunks": 7.0,
+      "record_reconstruction_f1": 0.6748659943785009,
+      "tolerant_f1_8": 0.2
+    },
+    "selected_edges": [
+      63,
+      150,
+      239,
+      317,
+      558,
+      711
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        151
+      ],
+      [
+        151,
+        240
+      ],
+      [
+        240,
+        318
+      ],
+      [
+        318,
+        559
+      ],
+      [
+        559,
+        712
+      ],
+      [
+        712,
+        1006
+      ]
+    ]
+  },
+  "evaluation_scifact_011": {
+    "diagnostics": {
+      "accepted_scores": 90,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": 1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7746031746031746,
+      "partition_f1": 0.8236663315358134,
+      "partition_purity": 0.8793650793650793,
+      "predicted_chunks": 4.0,
+      "record_reconstruction_f1": 0.8269561557605036,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      144,
+      375,
+      455
+    ],
+    "spans": [
+      [
+        0,
+        145
+      ],
+      [
+        145,
+        376
+      ],
+      [
+        376,
+        456
+      ],
+      [
+        456,
+        630
+      ]
+    ]
+  },
+  "evaluation_scifact_012": {
+    "diagnostics": {
+      "accepted_scores": 137,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.2,
+      "clean_unit_yield_90": 0.2,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6680628272251309,
+      "partition_f1": 0.7461961267414264,
+      "partition_purity": 0.8450261780104712,
+      "predicted_chunks": 7.0,
+      "record_reconstruction_f1": 0.7440740486323,
+      "tolerant_f1_8": 0.2
+    },
+    "selected_edges": [
+      135,
+      225,
+      383,
+      462,
+      543,
+      791
+    ],
+    "spans": [
+      [
+        0,
+        136
+      ],
+      [
+        136,
+        226
+      ],
+      [
+        226,
+        384
+      ],
+      [
+        384,
+        463
+      ],
+      [
+        463,
+        544
+      ],
+      [
+        544,
+        792
+      ],
+      [
+        792,
+        955
+      ]
+    ]
+  },
+  "evaluation_scifact_013": {
+    "diagnostics": {
+      "accepted_scores": 192,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": 1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7582417582417582,
+      "partition_f1": 0.75230872413971,
+      "partition_purity": 0.7464678178963893,
+      "predicted_chunks": 7.0,
+      "record_reconstruction_f1": 0.7212430729037448,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      176,
+      463,
+      791,
+      865,
+      1008,
+      1223
+    ],
+    "spans": [
+      [
+        0,
+        177
+      ],
+      [
+        177,
+        464
+      ],
+      [
+        464,
+        792
+      ],
+      [
+        792,
+        866
+      ],
+      [
+        866,
+        1009
+      ],
+      [
+        1009,
+        1224
+      ],
+      [
+        1224,
+        1274
+      ]
+    ]
+  },
+  "evaluation_scifact_014": {
+    "diagnostics": {
+      "accepted_scores": 83,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 1.0,
+      "count_signed_bias": 1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7879799666110183,
+      "partition_f1": 0.7466922760528045,
+      "partition_purity": 0.7095158597662772,
+      "predicted_chunks": 4.0,
+      "record_reconstruction_f1": 0.6981409956698706,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      143,
+      215,
+      543
+    ],
+    "spans": [
+      [
+        0,
+        144
+      ],
+      [
+        144,
+        216
+      ],
+      [
+        216,
+        544
+      ],
+      [
+        544,
+        599
+      ]
+    ]
+  },
+  "evaluation_scifact_015": {
+    "diagnostics": {
+      "accepted_scores": 83,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 3.0,
+      "count_signed_bias": 3.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.5433628318584071,
+      "partition_f1": 0.6506148418069292,
+      "partition_purity": 0.8106194690265487,
+      "predicted_chunks": 6.0,
+      "record_reconstruction_f1": 0.5973177013745515,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      63,
+      143,
+      375,
+      463,
+      511
+    ],
+    "spans": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        144
+      ],
+      [
+        144,
+        376
+      ],
+      [
+        376,
+        464
+      ],
+      [
+        464,
+        512
+      ],
+      [
+        512,
+        565
+      ]
+    ]
+  },
+  "evaluation_scifact_016": {
+    "diagnostics": {
+      "accepted_scores": 203,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.16666666666666666,
+      "clean_unit_yield_90": 0.16666666666666666,
+      "count_mae": 4.0,
+      "count_signed_bias": 4.0,
+      "exact_f1": 0.14285714285714285,
+      "partition_completeness": 0.6125730994152047,
+      "partition_f1": 0.7112960914130505,
+      "partition_purity": 0.847953216374269,
+      "predicted_chunks": 10.0,
+      "record_reconstruction_f1": 0.6897626405561222,
+      "tolerant_f1_8": 0.2857142857142857
+    },
+    "selected_edges": [
+      215,
+      294,
+      527,
+      606,
+      691,
+      775,
+      935,
+      1015,
+      1246
+    ],
+    "spans": [
+      [
+        0,
+        216
+      ],
+      [
+        216,
+        295
+      ],
+      [
+        295,
+        528
+      ],
+      [
+        528,
+        607
+      ],
+      [
+        607,
+        692
+      ],
+      [
+        692,
+        776
+      ],
+      [
+        776,
+        936
+      ],
+      [
+        936,
+        1016
+      ],
+      [
+        1016,
+        1247
+      ],
+      [
+        1247,
+        1368
+      ]
+    ]
+  },
+  "evaluation_scifact_017": {
+    "diagnostics": {
+      "accepted_scores": 181,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.7120717781402937,
+      "partition_f1": 0.7353472545448794,
+      "partition_purity": 0.7601957585644372,
+      "predicted_chunks": 8.0,
+      "record_reconstruction_f1": 0.6910503933036276,
+      "tolerant_f1_8": 0.16666666666666666
+    },
+    "selected_edges": [
+      60,
+      226,
+      301,
+      455,
+      543,
+      800,
+      1175
+    ],
+    "spans": [
+      [
+        0,
+        61
+      ],
+      [
+        61,
+        227
+      ],
+      [
+        227,
+        302
+      ],
+      [
+        302,
+        456
+      ],
+      [
+        456,
+        544
+      ],
+      [
+        544,
+        801
+      ],
+      [
+        801,
+        1176
+      ],
+      [
+        1176,
+        1226
+      ]
+    ]
+  },
+  "evaluation_scifact_018": {
+    "diagnostics": {
+      "accepted_scores": 174,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.0,
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 2.0,
+      "count_signed_bias": 2.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.6689019279128248,
+      "partition_f1": 0.7142247220938339,
+      "partition_purity": 0.7661357921207042,
+      "predicted_chunks": 8.0,
+      "record_reconstruction_f1": 0.6251579886581141,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      157,
+      231,
+      311,
+      391,
+      551,
+      918,
+      1144
+    ],
+    "spans": [
+      [
+        0,
+        158
+      ],
+      [
+        158,
+        232
+      ],
+      [
+        232,
+        312
+      ],
+      [
+        312,
+        392
+      ],
+      [
+        392,
+        552
+      ],
+      [
+        552,
+        919
+      ],
+      [
+        919,
+        1145
+      ],
+      [
+        1145,
+        1193
+      ]
+    ]
+  },
+  "evaluation_scifact_019": {
+    "diagnostics": {
+      "accepted_scores": 180,
+      "batch_parse_success_rate": 1.0,
+      "invalid_entries": 0,
+      "missing_scores": 0,
+      "parse_success": true
+    },
+    "domain": "scifact",
+    "metrics": {
+      "clean_unit_yield_80": 0.16666666666666666,
+      "clean_unit_yield_90": 0.16666666666666666,
+      "count_mae": 1.0,
+      "count_signed_bias": -1.0,
+      "exact_f1": 0.0,
+      "partition_completeness": 0.8008230452674897,
+      "partition_f1": 0.735386142735905,
+      "partition_purity": 0.679835390946502,
+      "predicted_chunks": 5.0,
+      "record_reconstruction_f1": 0.6850164339996422,
+      "tolerant_f1_8": 0.0
+    },
+    "selected_edges": [
+      303,
+      533,
+      679,
+      991
+    ],
+    "spans": [
+      [
+        0,
+        304
+      ],
+      [
+        304,
+        534
+      ],
+      [
+        534,
+        680
+      ],
+      [
+        680,
+        992
+      ],
+      [
+        992,
+        1215
+      ]
+    ]
+  }
+}

@@ -20,6 +20,15 @@ Source records, rendered pages, and OCR text are omitted; the manifests retain
 their hashes. The 110-DPI degraded-OCR artifacts are supporting audit material,
 not a main-paper result.
 
+## Prompted segmenter
+
+- `prompted_segmenter_v7_calibration/`: Qwen3-4B prompt outputs and frozen cut
+  penalty on the 15 calibration streams.
+- `prompted_segmenter_v7_evaluation/`: held-out scores, metrics, paired
+  intervals, domain summaries, and runtime diagnostics.
+- `prompted_segmenter_v7_audit.json`: exact recomputation and candidate,
+  parsing, protocol-hash, and memory checks.
+
 ## Mechanism validation
 
 - `native_atom_sweep_v3/`: six-model aggregate and pairwise inference.

@@ -1,0 +1,62 @@
+{
+  "protocol": "prompted_segmenter_v7",
+  "frozen_at": "2026-08-03",
+  "status": "Frozen after format-only full-stream preflights and before inspecting segmentation metrics or running any complete calibration or held-out split.",
+  "supersedes": {
+    "protocol": "prompted_segmenter_v6",
+    "reason": "Full-stream non-thinking prompts repeatedly produced degenerate enumerations, while native reasoning exhausted 2048 tokens without a final answer and visibly split many internal sentences. V7 uses the chunkwise confidence formulation suggested with the baseline: score small candidate batches with bounded bidirectional context. No segmentation metric was inspected before freezing v7."
+  },
+  "purpose": "Test the direct baseline of asking an instruction-tuned language model whether candidate positions separate independent source records.",
+  "data": {
+    "calibration": "The exact 15 flattened-original calibration streams used by ocr_curation_extension_v1.",
+    "evaluation": "The exact 60 flattened-original held-out streams used by ocr_curation_extension_v1.",
+    "record_count": "The number of source records is not supplied at inference.",
+    "candidate_edges": "The exact Qwen3-4B-Base word-boundary candidate set used by RR: an eight-token grid plus sentence ends, restricted to edges with a complete 24-token right window."
+  },
+  "model": {
+    "name": "Qwen/Qwen3-4B-MLX-4bit",
+    "revision": "52a5ab34fa604bc8af6d3ce0cac0cab10b7eb495",
+    "base_model": "Qwen/Qwen3-4B",
+    "inference": "MLX-LM 0.29.1 with 4-bit inference on Apple silicon; greedy decoding; thinking disabled; one candidate batch per generation; 256 generated-token limit.",
+    "interpretation": "This is a same-scale prompted segmenter, not a passive score and not an RR readout."
+  },
+  "prompt": {
+    "batching": "Candidates are partitioned in text order into fixed batches of 12.",
+    "context": "Each batch receives the natural text from 96 Qwen tokens before its first candidate through 96 tokens after its last candidate.",
+    "representation": "Only the 12 scored positions are tagged. Tags identify candidate locations and contain no record or gold-count information.",
+    "instruction": "For every listed candidate, estimate the probability that a new independent source record begins there. The prompt says adjacent records are topically similar, internal sentence boundaries are usually not record boundaries, and the window may start or end within a record.",
+    "length_information": "The prompt states the shared 48--384-token hard chunk range already imposed on all application methods.",
+    "output_schema": "One JSON object with exactly one key named scores, mapping every listed candidate ID to a numeric probability.",
+    "malformed_output": "Invalid or missing scores receive -1 before percentile calibration. Every raw batch response and parse diagnostic is retained."
+  },
+  "segmentation": {
+    "scores": "Valid probabilities are clipped to [0,1].",
+    "calibration": "Select the open-count cut penalty on the 15 calibration streams from 0.000 through 1.000 in increments of 0.025, using the frozen lexicographic objective: clean-unit yield at 90%, partition F1, lower count MAE, then higher penalty.",
+    "evaluation": "Use the frozen penalty on all 60 held-out streams with the same 48-token minimum, 384-token maximum, 192-token soft target, percentile conversion, and dynamic program as RR."
+  },
+  "metrics": {
+    "primary": [
+      "clean_unit_yield_90",
+      "partition_f1"
+    ],
+    "diagnostic": [
+      "partition_purity",
+      "partition_completeness",
+      "exact_f1",
+      "tolerant_f1_8",
+      "predicted_chunks",
+      "count_mae",
+      "count_signed_bias",
+      "batch_parse_success"
+    ],
+    "inference": "Report method means and 95% domain-stratified stream-bootstrap intervals, plus paired RR-minus-prompted-LLM intervals."
+  },
+  "memory_safety": {
+    "model_format": "Official 4-bit MLX checkpoint; approximately 2.2 GB on disk, avoiding FP16 CPU-to-MPS weight duplication.",
+    "process": "Load the model once, generate one short batch response at a time, and checkpoint after every batch.",
+    "limits": "Set the MLX graph memory guideline to 6 GiB and free-cache limit to 128 MiB.",
+    "guard": "Require at least 30% system memory free before model loading and 22% before each generation. A watchdog terminates the worker if free memory falls below 15%.",
+    "resume": "Completed batch outputs are reused, so an interrupted run resumes without repeating them."
+  },
+  "seed": 20260803
+}

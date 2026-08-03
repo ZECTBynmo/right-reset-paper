@@ -1,0 +1,16 @@
+{
+  "clean_unit_yield_90": {
+    "right_reset_minus_prompted_qwen3_4b": {
+      "ci_high": 0.5152777777777778,
+      "ci_low": 0.3766666666666667,
+      "delta": 0.44611111111111107
+    }
+  },
+  "partition_f1": {
+    "right_reset_minus_prompted_qwen3_4b": {
+      "ci_high": 0.18005308748820859,
+      "ci_low": 0.14572052031501273,
+      "delta": 0.16353637939529111
+    }
+  }
+}

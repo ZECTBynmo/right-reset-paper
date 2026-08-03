@@ -12,6 +12,12 @@ uv sync --extra dev --extra experiment
 uv run pytest
 ```
 
+The prompted Qwen baseline uses MLX on Apple silicon:
+
+```bash
+uv sync --extra dev --extra experiment --extra apple-llm
+```
+
 The paper runs used float16 model weights and float32 readouts on an Apple M3
 Max with 36 GB unified memory. Model revisions are pinned in the protocols and
 saved preregistrations.
@@ -22,6 +28,7 @@ saved preregistrations.
 |---|---|---|
 | Flattened-original and OCR record recovery | `experiments/ocr_curation_extension_protocol_v1.json`, `experiments/run_ocr_curation_extension.py` | `results/ocr_curation_extension_v1_*`, `results/ocr_curation_extension_v1_audit.json` |
 | E5-packed construction control | `experiments/independent_adjacency_protocol_v1.json`, `experiments/build_independent_adjacency_control.py` | `results/independent_adjacency_v1*`, `results/independent_adjacency_v1_audit.json` |
+| Prompted Qwen3-4B segmenter | `experiments/prompted_segmenter_protocol_v7.json`, `experiments/run_prompted_segmenter.py` | `results/prompted_segmenter_v7_*`, `results/prompted_segmenter_v7_audit.json` |
 | Six-model output-KL mechanism table | `experiments/run_native_atom_benchmark.py`, `experiments/summarize_native_atom_sweep.py` | `results/native_atom_v3_*`, `results/native_atom_sweep_v3` |
 | Layer and position controls | `experiments/run_native_v3_controls.py` | `results/native_v3_controls` |
 | Scoring-window matrix and disjoint tail | `experiments/run_native_window_matrix.py`, `experiments/native_persistence_protocol_v1.json` | `results/native_window_matrix_qwen3_5_4b`, `results/native_persistence_qwen3_5_4b` |
@@ -37,6 +44,7 @@ These commands operate on committed outputs and do not load language models:
 uv run --extra experiment python -m experiments.audit_ocr_curation_extension
 uv run --extra experiment python -m experiments.audit_independent_adjacency_control
 uv run --extra experiment python -m experiments.audit_qwen3_application_runtime
+uv run --extra experiment python -m experiments.audit_prompted_segmenter
 uv run --extra experiment python -m experiments.summarize_native_atom_sweep \
   --output-dir tmp/native_atom_sweep_check
 uv run python -m experiments.audit_public_release
@@ -94,6 +102,8 @@ uv run --extra experiment python -m experiments.run_native_persistence --help
 uv run --extra experiment python -m experiments.run_reset_conditions --help
 uv run --extra experiment python -m experiments.run_ocr_curation_extension --help
 uv run --extra experiment python -m experiments.benchmark_qwen3_application_runtime --help
+uv run --extra experiment --extra apple-llm \
+  python -m experiments.run_prompted_segmenter --help
 ```
 
 Do not overwrite released directories during verification. Write reruns to a

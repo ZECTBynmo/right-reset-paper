@@ -49,13 +49,13 @@
 
 \title{\textbf{Right Reset: Chunking by Prefix Removal}}
 \author{Mike Vegeto\\Independent Researcher}
-\date{July 2026}
+\date{August 2026}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Removing the left context from a causal language model reveals a useful kind of boundary: an edge where the model processes the same right-hand tokens with little change. We turn this observation into prefix-removal probing and introduce \RR{} (RR), which measures preservation of the right-hand hidden-state trajectory. A dynamic program converts RR edge scores into variable-length chunks. On flattened text formed by concatenating topically similar records after deleting their separators and layout, RR recovers 47.7\% of the original records as clean units, versus 25.9\% for a BGE embedding boundary, the strongest tested conventional training-free baseline. The advantage is unchanged after rendering and OCR. Passive scores from the same Qwen3-4B layer perform substantially worse, showing that access to the same representation alone does not explain the gain. Across six language models, RR-selected cuts also undergo consistently less local output disruption than unselected candidate edges. An observed-token likelihood-ratio readout is competitive in some architectures, indicating that the central contribution is the intervention: context dependence itself can provide a boundary signal when surface structure is weak.
+Removing the left context from a causal language model reveals a useful kind of boundary: an edge where the model processes the same right-hand tokens with little change. We turn this observation into prefix-removal probing and introduce \RR{} (RR), which measures preservation of the right-hand hidden-state trajectory. A dynamic program converts RR edge scores into variable-length chunks. On flattened text formed by concatenating topically similar records after deleting their separators and layout, RR recovers 47.7\% of the original records as clean units, versus 25.9\% for a BGE embedding boundary, the strongest tested conventional training-free baseline. The advantage is unchanged after rendering and OCR. Passive scores from the same Qwen3-4B layer and direct prompting of a same-scale instruction model perform substantially worse. Across six language models, RR-selected cuts also undergo consistently less local output disruption than unselected candidate edges. An observed-token likelihood-ratio readout is competitive in some architectures, indicating that the central contribution is the intervention: context dependence itself can provide a boundary signal when surface structure is weak.
 \end{abstract}
 
 \textbf{Keywords:} Right Reset; text chunking; causal language models; hidden states; prefix removal; OCR data curation
@@ -74,7 +74,7 @@ We make three contributions:
 
 \begin{enumerate}
   \item We introduce prefix-removal probing and RR, a hidden-state preservation score that turns local context dependence into a chunking signal.
-  \item We show that RR recovers 47.7\% of topically similar source records from flattened text, versus 25.9\% for a BGE embedding boundary, the strongest tested conventional training-free baseline, and that the result survives rendering and OCR.
+  \item We show that RR recovers 47.7\% of topically similar source records from flattened text, versus 25.9\% for a BGE embedding boundary and 3.1\% for a same-scale prompted segmenter, and that the result survives rendering and OCR.
   \item We show that the intervention supplies the signal: passive scores from the same model and layer are much weaker, while six-model output analyses confirm that RR selects edges with low local context dependence.
 \end{enumerate}
 
@@ -185,32 +185,34 @@ The benchmark contains 60 held-out streams built from 276 unique FiQA, NFCorpus,
 
 We evaluate flattened original text and a one-column 180-DPI rendering processed by local Apple Vision OCR. Chunkers receive no line, page, bounding-box, whitespace-gap, source-record, or record-count information. All methods use word-boundary candidates on an eight-token grid plus sentence ends, 48--384-token hard limits, and a 192-token soft target. RR uses Qwen3-4B layer 27 and $W=24$. An open-count dynamic program charges a method-specific cut penalty calibrated only on the 15 calibration streams; record counts are not available at inference time.
 
-A predicted chunk is a clean recovered unit when it contains at least 90\% of one source record and at least 90\% of the chunk belongs to that record. Partition F1 is the harmonic mean of token-weighted chunk purity and record completeness. Observed-token LR is the comparison within the prefix-removal family. Conventional training-free baselines are BGE boundary distance, passive surprisal, sentence cuts, and a fixed grid. Three further controls use the same Qwen layer as RR: residual jump, symmetric local hidden-state distance, and attention isolation. Statistics use 10,000 domain-stratified paired stream-bootstrap resamples.
+A predicted chunk is a clean recovered unit when it contains at least 90\% of one source record and at least 90\% of the chunk belongs to that record. Partition F1 is the harmonic mean of token-weighted chunk purity and record completeness. Observed-token LR is the comparison within the prefix-removal family. Conventional training-free baselines are BGE boundary distance, passive surprisal, sentence cuts, and a fixed grid. Three further controls use the same Qwen layer as RR: residual jump, symmetric local hidden-state distance, and attention isolation.
+
+We also test direct prompting with instruction-tuned Qwen3-4B. It scores twelve tagged candidates at a time using 96 tokens of context on each side and returns a probability for every edge. This gives the prompted model bidirectional evidence while keeping the record count hidden. Its scores use the same candidate set, calibration split, and open-count dynamic program as RR. Statistics use 10,000 domain-stratified paired stream-bootstrap resamples.
 
 \begin{table}[H]
 \centering
 \scriptsize
-\caption{Flattened-record recovery with paired 95\% bootstrap intervals. BGE is the strongest tested conventional training-free baseline. The E5-packed control removes BGE's role in constructing record adjacency.}
+\caption{Flattened-record recovery with paired 95\% bootstrap intervals. BGE is the strongest tested conventional training-free baseline. Prompted Qwen is evaluated on the primary flattened-original construction.}
 \label{tab:application}
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{llcccc}
+\begin{tabular}{llccccc}
 \toprule
-Construction & Text & RR & Observed-token LR & BGE boundary & RR $-$ BGE [95\% CI] \\
+Construction & Text & RR & Observed-token LR & Prompted Qwen & BGE boundary & RR $-$ BGE [95\% CI] \\
 \midrule
-\multicolumn{6}{l}{\textit{Clean-unit recovery}} \\
-BGE-packed & Flattened original & 0.477 & 0.426 & 0.259 & 0.219 [0.125, 0.311] \\
-BGE-packed & 180-DPI OCR & 0.487 & 0.404 & 0.269 & 0.218 [0.128, 0.305] \\
-E5-packed & Flattened original & 0.490 & 0.417 & 0.306 & 0.183 [0.098, 0.266] \\
+\multicolumn{7}{l}{\textit{Clean-unit recovery}} \\
+BGE-packed & Flattened original & 0.477 & 0.426 & 0.031 & 0.259 & 0.219 [0.125, 0.311] \\
+BGE-packed & 180-DPI OCR & 0.487 & 0.404 & --- & 0.269 & 0.218 [0.128, 0.305] \\
+E5-packed & Flattened original & 0.490 & 0.417 & --- & 0.306 & 0.183 [0.098, 0.266] \\
 \midrule
-\multicolumn{6}{l}{\textit{Partition F1}} \\
-BGE-packed & Flattened original & 0.893 & 0.878 & 0.823 & 0.070 [0.049, 0.093] \\
-BGE-packed & 180-DPI OCR & 0.898 & 0.867 & 0.829 & 0.069 [0.051, 0.087] \\
-E5-packed & Flattened original & 0.894 & 0.865 & 0.819 & 0.075 [0.053, 0.097] \\
+\multicolumn{7}{l}{\textit{Partition F1}} \\
+BGE-packed & Flattened original & 0.893 & 0.878 & 0.730 & 0.823 & 0.070 [0.049, 0.093] \\
+BGE-packed & 180-DPI OCR & 0.898 & 0.867 & --- & 0.829 & 0.069 [0.051, 0.087] \\
+E5-packed & Flattened original & 0.894 & 0.865 & --- & 0.819 & 0.075 [0.053, 0.097] \\
 \bottomrule
 \end{tabular}}
 \end{table}
 
-The paired RR--BGE interval is positive for both metrics in all three conditions. On flattened original text, the strongest same-Qwen passive score recovers 19.0\% of clean units and reaches 0.797 partition F1, compared with RR's 47.7\% and 0.893. Access to the same representation alone does not explain the gain.
+The paired RR--BGE interval is positive for both metrics in all three conditions. On flattened original text, the strongest same-Qwen passive score recovers 19.0\% of clean units and reaches 0.797 partition F1, compared with RR's 47.7\% and 0.893. Access to the same representation alone does not explain the gain. The prompted Qwen baseline reaches 3.1\% [1.4\%, 5.2\%] clean-unit recovery and 0.730 [0.717, 0.743] partition F1. RR's paired gains are 44.6 points [37.7, 51.5] and 0.164 [0.146, 0.180], respectively, and are positive within all three domains.
 
 Rendering and OCR leave the RR--BGE advantage essentially unchanged. RR's clean-unit recovery also exceeds LR by 0.0825 [0.0039, 0.1647] in this condition. The E5-packed construction reproduces the result and removes BGE from record selection. OCR is therefore a robustness test of the flattened-text result, not the task definition.
 
@@ -221,7 +223,7 @@ Rendering and OCR leave the RR--BGE advantage essentially unchanged. RR's clean-
 \label{fig:examples}
 \end{figure}
 
-Figure~\ref{fig:examples} shows a complete recovery and a failure, illustrating both the signal and its document-level variation. Exact RR scoring is more expensive than one-pass scoring: on an M3 Max, the Qwen3-4B implementation processes 50,818 source tokens and 7,701 candidates in 289 seconds after warmup, or 176 source tokens per second. This positions the current implementation for offline curation at the tested scale.
+Figure~\ref{fig:examples} shows a complete recovery and a failure, illustrating both the signal and its document-level variation. Exact RR scoring is more expensive than one-pass scoring: on an M3 Max, the Qwen3-4B implementation processes 50,818 source tokens and 7,701 candidates in 289 seconds after warmup, or 176 source tokens per second. The chunkwise prompted baseline averages 25.0 seconds per stream, versus 4.8 seconds for RR on the same workload and hardware. This positions the current implementation for offline curation at the tested scale.
 
 \section{Evidence for the Boundary Signal}
 \label{sec:mechanism}
@@ -277,7 +279,7 @@ RR measures local, checkpoint-specific context dependence. Layer, window, and re
 
 \section{Conclusion}
 
-Removing a prefix reveals how much the text to its right still depends on what came before. \RR{} turns that dependence into a boundary score by measuring preservation of the right-hand hidden-state trajectory, and dynamic programming turns the scores into chunks. The signal appears across six language models and recovers substantially more flattened source records than the tested conventional and same-model passive baselines. The broader finding is simple: when visible structure and topic shifts are weak, context dependence itself can reveal where a sequence should be divided.
+Removing a prefix reveals how much the text to its right still depends on what came before. \RR{} turns that dependence into a boundary score by measuring preservation of the right-hand hidden-state trajectory, and dynamic programming turns the scores into chunks. The signal appears across six language models and recovers substantially more flattened source records than the tested conventional, prompted, and same-model passive baselines. The broader finding is simple: when visible structure and topic shifts are weak, context dependence itself can reveal where a sequence should be divided.
 
 \section*{Competing Interests}
 
@@ -290,7 +292,7 @@ This research was conducted independently and does not represent the views of th
 
 \subsection{Models and execution}
 
-Experiments use Python, PyTorch, and Hugging Face Transformers \citep{wolf2020transformers}. Model weights are float16 and readouts float32 on an M3 Max with 36~GB unified memory. Table~\ref{tab:revisions} lists the pinned revisions. Qwen3.5-4B is used only for the scoring-window study; Qwen3-4B is used for the flattened-record application.
+Experiments use Python, PyTorch, and Hugging Face Transformers \citep{wolf2020transformers}. Model weights are float16 and readouts float32 on an M3 Max with 36~GB unified memory. Table~\ref{tab:revisions} lists the pinned revisions. Qwen3.5-4B is used only for the scoring-window study; Qwen3-4B-Base is used for RR in the flattened-record application. The prompted comparator uses the 4-bit MLX checkpoint \texttt{Qwen/Qwen3-4B-MLX-4bit} at revision \texttt{52a5ab34fa604bc8}.
 
 \begin{table}[H]
 \centering
@@ -317,7 +319,7 @@ The ten mechanism sources are four novels (\emph{Pride and Prejudice}, \emph{Mob
 
 All scores are oriented so larger values prefer a cut. \method{boundary\_surprisal} is full-context NLL of the first right-hand token; \method{window\_surprisal} is mean full-context NLL over the evaluation targets; and \method{ppl\_minimum} adapts local sentence-perplexity minima \citep{zhao2024metachunking}. \method{attention\_isolation} is negative attention mass from right-window queries to prefix keys. \method{residual\_jump} is cosine distance between adjacent uninterrupted hidden states. \method{embedding\_jump} compares mean input embeddings in eight-token windows. Sentence, punctuation, fixed-grid, and seeded-random methods provide surface and policy controls.
 
-For the application, \method{embedding\_boundary} is one minus cosine similarity between normalized BGE-base-en-v1.5 embeddings of 64-token left and right spans. \method{local\_hidden\_distance} compares mean Qwen3-4B layer-27 states in symmetric 24-token windows. Application residual jump and attention isolation use that same checkpoint and layer. All application methods receive the same candidates, percentile transformation, penalty-calibration split, and open-count recurrence.
+For the application, \method{embedding\_boundary} is one minus cosine similarity between normalized BGE-base-en-v1.5 embeddings of 64-token left and right spans. \method{local\_hidden\_distance} compares mean Qwen3-4B layer-27 states in symmetric 24-token windows. Application residual jump and attention isolation use that same checkpoint and layer. The prompted comparator scores fixed batches of twelve edges using 96-token left and right contexts; 99.91\% of held-out scores are present, and the seven omissions receive the frozen fallback value. All application methods receive the same candidates, percentile transformation, penalty-calibration split, and open-count recurrence.
 
 \subsection{Application construction}
 

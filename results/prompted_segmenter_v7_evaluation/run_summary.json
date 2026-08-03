@@ -1,0 +1,10 @@
+{
+  "max_rss_bytes": 2881732608,
+  "mean_elapsed_seconds": 24.95269839793397,
+  "method": "prompted_qwen3_4b",
+  "minimum_system_free_percent": 74,
+  "parse_success_rate": 1.0,
+  "penalty": 0.825,
+  "protocol_sha256": "ea375a900c8cf14c342a6eec6659342597d630e553c48a839a0e2e05ba952217",
+  "streams": 60
+}

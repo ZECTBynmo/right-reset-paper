@@ -1,0 +1,254 @@
+{
+  "curve": [
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 11.4,
+      "partition_f1": 0.47267345517670356,
+      "penalty": 0.0
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 11.2,
+      "partition_f1": 0.4799157867171136,
+      "penalty": 0.025
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 11.066666666666666,
+      "partition_f1": 0.49009143620337203,
+      "penalty": 0.05
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 11.066666666666666,
+      "partition_f1": 0.49009143620337203,
+      "penalty": 0.075
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 10.866666666666667,
+      "partition_f1": 0.5015451816073117,
+      "penalty": 0.1
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 10.8,
+      "partition_f1": 0.503794693077475,
+      "penalty": 0.125
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 10.666666666666666,
+      "partition_f1": 0.5066210789666524,
+      "penalty": 0.15
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 10.533333333333333,
+      "partition_f1": 0.5112713203420791,
+      "penalty": 0.175
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 10.533333333333333,
+      "partition_f1": 0.5119223607842468,
+      "penalty": 0.2
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 10.466666666666667,
+      "partition_f1": 0.5138640075722218,
+      "penalty": 0.225
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 10.2,
+      "partition_f1": 0.5217581446238324,
+      "penalty": 0.25
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 9.933333333333334,
+      "partition_f1": 0.5239040009066058,
+      "penalty": 0.275
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 9.8,
+      "partition_f1": 0.5285260154904654,
+      "penalty": 0.3
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 9.733333333333333,
+      "partition_f1": 0.5307442869097525,
+      "penalty": 0.325
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 9.266666666666667,
+      "partition_f1": 0.5429140599486192,
+      "penalty": 0.35
+    },
+    {
+      "clean_unit_yield_90": 0.0,
+      "count_mae": 9.0,
+      "partition_f1": 0.5464705514142914,
+      "penalty": 0.375
+    },
+    {
+      "clean_unit_yield_90": 0.013333333333333334,
+      "count_mae": 8.8,
+      "partition_f1": 0.5572779660647377,
+      "penalty": 0.4
+    },
+    {
+      "clean_unit_yield_90": 0.013333333333333334,
+      "count_mae": 8.533333333333333,
+      "partition_f1": 0.5692225983330134,
+      "penalty": 0.425
+    },
+    {
+      "clean_unit_yield_90": 0.013333333333333334,
+      "count_mae": 8.333333333333334,
+      "partition_f1": 0.570149060957218,
+      "penalty": 0.45
+    },
+    {
+      "clean_unit_yield_90": 0.013333333333333334,
+      "count_mae": 8.133333333333333,
+      "partition_f1": 0.5740156770405423,
+      "penalty": 0.475
+    },
+    {
+      "clean_unit_yield_90": 0.030000000000000002,
+      "count_mae": 7.8,
+      "partition_f1": 0.5865519708646368,
+      "penalty": 0.5
+    },
+    {
+      "clean_unit_yield_90": 0.030000000000000002,
+      "count_mae": 7.466666666666667,
+      "partition_f1": 0.5965788484005083,
+      "penalty": 0.525
+    },
+    {
+      "clean_unit_yield_90": 0.030000000000000002,
+      "count_mae": 7.066666666666666,
+      "partition_f1": 0.6060687802748916,
+      "penalty": 0.55
+    },
+    {
+      "clean_unit_yield_90": 0.030000000000000002,
+      "count_mae": 6.4,
+      "partition_f1": 0.6264671214892288,
+      "penalty": 0.575
+    },
+    {
+      "clean_unit_yield_90": 0.05666666666666667,
+      "count_mae": 5.466666666666667,
+      "partition_f1": 0.6564231247747673,
+      "penalty": 0.6
+    },
+    {
+      "clean_unit_yield_90": 0.05666666666666667,
+      "count_mae": 4.933333333333334,
+      "partition_f1": 0.678606429817934,
+      "penalty": 0.625
+    },
+    {
+      "clean_unit_yield_90": 0.06777777777777777,
+      "count_mae": 4.533333333333333,
+      "partition_f1": 0.6857952614895615,
+      "penalty": 0.65
+    },
+    {
+      "clean_unit_yield_90": 0.10111111111111111,
+      "count_mae": 4.066666666666666,
+      "partition_f1": 0.704627862740788,
+      "penalty": 0.675
+    },
+    {
+      "clean_unit_yield_90": 0.08777777777777777,
+      "count_mae": 3.2666666666666666,
+      "partition_f1": 0.7287049854026504,
+      "penalty": 0.7
+    },
+    {
+      "clean_unit_yield_90": 0.06333333333333332,
+      "count_mae": 2.8,
+      "partition_f1": 0.7364658863205311,
+      "penalty": 0.725
+    },
+    {
+      "clean_unit_yield_90": 0.08555555555555555,
+      "count_mae": 2.466666666666667,
+      "partition_f1": 0.746546130587803,
+      "penalty": 0.75
+    },
+    {
+      "clean_unit_yield_90": 0.08555555555555555,
+      "count_mae": 2.1333333333333333,
+      "partition_f1": 0.7540641433744114,
+      "penalty": 0.775
+    },
+    {
+      "clean_unit_yield_90": 0.12444444444444444,
+      "count_mae": 1.6,
+      "partition_f1": 0.76855155438791,
+      "penalty": 0.8
+    },
+    {
+      "clean_unit_yield_90": 0.13777777777777775,
+      "count_mae": 1.4,
+      "partition_f1": 0.7654565338215691,
+      "penalty": 0.825
+    },
+    {
+      "clean_unit_yield_90": 0.11555555555555556,
+      "count_mae": 1.3333333333333333,
+      "partition_f1": 0.7681905578877459,
+      "penalty": 0.85
+    },
+    {
+      "clean_unit_yield_90": 0.11555555555555556,
+      "count_mae": 1.2666666666666666,
+      "partition_f1": 0.7670815254707567,
+      "penalty": 0.875
+    },
+    {
+      "clean_unit_yield_90": 0.11555555555555556,
+      "count_mae": 1.2,
+      "partition_f1": 0.7657889744844588,
+      "penalty": 0.9
+    },
+    {
+      "clean_unit_yield_90": 0.11555555555555556,
+      "count_mae": 1.1333333333333333,
+      "partition_f1": 0.7664727599140593,
+      "penalty": 0.925
+    },
+    {
+      "clean_unit_yield_90": 0.09888888888888889,
+      "count_mae": 1.0666666666666667,
+      "partition_f1": 0.7645272716587789,
+      "penalty": 0.95
+    },
+    {
+      "clean_unit_yield_90": 0.11555555555555556,
+      "count_mae": 0.5333333333333333,
+      "partition_f1": 0.7788222747603162,
+      "penalty": 0.975
+    },
+    {
+      "clean_unit_yield_90": 0.12666666666666665,
+      "count_mae": 0.8666666666666667,
+      "partition_f1": 0.8012360373632261,
+      "penalty": 1.0
+    }
+  ],
+  "method": "prompted_qwen3_4b",
+  "parse_success_rate": 1.0,
+  "penalty": 0.825,
+  "streams": 15
+}

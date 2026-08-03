@@ -1,0 +1,90 @@
+[
+  {
+    "ci_high": 0.051666666666666666,
+    "ci_low": 0.013888888888888888,
+    "mean": 0.03111111111111111,
+    "method": "prompted_qwen3_4b",
+    "metric": "clean_unit_yield_90",
+    "streams": 60
+  },
+  {
+    "ci_high": 0.7427642068724516,
+    "ci_low": 0.7168119934438582,
+    "mean": 0.7296013886665293,
+    "method": "prompted_qwen3_4b",
+    "metric": "partition_f1",
+    "streams": 60
+  },
+  {
+    "ci_high": 0.7945707820943353,
+    "ci_low": 0.7515905588356779,
+    "mean": 0.7728140664435296,
+    "method": "prompted_qwen3_4b",
+    "metric": "partition_purity",
+    "streams": 60
+  },
+  {
+    "ci_high": 0.7234177433869581,
+    "ci_low": 0.6812654176770203,
+    "mean": 0.7024725212877699,
+    "method": "prompted_qwen3_4b",
+    "metric": "partition_completeness",
+    "streams": 60
+  },
+  {
+    "ci_high": 0.13444444444444445,
+    "ci_low": 0.060000000000000005,
+    "mean": 0.09555555555555556,
+    "method": "prompted_qwen3_4b",
+    "metric": "clean_unit_yield_80",
+    "streams": 60
+  },
+  {
+    "ci_high": 0.7111969423928184,
+    "ci_low": 0.6772903439663418,
+    "mean": 0.6942493999872661,
+    "method": "prompted_qwen3_4b",
+    "metric": "record_reconstruction_f1",
+    "streams": 60
+  },
+  {
+    "ci_high": 0.043221459096459094,
+    "ci_low": 0.007905982905982906,
+    "mean": 0.02399063899063899,
+    "method": "prompted_qwen3_4b",
+    "metric": "exact_f1",
+    "streams": 60
+  },
+  {
+    "ci_high": 0.10875844525844525,
+    "ci_low": 0.046371489621489625,
+    "mean": 0.07622201872201871,
+    "method": "prompted_qwen3_4b",
+    "metric": "tolerant_f1_8",
+    "streams": 60
+  },
+  {
+    "ci_high": 6.516666666666667,
+    "ci_low": 5.633333333333334,
+    "mean": 6.066666666666666,
+    "method": "prompted_qwen3_4b",
+    "metric": "predicted_chunks",
+    "streams": 60
+  },
+  {
+    "ci_high": 1.9170833333333273,
+    "ci_low": 1.35,
+    "mean": 1.6333333333333333,
+    "method": "prompted_qwen3_4b",
+    "metric": "count_mae",
+    "streams": 60
+  },
+  {
+    "ci_high": 1.8166666666666667,
+    "ci_low": 1.1166666666666667,
+    "mean": 1.4666666666666666,
+    "method": "prompted_qwen3_4b",
+    "metric": "count_signed_bias",
+    "streams": 60
+  }
+]
