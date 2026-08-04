@@ -26,7 +26,7 @@ responsible for complying with the source dataset and Wikipedia licensing
 terms.
 
 ```bash
-python -m experiments.build_wiki50_benchmark \
+uv run --extra experiment python -m experiments.build_wiki50_benchmark \
   --wiki727-archive /path/to/wiki_727K.tar.bz2 \
   --wiki50-archive /path/to/wiki_test_50.tar.bz2 \
   --output-dir /path/to/wiki50_v2_data
@@ -45,26 +45,34 @@ Expected corpus statistics are:
 
 ## Run
 
+The Qwen scorer deliberately runs offline with `local_files_only=True`. Cache
+the protocol's pinned checkpoint before starting:
+
+```bash
+uv run --extra experiment python -c \
+  'from huggingface_hub import snapshot_download; snapshot_download("Qwen/Qwen3-4B-Base", revision="906bfd4b4dc7f14ee4320094d8b41684abff8539")'
+```
+
 Run scorers in separate processes so only one model is resident at a time:
 
 ```bash
-python -m experiments.run_wiki50_benchmark lexical \
+uv run --extra experiment python -m experiments.run_wiki50_benchmark lexical \
   --corpus-dir /path/to/wiki50_v2_data \
   --output-dir /path/to/wiki50_v2
 
-python -m experiments.run_wiki50_benchmark bge \
+uv run --extra experiment python -m experiments.run_wiki50_benchmark bge \
   --corpus-dir /path/to/wiki50_v2_data \
   --output-dir /path/to/wiki50_v2
 
-python -m experiments.run_wiki50_benchmark qwen \
+uv run --extra experiment python -m experiments.run_wiki50_benchmark qwen \
   --corpus-dir /path/to/wiki50_v2_data \
   --output-dir /path/to/wiki50_v2
 
-python -m experiments.run_wiki50_benchmark evaluate \
+uv run --extra experiment python -m experiments.run_wiki50_benchmark evaluate \
   --corpus-dir /path/to/wiki50_v2_data \
   --output-dir /path/to/wiki50_v2
 
-python -m experiments.audit_wiki50_benchmark \
+uv run --extra experiment python -m experiments.audit_wiki50_benchmark \
   --corpus-dir /path/to/wiki50_v2_data \
   --output-dir /path/to/wiki50_v2 \
   --protocol experiments/wiki50_protocol_v2.json

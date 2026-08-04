@@ -225,7 +225,7 @@ Rendering and OCR leave the RR--BGE advantage essentially unchanged. RR's clean-
 \label{fig:examples}
 \end{figure}
 
-Figure~\ref{fig:examples} shows a complete recovery and a failure, illustrating both the signal and its document-level variation. Exact RR scoring is more expensive than one-pass scoring: on an M3 Max, the Qwen3-4B implementation processes 50,818 source tokens and 7,701 candidates in 289 seconds after warmup, or 176 source tokens per second. The chunkwise prompted baseline averages 25.0 seconds per stream, versus 4.8 seconds for RR on the same workload and hardware. This positions the current implementation for offline curation at the tested scale.
+Figure~\ref{fig:examples} shows a complete recovery and a failure, illustrating both the signal and its document-level variation. Exact RR scoring is more expensive than one-pass scoring: on an M3 Max, the Qwen3-4B implementation processes 50,818 source tokens and 7,701 candidates in 289 seconds after warmup, or 176 source tokens per second. On the same hardware, the chunkwise prompted baseline averages 25.0 seconds per flattened-original stream; the RR workload averages 4.8 seconds per OCR stream over the same underlying 60-stream set. This positions the current implementation for offline curation at the tested scale.
 
 \section{Conventional Sectioning Control}
 \label{sec:wiki50}
