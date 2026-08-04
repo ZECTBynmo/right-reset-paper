@@ -25,6 +25,15 @@ The upstream terms remain authoritative:
 Anyone reconstructing or extending the benchmark is responsible for complying
 with those upstream terms and citation requirements.
 
+The conventional sectioning control uses the original Wiki-727K and Wiki-50
+archives released by Koshorek et al. The archives and article text are not
+redistributed. `results/wiki50_v2/` contains text-free document manifests,
+content hashes, boundary metadata, saved scores, aggregate metrics, and audit
+outputs. The preparation script pins the original archive hashes and reproduces
+the authors' top-level section protocol. Users reconstructing this control are
+responsible for the terms of the authors' release and the underlying Wikipedia
+content.
+
 The repository's MIT license applies only to software authored for Right
 Reset. It does not relicense third-party datasets, model weights, the paper,
 or third-party software. The manuscript is copyright Mike Vegeto.

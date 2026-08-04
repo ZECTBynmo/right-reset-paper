@@ -29,6 +29,15 @@ not a main-paper result.
 - `prompted_segmenter_v7_audit.json`: exact recomputation and candidate,
   parsing, protocol-hash, and memory checks.
 
+## Conventional sectioning control
+
+- `wiki50_v2/`: text-free manifests, per-document RR and baseline scores,
+  calibrated Wiki-50 evaluation, bootstrap intervals, and strict audit.
+
+The source Wiki-727K and Wiki-50 text is omitted. See
+[`../experiments/WIKI50.md`](../experiments/WIKI50.md) for preparation and
+reproduction commands.
+
 ## Mechanism validation
 
 - `native_atom_sweep_v3/`: six-model aggregate and pairwise inference.

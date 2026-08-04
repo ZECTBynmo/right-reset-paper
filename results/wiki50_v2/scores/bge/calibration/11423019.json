@@ -1,0 +1,14 @@
+{
+  "document_id": "11423019",
+  "format": "right_reset.wiki50_scores.v1",
+  "runtime_seconds": 0.03360045899898978,
+  "scores": {
+    "bge_boundary": {
+      "0": 0.3650360107421875,
+      "1": 0.5021973848342896,
+      "2": 0.5912481546401978
+    }
+  },
+  "sentence_count": 4,
+  "text_sha256": "b073f6d4d4b5f95389d745cec9a3773f6548b9f1e27c2bb8a3f88aeb930c0e58"
+}

@@ -29,6 +29,7 @@ saved preregistrations.
 | Flattened-original and OCR record recovery | `experiments/ocr_curation_extension_protocol_v1.json`, `experiments/run_ocr_curation_extension.py` | `results/ocr_curation_extension_v1_*`, `results/ocr_curation_extension_v1_audit.json` |
 | E5-packed construction control | `experiments/independent_adjacency_protocol_v1.json`, `experiments/build_independent_adjacency_control.py` | `results/independent_adjacency_v1*`, `results/independent_adjacency_v1_audit.json` |
 | Prompted Qwen3-4B segmenter | `experiments/prompted_segmenter_protocol_v7.json`, `experiments/run_prompted_segmenter.py` | `results/prompted_segmenter_v7_*`, `results/prompted_segmenter_v7_audit.json` |
+| Wiki-50 conventional-sectioning control | `experiments/wiki50_protocol_v2.json`, `experiments/build_wiki50_benchmark.py`, `experiments/run_wiki50_benchmark.py` | `results/wiki50_v2` |
 | Six-model output-KL mechanism table | `experiments/run_native_atom_benchmark.py`, `experiments/summarize_native_atom_sweep.py` | `results/native_atom_v3_*`, `results/native_atom_sweep_v3` |
 | Layer and position controls | `experiments/run_native_v3_controls.py` | `results/native_v3_controls` |
 | Scoring-window matrix and disjoint tail | `experiments/run_native_window_matrix.py`, `experiments/native_persistence_protocol_v1.json` | `results/native_window_matrix_qwen3_5_4b`, `results/native_persistence_qwen3_5_4b` |
@@ -108,6 +109,11 @@ uv run --extra experiment --extra apple-llm \
 
 Do not overwrite released directories during verification. Write reruns to a
 new output directory and compare summaries and hashes.
+
+The Wiki-50 conventional-sectioning control has separate preparation, scoring,
+and audit commands in [`experiments/WIKI50.md`](experiments/WIKI50.md). Its
+source articles remain local; the released manifests and scores are sufficient
+to audit the reported metrics without redistributing the text.
 
 ## Paper
 

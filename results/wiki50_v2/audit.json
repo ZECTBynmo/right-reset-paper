@@ -1,0 +1,250 @@
+{
+  "artifact_sha256": {
+    "evaluation.json": "7a81193b083af0ba044a631607907a165c92e112ea28eed64f14daa071844358",
+    "qwen_run_metadata.json": "738cda14a2ef8535bfac71c7ad9b187d7ce3e40848114cf41b0b79c2f84006e6"
+  },
+  "calibration_evaluation_id_overlap": 0,
+  "corpora": {
+    "calibration": {
+      "documents": 30,
+      "documents_sha256": "191544512184f48c8d30564d2fb2adda32ac5c49840ef72f43103e7e054a50ed",
+      "sections": 104,
+      "sentences": 1428
+    },
+    "evaluation": {
+      "documents": 50,
+      "documents_sha256": "524fd269db3bbc4078b6f3987b9d27ba0d8bbd05ee8c8189076dd4fc3fe6533d",
+      "sections": 177,
+      "sentences": 2776
+    }
+  },
+  "diagnostic": {
+    "exact_gold_count_top_score": {
+      "bge_boundary": {
+        "Pk": 0.38509316770186336,
+        "WindowDiff": 0.40538302277432714,
+        "boundary_f1": 0.2125984251968504,
+        "boundary_precision": 0.2125984251968504,
+        "boundary_recall": 0.2125984251968504,
+        "gold_segments_mean": 3.54,
+        "predicted_segments_mean": 3.54,
+        "segment_count_signed_bias": 0.0
+      },
+      "lexical_cohesion": {
+        "Pk": 0.38923395445134573,
+        "WindowDiff": 0.41739130434782606,
+        "boundary_f1": 0.13385826771653545,
+        "boundary_precision": 0.13385826771653545,
+        "boundary_recall": 0.13385826771653545,
+        "gold_segments_mean": 3.54,
+        "predicted_segments_mean": 3.54,
+        "segment_count_signed_bias": 0.0
+      },
+      "local_hidden_distance": {
+        "Pk": 0.3627329192546584,
+        "WindowDiff": 0.38799171842650104,
+        "boundary_f1": 0.19685039370078738,
+        "boundary_precision": 0.1968503937007874,
+        "boundary_recall": 0.1968503937007874,
+        "gold_segments_mean": 3.54,
+        "predicted_segments_mean": 3.54,
+        "segment_count_signed_bias": 0.0
+      },
+      "residual_jump": {
+        "Pk": 0.4082815734989648,
+        "WindowDiff": 0.4322981366459627,
+        "boundary_f1": 0.09448818897637794,
+        "boundary_precision": 0.09448818897637795,
+        "boundary_recall": 0.09448818897637795,
+        "gold_segments_mean": 3.54,
+        "predicted_segments_mean": 3.54,
+        "segment_count_signed_bias": 0.0
+      },
+      "right_reset": {
+        "Pk": 0.33291925465838507,
+        "WindowDiff": 0.3627329192546584,
+        "boundary_f1": 0.15748031496062992,
+        "boundary_precision": 0.15748031496062992,
+        "boundary_recall": 0.15748031496062992,
+        "gold_segments_mean": 3.54,
+        "predicted_segments_mean": 3.54,
+        "segment_count_signed_bias": 0.0
+      }
+    },
+    "no_cuts": {
+      "Pk": 0.30434782608695654,
+      "WindowDiff": 0.30434782608695654,
+      "boundary_f1": 0.0,
+      "boundary_precision": 0.0,
+      "boundary_recall": 0.0,
+      "gold_segments_mean": 3.54,
+      "predicted_segments_mean": 1.0,
+      "segment_count_signed_bias": -2.54
+    },
+    "warning": "The exact-count diagnostic receives each document's gold number of sections and is not an operational result."
+  },
+  "format": "right_reset.wiki50_audit.v1",
+  "paired": {
+    "right_reset_minus_bge_boundary": {
+      "Pk_difference": -0.0016563146997929379,
+      "interval": [
+        -0.04665825272734141,
+        0.04484793990996278
+      ]
+    },
+    "right_reset_minus_lexical_cohesion": {
+      "Pk_difference": 0.03354037267080745,
+      "interval": [
+        -0.009160956502574555,
+        0.07619915218843969
+      ]
+    },
+    "right_reset_minus_local_hidden_distance": {
+      "Pk_difference": 0.03354037267080745,
+      "interval": [
+        -0.009160956502574555,
+        0.07619915218843969
+      ]
+    },
+    "right_reset_minus_residual_jump": {
+      "Pk_difference": 0.03354037267080745,
+      "interval": [
+        -0.009160956502574555,
+        0.07619915218843969
+      ]
+    },
+    "right_reset_minus_uniform_length": {
+      "Pk_difference": -0.26956521739130435,
+      "interval": [
+        -0.3688499946338201,
+        -0.16393989772698603
+      ]
+    }
+  },
+  "primary_summary": {
+    "bge_boundary": {
+      "Pk": 0.33954451345755693,
+      "Pk_interval": [
+        0.2882142346664311,
+        0.3773675519273525
+      ],
+      "WindowDiff": 0.34285714285714286,
+      "boundary_f1": 0.11428571428571428,
+      "boundary_precision": 0.20833333333333334,
+      "boundary_recall": 0.07874015748031496,
+      "gold_segments_mean": 3.54,
+      "mean_average_precision": 0.30127892815704693,
+      "predicted_segments_mean": 1.96,
+      "segment_count_signed_bias": -1.58
+    },
+    "lexical_cohesion": {
+      "Pk": 0.30434782608695654,
+      "Pk_interval": [
+        0.2674904859268377,
+        0.3429823842003579
+      ],
+      "WindowDiff": 0.30434782608695654,
+      "boundary_f1": 0.0,
+      "boundary_precision": 0.0,
+      "boundary_recall": 0.0,
+      "gold_segments_mean": 3.54,
+      "mean_average_precision": 0.232554296912123,
+      "predicted_segments_mean": 1.0,
+      "segment_count_signed_bias": -2.54
+    },
+    "local_hidden_distance": {
+      "Pk": 0.30434782608695654,
+      "Pk_interval": [
+        0.2674904859268377,
+        0.3429823842003579
+      ],
+      "WindowDiff": 0.30434782608695654,
+      "boundary_f1": 0.0,
+      "boundary_precision": 0.0,
+      "boundary_recall": 0.0,
+      "gold_segments_mean": 3.54,
+      "mean_average_precision": 0.30396939094246145,
+      "predicted_segments_mean": 1.0,
+      "segment_count_signed_bias": -2.54
+    },
+    "residual_jump": {
+      "Pk": 0.30434782608695654,
+      "Pk_interval": [
+        0.2674904859268377,
+        0.3429823842003579
+      ],
+      "WindowDiff": 0.30434782608695654,
+      "boundary_f1": 0.0,
+      "boundary_precision": 0.0,
+      "boundary_recall": 0.0,
+      "gold_segments_mean": 3.54,
+      "mean_average_precision": 0.22476711073006325,
+      "predicted_segments_mean": 1.0,
+      "segment_count_signed_bias": -2.54
+    },
+    "right_reset": {
+      "Pk": 0.337888198757764,
+      "Pk_interval": [
+        0.2754458147720398,
+        0.39869707133585364
+      ],
+      "WindowDiff": 0.3556935817805383,
+      "boundary_f1": 0.09756097560975609,
+      "boundary_precision": 0.1282051282051282,
+      "boundary_recall": 0.07874015748031496,
+      "gold_segments_mean": 3.54,
+      "mean_average_precision": 0.2840971749042131,
+      "predicted_segments_mean": 2.56,
+      "segment_count_signed_bias": -0.98
+    },
+    "uniform_length": {
+      "Pk": 0.6074534161490683,
+      "Pk_interval": [
+        0.5368628536612492,
+        0.6607612752958149
+      ],
+      "WindowDiff": 0.6674948240165631,
+      "boundary_f1": 0.03947368421052632,
+      "boundary_precision": 0.03389830508474576,
+      "boundary_recall": 0.047244094488188976,
+      "gold_segments_mean": 3.54,
+      "mean_average_precision": null,
+      "predicted_segments_mean": 4.54,
+      "segment_count_signed_bias": 1.0
+    }
+  },
+  "protocol": "experiments/wiki50_protocol_v2.json",
+  "protocol_sha256": "4c2f7fa16ab076faa410250632cb93856356560b83d1afe803b738fdaee33fc2",
+  "published_reference_Pk": {
+    "GraphSeg": 0.6356,
+    "Koshorek_supervised_model": 0.1824,
+    "human": 0.1497,
+    "random": 0.5265
+  },
+  "scoring_runtime_excluding_model_load": {
+    "bge": {
+      "documents": 80,
+      "maximum_scoring_seconds": 2.5782206670010055,
+      "mean_scoring_seconds": 0.369066479137382,
+      "median_scoring_seconds": 0.2235842505015171,
+      "total_scoring_seconds": 29.525318330990558
+    },
+    "lexical": {
+      "documents": 80,
+      "maximum_scoring_seconds": 0.007924292000097921,
+      "mean_scoring_seconds": 0.0011489468747640785,
+      "median_scoring_seconds": 0.0006357289985317038,
+      "total_scoring_seconds": 0.09191574998112628
+    },
+    "qwen": {
+      "documents": 80,
+      "maximum_scoring_seconds": 56.5528142080002,
+      "mean_scoring_seconds": 4.638493705712472,
+      "median_scoring_seconds": 1.9447046250006679,
+      "total_scoring_seconds": 371.07949645699773
+    }
+  },
+  "source_text_in_score_artifacts": false,
+  "status": "passed",
+  "strict_json": true
+}

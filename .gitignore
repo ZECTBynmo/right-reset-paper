@@ -14,6 +14,7 @@ tmp/
 *.tmp
 chunks.json
 results/ocr_curation_corpora/
+results/wiki50_v2_data/
 results/independent_adjacency_v1/calibration_corpus.json
 results/independent_adjacency_v1/calibration_streams.json
 results/independent_adjacency_v1/evaluation_corpus.json

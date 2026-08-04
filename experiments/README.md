@@ -8,6 +8,7 @@ Only experiments used by the paper are included:
 - layer, scoring-window, persistence, and reset-prefix controls;
 - Qwen3-4B application runtime;
 - prompted Qwen3-4B segmentation;
+- the Wiki-50 conventional-sectioning control;
 - generation of the qualitative application figure.
 
 Several frozen runners import common utilities from modules whose filenames
@@ -24,6 +25,11 @@ be checked without loading the model:
 ```bash
 uv run --extra experiment python -m experiments.audit_prompted_segmenter
 ```
+
+The Wiki-50 control uses `wiki50_protocol_v2.json`. Preparation, separate
+memory-bounded scorers, evaluation, and audit commands are documented in
+[`WIKI50.md`](WIKI50.md); source articles remain local and are not
+redistributed.
 
 See [`../REPRODUCIBILITY.md`](../REPRODUCIBILITY.md) for the claim-to-artifact
 map and commands.

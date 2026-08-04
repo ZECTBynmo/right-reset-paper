@@ -1,0 +1,493 @@
+{
+  "documents": [
+    {
+      "archive_member": "wiki_727/dev/11/37/71/11377186",
+      "document_id": "11377186",
+      "internal_boundary_sentences": [
+        10
+      ],
+      "segment_sentence_lengths": [
+        11,
+        38
+      ],
+      "sentence_count": 49,
+      "text_sha256": "17697d85e43c261f8eb882bfb19f70863766f98b8c411fbce08685c171a866e1"
+    },
+    {
+      "archive_member": "wiki_727/dev/43/03/27/4303272",
+      "document_id": "4303272",
+      "internal_boundary_sentences": [],
+      "segment_sentence_lengths": [
+        22
+      ],
+      "sentence_count": 22,
+      "text_sha256": "d19d98f698570941c58a57fd8ac15bb0c9710b70f4cb6157f86a9969a16beda5"
+    },
+    {
+      "archive_member": "wiki_727/dev/24/13/95/2413952",
+      "document_id": "2413952",
+      "internal_boundary_sentences": [
+        2
+      ],
+      "segment_sentence_lengths": [
+        3,
+        6
+      ],
+      "sentence_count": 9,
+      "text_sha256": "4f1b366f3f7c753c61624bffdf3cb99a57a28f2b162ed90e77425f6db03be7c3"
+    },
+    {
+      "archive_member": "wiki_727/dev/90/04/64/9004645",
+      "document_id": "9004645",
+      "internal_boundary_sentences": [
+        2,
+        5,
+        9
+      ],
+      "segment_sentence_lengths": [
+        3,
+        3,
+        4,
+        3
+      ],
+      "sentence_count": 13,
+      "text_sha256": "5185287fd330857a29f7ab13f24eb7ca979d4682c57f426db7a708ab8ff59cb1"
+    },
+    {
+      "archive_member": "wiki_727/dev/11/15/19/1115197",
+      "document_id": "1115197",
+      "internal_boundary_sentences": [
+        13,
+        16,
+        51
+      ],
+      "segment_sentence_lengths": [
+        14,
+        3,
+        35,
+        14
+      ],
+      "sentence_count": 66,
+      "text_sha256": "82a27e3c993d31192439e0e2bfc009412ed65489a6a9d169a5bac46e56d2f86a"
+    },
+    {
+      "archive_member": "wiki_727/dev/95/81/59/9581594",
+      "document_id": "9581594",
+      "internal_boundary_sentences": [
+        1
+      ],
+      "segment_sentence_lengths": [
+        2,
+        18
+      ],
+      "sentence_count": 20,
+      "text_sha256": "2d5659f534ae86ff98586c4c5c43d5cab1a6a7c436acdc51f9c7b7243f17db87"
+    },
+    {
+      "archive_member": "wiki_727/dev/65/98/71/6598710",
+      "document_id": "6598710",
+      "internal_boundary_sentences": [
+        2,
+        5
+      ],
+      "segment_sentence_lengths": [
+        3,
+        3,
+        4
+      ],
+      "sentence_count": 10,
+      "text_sha256": "5549e2ed3591c55a4b193dad2e82b6c480a0f9e7f9b40eaa9f57997577157653"
+    },
+    {
+      "archive_member": "wiki_727/dev/10/92/95/10929508",
+      "document_id": "10929508",
+      "internal_boundary_sentences": [
+        4,
+        10,
+        15,
+        19,
+        26,
+        30,
+        35,
+        45
+      ],
+      "segment_sentence_lengths": [
+        5,
+        6,
+        5,
+        4,
+        7,
+        4,
+        5,
+        10,
+        3
+      ],
+      "sentence_count": 49,
+      "text_sha256": "4adfb1be806d40e29431026b21432faafbf11dcd282a7249ea6a42a91ad3e66d"
+    },
+    {
+      "archive_member": "wiki_727/dev/20/25/54/2025542",
+      "document_id": "2025542",
+      "internal_boundary_sentences": [
+        3,
+        12,
+        16
+      ],
+      "segment_sentence_lengths": [
+        4,
+        9,
+        4,
+        6
+      ],
+      "sentence_count": 23,
+      "text_sha256": "5f35a76132165248c6aeb85d8ba79f659dc9c491c156519192ee505a626a21e7"
+    },
+    {
+      "archive_member": "wiki_727/dev/20/25/54/2025540",
+      "document_id": "2025540",
+      "internal_boundary_sentences": [
+        8
+      ],
+      "segment_sentence_lengths": [
+        9,
+        14
+      ],
+      "sentence_count": 23,
+      "text_sha256": "fec51d1ce44c7e94206fdd6bdf75eddaf9b6714774a8168a0d3ba7d06001c128"
+    },
+    {
+      "archive_member": "wiki_727/dev/57/69/27/5769275",
+      "document_id": "5769275",
+      "internal_boundary_sentences": [
+        15
+      ],
+      "segment_sentence_lengths": [
+        16,
+        3
+      ],
+      "sentence_count": 19,
+      "text_sha256": "b200538d6ed392dfa0b56117cd1e341e8615b0a72ee3d8050a38eaf948b34dbe"
+    },
+    {
+      "archive_member": "wiki_727/dev/12/72/68/1272686",
+      "document_id": "1272686",
+      "internal_boundary_sentences": [
+        6,
+        12,
+        29
+      ],
+      "segment_sentence_lengths": [
+        7,
+        6,
+        17,
+        5
+      ],
+      "sentence_count": 35,
+      "text_sha256": "13ae8a9090a9468c739bc6aa029f32cf1bef50e0da5b05a671304595cab773b1"
+    },
+    {
+      "archive_member": "wiki_727/dev/32/64/82/3264827",
+      "document_id": "3264827",
+      "internal_boundary_sentences": [
+        10
+      ],
+      "segment_sentence_lengths": [
+        11,
+        10
+      ],
+      "sentence_count": 21,
+      "text_sha256": "97634c9102369d044173f7afff9eb05346bf250322bc44b7c72031ecc83fe25d"
+    },
+    {
+      "archive_member": "wiki_727/dev/38/79/95/3879950",
+      "document_id": "3879950",
+      "internal_boundary_sentences": [
+        5,
+        7,
+        10,
+        14,
+        16
+      ],
+      "segment_sentence_lengths": [
+        6,
+        2,
+        3,
+        4,
+        2,
+        2
+      ],
+      "sentence_count": 19,
+      "text_sha256": "e8aa7116764b83f73fefd8a43c4d0d709ae0debe417929cac392c3ebb75dad7f"
+    },
+    {
+      "archive_member": "wiki_727/dev/12/18/37/12183701",
+      "document_id": "12183701",
+      "internal_boundary_sentences": [
+        4,
+        12,
+        21,
+        25,
+        30,
+        41
+      ],
+      "segment_sentence_lengths": [
+        5,
+        8,
+        9,
+        4,
+        5,
+        11,
+        85
+      ],
+      "sentence_count": 127,
+      "text_sha256": "b2b7bfceeb8901401625cb121e85541cae6c3736950ac933cdb8222a05da58cb"
+    },
+    {
+      "archive_member": "wiki_727/dev/72/39/13/7239137",
+      "document_id": "7239137",
+      "internal_boundary_sentences": [
+        23
+      ],
+      "segment_sentence_lengths": [
+        24,
+        5
+      ],
+      "sentence_count": 29,
+      "text_sha256": "a6f13753e0ca40afb7ad0a51fa32763c3ac58cc9279f852ac9c87ff12e09e46c"
+    },
+    {
+      "archive_member": "wiki_727/dev/23/66/32/2366326",
+      "document_id": "2366326",
+      "internal_boundary_sentences": [],
+      "segment_sentence_lengths": [
+        18
+      ],
+      "sentence_count": 18,
+      "text_sha256": "c985a8cdd62c2851f17f28c3a59531f70178c780b85fb9ec46e636eaa82e5bce"
+    },
+    {
+      "archive_member": "wiki_727/dev/12/60/74/1260747",
+      "document_id": "1260747",
+      "internal_boundary_sentences": [
+        6,
+        10,
+        12
+      ],
+      "segment_sentence_lengths": [
+        7,
+        4,
+        2,
+        8
+      ],
+      "sentence_count": 21,
+      "text_sha256": "fa6b72be4fa6c2eed5b8c5ff247e0575bf7c771fd254d0f56ab130b9383276aa"
+    },
+    {
+      "archive_member": "wiki_727/dev/03/27/51/327511",
+      "document_id": "327511",
+      "internal_boundary_sentences": [
+        4,
+        7
+      ],
+      "segment_sentence_lengths": [
+        5,
+        3,
+        5
+      ],
+      "sentence_count": 13,
+      "text_sha256": "977285ef3a1ca52110734557a96113ac67094b551782a318b1cbc22bf4972bc4"
+    },
+    {
+      "archive_member": "wiki_727/dev/04/42/37/442370",
+      "document_id": "442370",
+      "internal_boundary_sentences": [
+        5
+      ],
+      "segment_sentence_lengths": [
+        6,
+        251
+      ],
+      "sentence_count": 257,
+      "text_sha256": "d206e018952cc85242b2d0869e82d7acb28e8ea319f80d09334e43b18bbb2f4d"
+    },
+    {
+      "archive_member": "wiki_727/dev/35/93/75/3593759",
+      "document_id": "3593759",
+      "internal_boundary_sentences": [
+        6,
+        9,
+        14,
+        18,
+        30,
+        34,
+        38
+      ],
+      "segment_sentence_lengths": [
+        7,
+        3,
+        5,
+        4,
+        12,
+        4,
+        4,
+        2
+      ],
+      "sentence_count": 41,
+      "text_sha256": "f85474e5a092139dbe75e331a811513221023ea0a5d13cb802adf23f10d39a38"
+    },
+    {
+      "archive_member": "wiki_727/dev/08/00/46/800465",
+      "document_id": "800465",
+      "internal_boundary_sentences": [
+        56,
+        66
+      ],
+      "segment_sentence_lengths": [
+        57,
+        10,
+        27
+      ],
+      "sentence_count": 94,
+      "text_sha256": "185f35bc09d121ae920c2fa86beb593faa9d2942a7d3cc7fe7daf3d5e2d9e7d5"
+    },
+    {
+      "archive_member": "wiki_727/dev/08/93/77/893770",
+      "document_id": "893770",
+      "internal_boundary_sentences": [
+        28,
+        53
+      ],
+      "segment_sentence_lengths": [
+        29,
+        25,
+        7
+      ],
+      "sentence_count": 61,
+      "text_sha256": "e40a8fb0401d4a5729e957ca1f1f40ee6d029cb08c8b01ff680c493c4829928c"
+    },
+    {
+      "archive_member": "wiki_727/dev/52/35/05/5235058",
+      "document_id": "5235058",
+      "internal_boundary_sentences": [
+        40
+      ],
+      "segment_sentence_lengths": [
+        41,
+        12
+      ],
+      "sentence_count": 53,
+      "text_sha256": "46ac03e58d64282e27c66a927c7df768f054ad537bf5d972c8ad5e271ebcf57f"
+    },
+    {
+      "archive_member": "wiki_727/dev/27/09/64/2709646",
+      "document_id": "2709646",
+      "internal_boundary_sentences": [
+        43,
+        52,
+        55
+      ],
+      "segment_sentence_lengths": [
+        44,
+        9,
+        3,
+        34
+      ],
+      "sentence_count": 90,
+      "text_sha256": "1db4d857c9f9bbad01008e8e8237e15bdd5c4f94d0426d73389927aab6f6ed54"
+    },
+    {
+      "archive_member": "wiki_727/dev/13/53/59/1353591",
+      "document_id": "1353591",
+      "internal_boundary_sentences": [
+        12,
+        81,
+        99,
+        105,
+        122
+      ],
+      "segment_sentence_lengths": [
+        13,
+        69,
+        18,
+        6,
+        17,
+        5
+      ],
+      "sentence_count": 128,
+      "text_sha256": "f19f8fccef0a18aedeb8ccba3b4088777d53da2b944929046f97101014afe82c"
+    },
+    {
+      "archive_member": "wiki_727/dev/94/02/54/9402549",
+      "document_id": "9402549",
+      "internal_boundary_sentences": [
+        18,
+        66,
+        69,
+        71
+      ],
+      "segment_sentence_lengths": [
+        19,
+        48,
+        3,
+        2,
+        4
+      ],
+      "sentence_count": 76,
+      "text_sha256": "9386b870f6deddcd100b423bbf1dc6921d04a92f568a9d530e031ba882b4e3ab"
+    },
+    {
+      "archive_member": "wiki_727/dev/11/42/30/11423019",
+      "document_id": "11423019",
+      "internal_boundary_sentences": [
+        1
+      ],
+      "segment_sentence_lengths": [
+        2,
+        2
+      ],
+      "sentence_count": 4,
+      "text_sha256": "b073f6d4d4b5f95389d745cec9a3773f6548b9f1e27c2bb8a3f88aeb930c0e58"
+    },
+    {
+      "archive_member": "wiki_727/dev/07/22/97/722973",
+      "document_id": "722973",
+      "internal_boundary_sentences": [
+        10
+      ],
+      "segment_sentence_lengths": [
+        11,
+        6
+      ],
+      "sentence_count": 17,
+      "text_sha256": "11bb9dd125a2ee7bc1268960a33edfe5cf62191213df87f95f54d011fa2122cc"
+    },
+    {
+      "archive_member": "wiki_727/dev/41/96/69/4196693",
+      "document_id": "4196693",
+      "internal_boundary_sentences": [
+        5,
+        13
+      ],
+      "segment_sentence_lengths": [
+        6,
+        8,
+        7
+      ],
+      "sentence_count": 21,
+      "text_sha256": "fec6d08584c389c61752e13e0ef4efa00f762c7900bc60caba8a755b62b1444b"
+    }
+  ],
+  "format": "right_reset.wiki50_manifest.v1",
+  "source": {
+    "archive_filename": "wiki_727K.tar.bz2",
+    "archive_sha256": "873533aaffb5bf0250360bd8d57feaf8345e9653f2e7d66223295d74a8aa5191",
+    "dataset": "Wiki-727K",
+    "documents_sha256": "191544512184f48c8d30564d2fb2adda32ac5c49840ef72f43103e7e054a50ed",
+    "hierarchy": "top-level (level 2), with the level-1 preface removed",
+    "official_archive_url": "https://www.dropbox.com/sh/k3jh0fjbyr0gw0a/AADzAd9SDTrBnvs1qLCJY5cza?dl=1",
+    "official_repository": "https://github.com/koomri/text-segmentation",
+    "selection": "first 30 file members encountered in the pinned archive",
+    "special_tokens": "standalone list placeholders removed; list, formula, and code placeholder strings stripped, matching the authors' evaluation loader",
+    "split": "development"
+  }
+}

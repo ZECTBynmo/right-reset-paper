@@ -1,0 +1,62 @@
+{
+  "protocol": "wiki50_v2",
+  "date": "2026-08-03",
+  "status": "Exploratory public-benchmark protocol correction frozen before v2 model scoring; subsequently included in the paper as a conventional-sectioning control.",
+  "supersedes": "wiki50_v1 retained special placeholder sentences that the original authors' evaluation loader removes.",
+  "purpose": "Place Right Reset on the standard Wiki-50 section-segmentation benchmark introduced with Wiki-727K.",
+  "data": {
+    "calibration": "The first 30 development-file members encountered in the original authors' pinned Wiki-727K archive.",
+    "evaluation": "All 50 documents in the original authors' Wiki-50 archive.",
+    "archive_hashes": {
+      "wiki_727K.tar.bz2": "873533aaffb5bf0250360bd8d57feaf8345e9653f2e7d66223295d74a8aa5191",
+      "wiki_test_50.tar.bz2": "9a39de23dc3dfa5522819d485c82cb4454483543616c938da480d8de42ce8a2c"
+    },
+    "calibration_statistics": "30 documents, 104 sections, 1,428 sentences.",
+    "evaluation_statistics": "50 documents, 177 sections, 2,776 sentences.",
+    "input": "Section headings and explicit sentence markers are absent. Standalone list placeholders are removed; list, formula, and code placeholder strings are stripped, matching the authors' low-granularity evaluation loader. Remaining sentences are joined with one ordinary space.",
+    "gold": "Top-level (level-2) internal section boundaries at sentence resolution, with the level-1 Wikipedia preface removed. The final document boundary is excluded.",
+    "release": "Source text remains in ignored local corpora; text-free manifests record document IDs, original archive members, segmentation metadata, archive hashes, and text hashes."
+  },
+  "candidates": {
+    "definition": "Every internal sentence ending is a candidate edge.",
+    "alignment": "All scored methods receive exactly the same sentence-boundary candidates.",
+    "tail": "RR uses up to 24 right-side tokens and permits a shorter final window so every internal sentence edge can be scored."
+  },
+  "methods": {
+    "right_reset": "Qwen3-4B-Base layer 27, 24-token maximum right window, skip first reset token, preserved position IDs.",
+    "bge_boundary": "One minus cosine similarity between BGE-base-en-v1.5 embeddings of the three sentences immediately left and right of each edge.",
+    "local_hidden_distance": "One minus cosine similarity between mean Qwen layer-27 states in symmetric 24-token windows.",
+    "residual_jump": "One minus cosine similarity between Qwen layer-27 states immediately before and after the edge.",
+    "lexical_cohesion": "One minus cosine similarity between lowercased alphanumeric term-frequency vectors from three-sentence left and right windows.",
+    "uniform_length": "Deterministic cuts at the calibration-set mean section length in sentences."
+  },
+  "selection": {
+    "thresholds": "For each continuous score, choose one global raw-score threshold on the 30 calibration documents by minimizing weighted Pk; break ties by boundary F1 and then the higher threshold.",
+    "evaluation": "Freeze thresholds before applying them to Wiki-50. No Wiki-50 label or section count is available to the methods."
+  },
+  "metrics": {
+    "primary": "Weighted sentence-level Pk, matching Koshorek et al. (2018) and segeval 2.0.11; lower is better.",
+    "secondary": [
+      "WindowDiff",
+      "micro boundary precision",
+      "micro boundary recall",
+      "micro boundary F1",
+      "mean document average precision",
+      "predicted segment-count bias"
+    ],
+    "inference": "10,000 document-bootstrap resamples and paired method differences."
+  },
+  "published_references": {
+    "Koshorek_model_Pk": 0.1824,
+    "GraphSeg_Pk": 0.6356,
+    "random_baseline_Pk": 0.5265,
+    "human_Pk": 0.1497
+  },
+  "model": {
+    "name": "Qwen/Qwen3-4B-Base",
+    "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "dtype": "float16",
+    "device": "MPS"
+  },
+  "seed": 20260804
+}

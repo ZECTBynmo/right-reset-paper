@@ -1,0 +1,14 @@
+{
+  "document_id": "7370490",
+  "format": "right_reset.wiki50_scores.v1",
+  "runtime_seconds": 5.6541000958532095e-05,
+  "scores": {
+    "lexical_cohesion": {
+      "0": 0.49397568629501,
+      "1": 0.5692307692307692,
+      "2": 0.723733949243591
+    }
+  },
+  "sentence_count": 4,
+  "text_sha256": "5580cd503a28bdccedca8ce35b92bfc453f4267fbfe1dae5cd07a254088f5342"
+}

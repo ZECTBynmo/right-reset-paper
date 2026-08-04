@@ -55,7 +55,7 @@
 \maketitle
 
 \begin{abstract}
-Removing the left context from a causal language model reveals a useful kind of boundary: an edge where the model processes the same right-hand tokens with little change. We turn this observation into prefix-removal probing and introduce \RR{} (RR), which measures preservation of the right-hand hidden-state trajectory. A dynamic program converts RR edge scores into variable-length chunks. On flattened text formed by concatenating topically similar records after deleting their separators and layout, RR recovers 47.7\% of the original records as clean units, versus 25.9\% for a BGE embedding boundary, the strongest tested conventional training-free baseline. The advantage is unchanged after rendering and OCR. Passive scores from the same Qwen3-4B layer and direct prompting of a same-scale instruction model perform substantially worse. Across six language models, RR-selected cuts also undergo consistently less local output disruption than unselected candidate edges. An observed-token likelihood-ratio readout is competitive in some architectures, indicating that the central contribution is the intervention: context dependence itself can provide a boundary signal when surface structure is weak.
+Removing the left context from a causal language model reveals a useful kind of boundary: an edge where the model processes the same right-hand tokens with little change. We turn this observation into prefix-removal probing and introduce \RR{} (RR), which measures preservation of the right-hand hidden-state trajectory. A dynamic program converts RR edge scores into variable-length chunks. On flattened text formed by concatenating topically similar records after deleting their separators and layout, RR recovers 47.7\% of the original records as clean units, versus 25.9\% for a BGE embedding boundary, the strongest tested conventional baseline without task-specific model training. The gain persists after rendering and OCR. On conventional Wiki-50 sectioning, RR and BGE have nearly identical point estimates, and both trail a published supervised system. This provides no evidence of an RR advantage on conventional sectioning, where ordinary structural and semantic cues remain available. Passive scores from the same Qwen3-4B layer and direct prompting of a same-scale instruction model perform substantially worse on flattened records. Across six language models, RR-selected cuts also undergo consistently less local output disruption than unselected candidate edges. An observed-token likelihood-ratio readout is competitive in some architectures, indicating that the central contribution is the intervention: context dependence itself can provide a boundary signal when surface structure is weak.
 \end{abstract}
 
 \textbf{Keywords:} Right Reset; text chunking; causal language models; hidden states; prefix removal; OCR data curation
@@ -79,6 +79,8 @@ We make three contributions:
 \end{enumerate}
 
 Observed-token likelihood ratio provides a second readout of the same intervention. Its relative strength varies by architecture. This makes the conceptual hierarchy clear: prefix removal is the probing principle, RR is the primary hidden-state readout, dynamic programming turns scores into chunks, and flattened records are the main application test.
+
+A conventional Wiki-50 control sharpens the scope of the result: RR and BGE have nearly identical point estimates, while a published supervised segmenter performs substantially better. This provides no evidence of an RR advantage on conventional sectioning, where ordinary structural and semantic cues remain available.
 
 \section{Related Work}
 
@@ -179,20 +181,20 @@ subject to the hard length limits and eligible internal cuts. The bounded recurr
 \section{Flattened-Record Recovery}
 \label{sec:application}
 
-When topically similar records are concatenated after their separators and layout are removed, RR recovers 47.7\% of the original records as clean units. A BGE embedding boundary, the strongest tested conventional training-free baseline, recovers 25.9\%. This is the paper's main application result.
+When topically similar records are concatenated after their separators and layout are removed, RR recovers 47.7\% of the original records as clean units. A BGE embedding boundary, the strongest tested conventional baseline without task-specific model training, recovers 25.9\%. This is the paper's main application result.
 
 The benchmark contains 60 held-out streams built from 276 unique FiQA, NFCorpus, and SciFact records in BEIR \citep{thakur2021beir}; 15 calibration streams contain 65 additional records. Each stream contains three to six records joined by one ordinary space. BGE-base-en-v1.5 similarity is used to place related records next to one another, weakening topic-shift cues \citep{bgebasecard}. A second construction uses E5-base-v2 similarity, removing BGE's dual role in constructing the benchmark and serving as its strongest conventional baseline \citep{wang2022textembeddings}.
 
 We evaluate flattened original text and a one-column 180-DPI rendering processed by local Apple Vision OCR. Chunkers receive no line, page, bounding-box, whitespace-gap, source-record, or record-count information. All methods use word-boundary candidates on an eight-token grid plus sentence ends, 48--384-token hard limits, and a 192-token soft target. RR uses Qwen3-4B layer 27 and $W=24$. An open-count dynamic program charges a method-specific cut penalty calibrated only on the 15 calibration streams; record counts are not available at inference time.
 
-A predicted chunk is a clean recovered unit when it contains at least 90\% of one source record and at least 90\% of the chunk belongs to that record. Partition F1 is the harmonic mean of token-weighted chunk purity and record completeness. Observed-token LR is the comparison within the prefix-removal family. Conventional training-free baselines are BGE boundary distance, passive surprisal, sentence cuts, and a fixed grid. Three further controls use the same Qwen layer as RR: residual jump, symmetric local hidden-state distance, and attention isolation.
+A predicted chunk is a clean recovered unit when it contains at least 90\% of one source record and at least 90\% of the chunk belongs to that record. Partition F1 is the harmonic mean of token-weighted chunk purity and record completeness. Observed-token LR is the comparison within the prefix-removal family. Conventional baselines without task-specific model training are BGE boundary distance, passive surprisal, sentence cuts, and a fixed grid. Three further controls use the same Qwen layer as RR: residual jump, symmetric local hidden-state distance, and attention isolation.
 
 We also test direct prompting with instruction-tuned Qwen3-4B. It scores twelve tagged candidates at a time using 96 tokens of context on each side and returns a probability for every edge. This gives the prompted model bidirectional evidence while keeping the record count hidden. Its scores use the same candidate set, calibration split, and open-count dynamic program as RR. Statistics use 10,000 domain-stratified paired stream-bootstrap resamples.
 
 \begin{table}[H]
 \centering
 \scriptsize
-\caption{Flattened-record recovery with paired 95\% bootstrap intervals. BGE is the strongest tested conventional training-free baseline. Prompted Qwen is evaluated on the primary flattened-original construction.}
+\caption{Flattened-record recovery with paired 95\% bootstrap intervals. BGE is the strongest tested conventional baseline without task-specific model training. Prompted Qwen is evaluated on the primary flattened-original construction.}
 \label{tab:application}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{llccccc}
@@ -224,6 +226,33 @@ Rendering and OCR leave the RR--BGE advantage essentially unchanged. RR's clean-
 \end{figure}
 
 Figure~\ref{fig:examples} shows a complete recovery and a failure, illustrating both the signal and its document-level variation. Exact RR scoring is more expensive than one-pass scoring: on an M3 Max, the Qwen3-4B implementation processes 50,818 source tokens and 7,701 candidates in 289 seconds after warmup, or 176 source tokens per second. The chunkwise prompted baseline averages 25.0 seconds per stream, versus 4.8 seconds for RR on the same workload and hardware. This positions the current implementation for offline curation at the tested scale.
+
+\section{Conventional Sectioning Control}
+\label{sec:wiki50}
+
+Wiki-50 tests a different regime: ordinary Wikipedia articles whose top-level sections are generally marked by topic change and sentence structure \citep{koshorek2018segmentation}. We use the canonical 50-document test subset and 30 separate Wiki-727K development articles for calibration. The Wikipedia preface, headings, and special placeholders are removed using the original low-granularity protocol. Every internal sentence ending is a candidate. Each scored method receives the same text and candidates. No task-specific model parameters are trained; one global threshold is calibrated on the labeled development sample by minimizing sentence-level $P_k$. Test section counts are not provided.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Wiki-50 top-level sectioning. Lower $P_k$ is better. Intervals are 95\% document-bootstrap intervals; published results do not provide comparable intervals.}
+\label{tab:wiki50}
+\begin{tabular}{llc}
+\toprule
+Method & Setting & $P_k$ [95\% CI] \\
+\midrule
+Human \citep{koshorek2018segmentation} & Published manual result & 0.150 \\
+Supervised neural model \citep{koshorek2018segmentation} & Trained on Wiki-727K & 0.182 \\
+No cuts & Diagnostic & 0.304 [0.267, 0.343] \\
+\RR{} & Fixed scorer; dev threshold & 0.338 [0.275, 0.399] \\
+BGE boundary & Fixed scorer; dev threshold & 0.340 [0.288, 0.377] \\
+Random \citep{koshorek2018segmentation} & Published baseline & 0.527 \\
+GraphSeg \citep{koshorek2018segmentation} & Published unsupervised result & 0.636 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+RR and BGE are statistically indistinguishable: RR minus BGE is $-0.0017$ [$-0.0467$, 0.0448]. Both undersegment, predicting 2.56 and 1.96 sections per document against a gold mean of 3.54. The no-cut diagnostic has zero boundary recall but reaches $P_k=0.304$, illustrating that sparse boundaries and false-cut penalties make severe undersegmentation competitive under this metric. This provides no evidence of an RR advantage on conventional sectioning, where ordinary structural and semantic cues remain available. The control complements rather than extends the flattened-record result.
 
 \section{Evidence for the Boundary Signal}
 \label{sec:mechanism}
@@ -271,15 +300,15 @@ The experiments support a simple interpretation. Causal models contain boundary 
 
 The hidden-state and likelihood readouts have different advantages. RR avoids vocabulary normalization and uses a representation available before the output projection. Observed-token LR has a direct behavioral interpretation and wins in some architectures. Together they show that complete prefix removal is the central operation, with RR as the primary hidden-state readout.
 
-The flattened-record experiment shows where this distinction matters. Sentence and embedding boundaries are natural choices for ordinary documents. When separators disappear and neighboring units are deliberately similar, contextual dependence supplies information those methods lack. The same principle may be useful in data preparation, record recovery, and domain-specific sequences with weak layout conventions.
+The Wiki-50 and flattened-record experiments show where this distinction matters. On ordinary Wikipedia sections, RR and BGE have nearly identical point estimates, and both trail a published supervised segmenter. This provides no evidence of an RR advantage on conventional sectioning, where ordinary structural and semantic cues remain available. When separators disappear and neighboring units are deliberately similar, contextual dependence supplies information those methods lack. The result is therefore a regime-specific advantage, not a claim that RR replaces conventional chunkers. The same principle may be useful in data preparation, record recovery, and domain-specific sequences with weak layout conventions.
 
 \section{Limitations}
 
-RR measures local, checkpoint-specific context dependence. Layer, window, and reset prefix affect its rankings, and hidden-state cosine is not invariant to representation reparameterization. The flattened-record benchmark covers 276 English records from three domains, and the application comparison is limited to training-free methods. Exact RR also requires one reset-window evaluation per candidate edge, making it substantially more expensive than one-pass chunkers. Broader corpora, supervised comparators, and cheaper approximations are natural next steps.
+RR measures local, checkpoint-specific context dependence. Layer, window, and reset prefix affect its rankings, and hidden-state cosine is not invariant to representation reparameterization. The flattened-record benchmark covers 276 English records from three domains, and its application comparison is limited to methods without task-specific model training. The Wiki-50 control includes a published supervised reference but is small, uses only Wikipedia, and both RR and BGE undersegment; its test intervals condition on one fixed 30-document calibration sample. Exact RR also requires one reset-window evaluation per candidate edge, making it substantially more expensive than one-pass chunkers. Broader corpora, matched supervised comparators, and cheaper approximations are natural next steps.
 
 \section{Conclusion}
 
-Removing a prefix reveals how much the text to its right still depends on what came before. \RR{} turns that dependence into a boundary score by measuring preservation of the right-hand hidden-state trajectory, and dynamic programming turns the scores into chunks. The signal appears across six language models and recovers substantially more flattened source records than the tested conventional, prompted, and same-model passive baselines. The broader finding is simple: when visible structure and topic shifts are weak, context dependence itself can reveal where a sequence should be divided.
+Removing a prefix reveals how much the text to its right still depends on what came before. \RR{} turns that dependence into a boundary score by measuring preservation of the right-hand hidden-state trajectory, and dynamic programming turns the scores into chunks. On conventional Wiki-50 sectioning, RR and BGE have nearly identical point estimates, and both trail a published supervised segmenter. This provides no evidence of an RR advantage where ordinary structural and semantic cues remain available. When those cues are weak, RR recovers substantially more flattened source records than the tested conventional, prompted, and same-model passive baselines. The broader finding is simple: context dependence is most useful as a boundary signal where ordinary chunking cues fall short.
 
 \section*{Competing Interests}
 
@@ -331,6 +360,14 @@ The open-count application recurrence maximizes
  -0.02\sum_{k}\left(\frac{t_k-t_{k-1}-192}{192}\right)^2,
 \]
 where the cut penalty $\rho$ is selected separately for each method using only the calibration streams. The gold record count is absent from inference.
+
+\subsection{Wiki-50 control}
+
+Wiki-50 is read from the original authors' archives. The 50 test documents contain 177 top-level sections and 2,776 sentences after removing the level-1 preface, folding subsections into their parent sections, and applying the original list, formula, and code-placeholder filtering. The calibration sample is the first 30 development-file members in the pinned archive order rather than a random sample; it contains 104 sections and 1,428 sentences. The two samples share no document IDs. RR uses Qwen3-4B layer 27, $W=24$, and $s=1$; BGE compares three-sentence windows on each side. Residual jump, local hidden-state distance, lexical cohesion, uniform length, and no-cut diagnostics are also recorded.
+
+Each continuous method receives every internal sentence ending and one raw-score threshold calibrated only on the labeled development sample. No task-specific model parameters are trained. The primary metric is weighted sentence-level $P_k$ as implemented by \texttt{segeval} 2.0.11. Intervals use 10,000 document-bootstrap resamples, condition on the frozen development-calibrated thresholds, and do not include calibration-sample uncertainty.
+
+A non-operational ranking diagnostic supplies each method the gold number of sections. Under $P_k$, RR produces the best partition among the tested fixed scorers: 0.333, versus 0.363 for local hidden-state distance and 0.385 for BGE. Exact-boundary F1 is 0.157 for RR, 0.197 for local hidden-state distance, and 0.213 for BGE; mean average precision is 0.284, 0.304, and 0.301, respectively. The diagnostic therefore shows lower-$P_k$ partition geometry for RR when the count is fixed, not uniformly superior ranking of the exact gold boundaries.
 
 \subsection{Configuration controls}
 \label{app:configuration}

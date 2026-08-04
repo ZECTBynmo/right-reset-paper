@@ -8,9 +8,9 @@ the edge scores into variable-length chunks.
 The paper's main application is flattened text: neighboring records are
 topically similar, while separators and layout are removed. RR recovers 47.7%
 of source records as clean units, compared with 25.9% for the strongest tested
-conventional training-free baseline. The advantage persists after rendering
-and OCR. A same-scale prompted Qwen3-4B segmenter reaches 3.1% under the same
-candidate and open-count constraints.
+conventional baseline without task-specific model training. The advantage
+persists after rendering and OCR. A same-scale prompted Qwen3-4B segmenter
+reaches 3.1% under the same candidate and open-count constraints.
 
 - Paper: [paper/right_reset_paper.pdf](paper/right_reset_paper.pdf)
 - Reproduction guide: [REPRODUCIBILITY.md](REPRODUCIBILITY.md)

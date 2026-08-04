@@ -21,6 +21,7 @@ FORBIDDEN_KEYS = {
 
 FORBIDDEN_PATHS = (
     Path("results/ocr_curation_corpora"),
+    Path("results/wiki50_v2_data"),
     Path("results/independent_adjacency_v1/calibration_corpus.json"),
     Path("results/independent_adjacency_v1/calibration_streams.json"),
     Path("results/independent_adjacency_v1/evaluation_corpus.json"),

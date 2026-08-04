@@ -1,0 +1,820 @@
+{
+  "documents": [
+    {
+      "archive_member": "data/28187",
+      "document_id": "28187",
+      "internal_boundary_sentences": [
+        7,
+        63,
+        126,
+        148,
+        157
+      ],
+      "segment_sentence_lengths": [
+        8,
+        56,
+        63,
+        22,
+        9,
+        8
+      ],
+      "sentence_count": 166,
+      "text_sha256": "c15e312773d3da8b84d6a5eddfb0f2bc574e9d38c163f1dc0f04d0414b8903ad"
+    },
+    {
+      "archive_member": "data/31444",
+      "document_id": "31444",
+      "internal_boundary_sentences": [
+        11,
+        27
+      ],
+      "segment_sentence_lengths": [
+        12,
+        16,
+        6
+      ],
+      "sentence_count": 34,
+      "text_sha256": "cb8329013b17c5b52896fb8c4cb3e5e06eae0b185354761897c2c0e4c2dfa4b5"
+    },
+    {
+      "archive_member": "data/32431",
+      "document_id": "32431",
+      "internal_boundary_sentences": [
+        17,
+        30,
+        88,
+        102,
+        112,
+        146,
+        166
+      ],
+      "segment_sentence_lengths": [
+        18,
+        13,
+        58,
+        14,
+        10,
+        34,
+        20,
+        14
+      ],
+      "sentence_count": 181,
+      "text_sha256": "24ea578808d01877240891417b94492050d174dc4e2121b77f141ab14ad47dce"
+    },
+    {
+      "archive_member": "data/44426",
+      "document_id": "44426",
+      "internal_boundary_sentences": [
+        5
+      ],
+      "segment_sentence_lengths": [
+        6,
+        10
+      ],
+      "sentence_count": 16,
+      "text_sha256": "5a9c688a5be2ed5f7b22971f84cfebcdf9a8f3f4a54e3bd3be102c3b0a903261"
+    },
+    {
+      "archive_member": "data/109461",
+      "document_id": "109461",
+      "internal_boundary_sentences": [
+        2
+      ],
+      "segment_sentence_lengths": [
+        3,
+        17
+      ],
+      "sentence_count": 20,
+      "text_sha256": "e4f375ad25fa1b0da0e8cef1fdebc896c8449f93c2aa56b567d845eaab355fa5"
+    },
+    {
+      "archive_member": "data/111174",
+      "document_id": "111174",
+      "internal_boundary_sentences": [
+        29,
+        32
+      ],
+      "segment_sentence_lengths": [
+        30,
+        3,
+        17
+      ],
+      "sentence_count": 50,
+      "text_sha256": "02503b9fbcebb8b7ef18bb771f747b84a8230987d00453e941aaa0474e6565ba"
+    },
+    {
+      "archive_member": "data/123319",
+      "document_id": "123319",
+      "internal_boundary_sentences": [
+        7,
+        9
+      ],
+      "segment_sentence_lengths": [
+        8,
+        2,
+        27
+      ],
+      "sentence_count": 37,
+      "text_sha256": "cb8800da719177fbd4ef9c181db5b9c2e5834849a3b3de98e9dd070659116a8e"
+    },
+    {
+      "archive_member": "data/149766",
+      "document_id": "149766",
+      "internal_boundary_sentences": [
+        6,
+        39
+      ],
+      "segment_sentence_lengths": [
+        7,
+        33,
+        8
+      ],
+      "sentence_count": 48,
+      "text_sha256": "dc2845a0f6977a88cc320b0a87bf96329e457fd0c98586f6b5ad0a2506611855"
+    },
+    {
+      "archive_member": "data/338825",
+      "document_id": "338825",
+      "internal_boundary_sentences": [
+        2,
+        9,
+        17,
+        85,
+        140,
+        144,
+        151,
+        188,
+        193
+      ],
+      "segment_sentence_lengths": [
+        3,
+        7,
+        8,
+        68,
+        55,
+        4,
+        7,
+        37,
+        5,
+        32
+      ],
+      "sentence_count": 226,
+      "text_sha256": "09563a229fdcacb2c9686afe5dc272b15170df6beaac06834cf4d3c02a2630b0"
+    },
+    {
+      "archive_member": "data/380143",
+      "document_id": "380143",
+      "internal_boundary_sentences": [
+        20,
+        25,
+        32,
+        40
+      ],
+      "segment_sentence_lengths": [
+        21,
+        5,
+        7,
+        8,
+        3
+      ],
+      "sentence_count": 44,
+      "text_sha256": "5f4b4fa58a3adacef807045b5ca67cb1108b80975044e10a7e30f3987b33a642"
+    },
+    {
+      "archive_member": "data/426889",
+      "document_id": "426889",
+      "internal_boundary_sentences": [
+        7,
+        58
+      ],
+      "segment_sentence_lengths": [
+        8,
+        51,
+        8
+      ],
+      "sentence_count": 67,
+      "text_sha256": "ef74135044a5eabd79cc3f4f042d3fdb1cb486357c535af5b13b15672a9781b0"
+    },
+    {
+      "archive_member": "data/582816",
+      "document_id": "582816",
+      "internal_boundary_sentences": [
+        8,
+        13,
+        20,
+        23
+      ],
+      "segment_sentence_lengths": [
+        9,
+        5,
+        7,
+        3,
+        4
+      ],
+      "sentence_count": 28,
+      "text_sha256": "1c061df1d58a5c96041152e6dda5f820ead89057012b9cc9692c5566bc266dd3"
+    },
+    {
+      "archive_member": "data/599217",
+      "document_id": "599217",
+      "internal_boundary_sentences": [
+        34
+      ],
+      "segment_sentence_lengths": [
+        35,
+        5
+      ],
+      "sentence_count": 40,
+      "text_sha256": "5d7ac0d533d535f52079fc1efc0fb4e4cf589c485e6dc4aeecee7e2e87ad77d6"
+    },
+    {
+      "archive_member": "data/751683",
+      "document_id": "751683",
+      "internal_boundary_sentences": [
+        5
+      ],
+      "segment_sentence_lengths": [
+        6,
+        5
+      ],
+      "sentence_count": 11,
+      "text_sha256": "4604e3525b84c1d512404f784d78773874e3b9e5b4dcc38487a7212a7a4b8413"
+    },
+    {
+      "archive_member": "data/910628",
+      "document_id": "910628",
+      "internal_boundary_sentences": [
+        21,
+        25
+      ],
+      "segment_sentence_lengths": [
+        22,
+        4,
+        5
+      ],
+      "sentence_count": 31,
+      "text_sha256": "19e59f78735f8c93a822914762d08da70f1f3d9689200f58cb5fffe118686b45"
+    },
+    {
+      "archive_member": "data/961796",
+      "document_id": "961796",
+      "internal_boundary_sentences": [
+        21,
+        44,
+        57
+      ],
+      "segment_sentence_lengths": [
+        22,
+        23,
+        13,
+        6
+      ],
+      "sentence_count": 64,
+      "text_sha256": "5b2a2e5d013df977813085c4abc4d85dfc34703d80537f73f04e93ca9bd171fb"
+    },
+    {
+      "archive_member": "data/988580",
+      "document_id": "988580",
+      "internal_boundary_sentences": [
+        4,
+        135
+      ],
+      "segment_sentence_lengths": [
+        5,
+        131,
+        2
+      ],
+      "sentence_count": 138,
+      "text_sha256": "6b326cccc57474d805fbcf9d50dcdf947d7f0e088f933093fc57b5d1c4daa235"
+    },
+    {
+      "archive_member": "data/1057453",
+      "document_id": "1057453",
+      "internal_boundary_sentences": [
+        21,
+        24,
+        27,
+        30
+      ],
+      "segment_sentence_lengths": [
+        22,
+        3,
+        3,
+        3,
+        2
+      ],
+      "sentence_count": 33,
+      "text_sha256": "9635c399398517efaece4199b6cba63064b966c975ca0b08e6c6f5b41cf40835"
+    },
+    {
+      "archive_member": "data/1064845",
+      "document_id": "1064845",
+      "internal_boundary_sentences": [
+        7,
+        13
+      ],
+      "segment_sentence_lengths": [
+        8,
+        6,
+        7
+      ],
+      "sentence_count": 21,
+      "text_sha256": "9d4cc78a2aeb54f79325af36759435db3993cae74e9f05910593e5fb74c3442a"
+    },
+    {
+      "archive_member": "data/1198312",
+      "document_id": "1198312",
+      "internal_boundary_sentences": [
+        4,
+        7
+      ],
+      "segment_sentence_lengths": [
+        5,
+        3,
+        4
+      ],
+      "sentence_count": 12,
+      "text_sha256": "ab579a0d1457518fb5d9739bbd391267722d82ff386f1a916f2ae151b037fbcc"
+    },
+    {
+      "archive_member": "data/1276536",
+      "document_id": "1276536",
+      "internal_boundary_sentences": [
+        8,
+        15,
+        17,
+        19,
+        89
+      ],
+      "segment_sentence_lengths": [
+        9,
+        7,
+        2,
+        2,
+        70,
+        5
+      ],
+      "sentence_count": 95,
+      "text_sha256": "8905bd1c04d19a0b3a7aa6e12fa7cfa00902b904099966046d570792e75b8c71"
+    },
+    {
+      "archive_member": "data/1928841",
+      "document_id": "1928841",
+      "internal_boundary_sentences": [
+        55
+      ],
+      "segment_sentence_lengths": [
+        56,
+        5
+      ],
+      "sentence_count": 61,
+      "text_sha256": "69432e1c218b848d93a50f5b8bd6822e1e337d8886ba129ac782f736c1afbbb3"
+    },
+    {
+      "archive_member": "data/2025011",
+      "document_id": "2025011",
+      "internal_boundary_sentences": [
+        1,
+        18,
+        24,
+        30,
+        33
+      ],
+      "segment_sentence_lengths": [
+        2,
+        17,
+        6,
+        6,
+        3,
+        4
+      ],
+      "sentence_count": 38,
+      "text_sha256": "da5d6d4d0706a705eb170cfd0e45362ea2ee97a685c69d906297dbd33c83e309"
+    },
+    {
+      "archive_member": "data/2070518",
+      "document_id": "2070518",
+      "internal_boundary_sentences": [
+        8,
+        141,
+        159,
+        291,
+        366,
+        368
+      ],
+      "segment_sentence_lengths": [
+        9,
+        133,
+        18,
+        132,
+        75,
+        2,
+        10
+      ],
+      "sentence_count": 379,
+      "text_sha256": "8588eff4f9cce514d7624368712b051088d83f0618469aa39ab7e58283814551"
+    },
+    {
+      "archive_member": "data/2640796",
+      "document_id": "2640796",
+      "internal_boundary_sentences": [
+        4,
+        6,
+        18,
+        20
+      ],
+      "segment_sentence_lengths": [
+        5,
+        2,
+        12,
+        2,
+        3
+      ],
+      "sentence_count": 24,
+      "text_sha256": "35d4e952790bf46f1904d34ab1c1a1d2c678ef55311448d18deed8a113d7e0e3"
+    },
+    {
+      "archive_member": "data/2651177",
+      "document_id": "2651177",
+      "internal_boundary_sentences": [
+        11,
+        15
+      ],
+      "segment_sentence_lengths": [
+        12,
+        4,
+        2
+      ],
+      "sentence_count": 18,
+      "text_sha256": "c827deec76b281b66569c77534d1da37a174851d7a17fffae37d591705fe9ccf"
+    },
+    {
+      "archive_member": "data/2842974",
+      "document_id": "2842974",
+      "internal_boundary_sentences": [
+        2,
+        13,
+        29
+      ],
+      "segment_sentence_lengths": [
+        3,
+        11,
+        16,
+        3
+      ],
+      "sentence_count": 33,
+      "text_sha256": "6c257d145cdad06196a8fb33816362c3d96ae40993a91eb0f2d2a186c8b45614"
+    },
+    {
+      "archive_member": "data/2917712",
+      "document_id": "2917712",
+      "internal_boundary_sentences": [
+        83,
+        105
+      ],
+      "segment_sentence_lengths": [
+        84,
+        22,
+        15
+      ],
+      "sentence_count": 121,
+      "text_sha256": "489ac43563d4e06d63f29a5b31c091e9341f784478ebeadc847e5e8050fa66d8"
+    },
+    {
+      "archive_member": "data/2952485",
+      "document_id": "2952485",
+      "internal_boundary_sentences": [
+        14,
+        39,
+        58,
+        62
+      ],
+      "segment_sentence_lengths": [
+        15,
+        25,
+        19,
+        4,
+        2
+      ],
+      "sentence_count": 65,
+      "text_sha256": "ffee720c39253834dc5d9d36a36d65f4e3b4914672e100681cfa0a8aef8d68db"
+    },
+    {
+      "archive_member": "data/3275069",
+      "document_id": "3275069",
+      "internal_boundary_sentences": [
+        18
+      ],
+      "segment_sentence_lengths": [
+        19,
+        2
+      ],
+      "sentence_count": 21,
+      "text_sha256": "d6c5fb3b1e51439de531e5507185263fa23b45be1f6808b5a593d9a718ca65f6"
+    },
+    {
+      "archive_member": "data/3384438",
+      "document_id": "3384438",
+      "internal_boundary_sentences": [
+        1,
+        9
+      ],
+      "segment_sentence_lengths": [
+        2,
+        8,
+        2
+      ],
+      "sentence_count": 12,
+      "text_sha256": "fc41163c2c62ed1fe60aeb70961f1c65030f6c375d63d67348c572bfd40c2170"
+    },
+    {
+      "archive_member": "data/3475652",
+      "document_id": "3475652",
+      "internal_boundary_sentences": [
+        87,
+        95
+      ],
+      "segment_sentence_lengths": [
+        88,
+        8,
+        10
+      ],
+      "sentence_count": 106,
+      "text_sha256": "e3039086a17afa9bad5de6c335ded65de1a40548d86a8b757ceee753b241d46f"
+    },
+    {
+      "archive_member": "data/3881783",
+      "document_id": "3881783",
+      "internal_boundary_sentences": [
+        19
+      ],
+      "segment_sentence_lengths": [
+        20,
+        4
+      ],
+      "sentence_count": 24,
+      "text_sha256": "6bcadd38d041068f380a0bd6a2f31c44e30f34f82cf0a6b51df9d247ca5c604a"
+    },
+    {
+      "archive_member": "data/4074782",
+      "document_id": "4074782",
+      "internal_boundary_sentences": [
+        2
+      ],
+      "segment_sentence_lengths": [
+        3,
+        5
+      ],
+      "sentence_count": 8,
+      "text_sha256": "2b803a7b7550a399b85cbb01b94b2210fd45e0bc6929f2d35a6e27c9f15a402c"
+    },
+    {
+      "archive_member": "data/4823815",
+      "document_id": "4823815",
+      "internal_boundary_sentences": [],
+      "segment_sentence_lengths": [
+        24
+      ],
+      "sentence_count": 24,
+      "text_sha256": "8b78ba95a3b7904c620289afe1104a189d55be05b9aed4ea72e380d2750612fc"
+    },
+    {
+      "archive_member": "data/5160544",
+      "document_id": "5160544",
+      "internal_boundary_sentences": [
+        12,
+        28
+      ],
+      "segment_sentence_lengths": [
+        13,
+        16,
+        19
+      ],
+      "sentence_count": 48,
+      "text_sha256": "f15fbdc08539f149f1b5fd8f298ad6f5b53371c9b152a6da5a39aeeae0450c34"
+    },
+    {
+      "archive_member": "data/6146176",
+      "document_id": "6146176",
+      "internal_boundary_sentences": [
+        33,
+        38,
+        73
+      ],
+      "segment_sentence_lengths": [
+        34,
+        5,
+        35,
+        9
+      ],
+      "sentence_count": 83,
+      "text_sha256": "8f2f36ca0b73266c556f1388745b83ec0542898a4b42196b26ecf68abb246b50"
+    },
+    {
+      "archive_member": "data/6261767",
+      "document_id": "6261767",
+      "internal_boundary_sentences": [
+        22
+      ],
+      "segment_sentence_lengths": [
+        23,
+        8
+      ],
+      "sentence_count": 31,
+      "text_sha256": "52fd8d5d5524f9fc98d700e6e8132b3814832ea8de6b92023e3f9e8e8428dfcf"
+    },
+    {
+      "archive_member": "data/6540154",
+      "document_id": "6540154",
+      "internal_boundary_sentences": [
+        1
+      ],
+      "segment_sentence_lengths": [
+        2,
+        8
+      ],
+      "sentence_count": 10,
+      "text_sha256": "b37d4192444aa33071a72d51b009796a32540cb2c64c0b42edcd0fa580b7665d"
+    },
+    {
+      "archive_member": "data/6544206",
+      "document_id": "6544206",
+      "internal_boundary_sentences": [
+        5,
+        11,
+        22
+      ],
+      "segment_sentence_lengths": [
+        6,
+        6,
+        11,
+        6
+      ],
+      "sentence_count": 29,
+      "text_sha256": "d53c3a0b025fbc2eecf2f17bbbe9b255d89148966f08b8d9b986f36671ddcfbe"
+    },
+    {
+      "archive_member": "data/7150404",
+      "document_id": "7150404",
+      "internal_boundary_sentences": [
+        11,
+        19
+      ],
+      "segment_sentence_lengths": [
+        12,
+        8,
+        2
+      ],
+      "sentence_count": 22,
+      "text_sha256": "9b7ffdda63488a448d9fc68e20e97b2382e4bab623920a40711d6ab5af91b82f"
+    },
+    {
+      "archive_member": "data/7370490",
+      "document_id": "7370490",
+      "internal_boundary_sentences": [
+        1
+      ],
+      "segment_sentence_lengths": [
+        2,
+        2
+      ],
+      "sentence_count": 4,
+      "text_sha256": "5580cd503a28bdccedca8ce35b92bfc453f4267fbfe1dae5cd07a254088f5342"
+    },
+    {
+      "archive_member": "data/7445232",
+      "document_id": "7445232",
+      "internal_boundary_sentences": [
+        6
+      ],
+      "segment_sentence_lengths": [
+        7,
+        2
+      ],
+      "sentence_count": 9,
+      "text_sha256": "82e295a1a50099db9a82149f5ef27ec8e45bc6c6f1629c68f55f87eaee8df41d"
+    },
+    {
+      "archive_member": "data/7674758",
+      "document_id": "7674758",
+      "internal_boundary_sentences": [
+        8
+      ],
+      "segment_sentence_lengths": [
+        9,
+        6
+      ],
+      "sentence_count": 15,
+      "text_sha256": "c4d2400b7646d2d7138dd5d91d7ff3875a7545ef2c602f50364de4fee8dbfe9c"
+    },
+    {
+      "archive_member": "data/8718322",
+      "document_id": "8718322",
+      "internal_boundary_sentences": [
+        94,
+        104
+      ],
+      "segment_sentence_lengths": [
+        95,
+        10,
+        8
+      ],
+      "sentence_count": 113,
+      "text_sha256": "6c07e16a00a848ca3496180e23dd9ab922b242abe1de5e4b709bb6ebe62347ec"
+    },
+    {
+      "archive_member": "data/9387798",
+      "document_id": "9387798",
+      "internal_boundary_sentences": [
+        24,
+        30,
+        34,
+        37,
+        39
+      ],
+      "segment_sentence_lengths": [
+        25,
+        6,
+        4,
+        3,
+        2,
+        2
+      ],
+      "sentence_count": 42,
+      "text_sha256": "c4d8ce9bf36be14e481268451878ed34142d8775223db932d4a9332ac7ce415f"
+    },
+    {
+      "archive_member": "data/9652769",
+      "document_id": "9652769",
+      "internal_boundary_sentences": [
+        1,
+        8
+      ],
+      "segment_sentence_lengths": [
+        2,
+        7,
+        5
+      ],
+      "sentence_count": 14,
+      "text_sha256": "9a85b04d1da401199c1b56e8987615f9436b62c08f373d201b885d2ad9691740"
+    },
+    {
+      "archive_member": "data/10037144",
+      "document_id": "10037144",
+      "internal_boundary_sentences": [
+        4,
+        9,
+        13,
+        23
+      ],
+      "segment_sentence_lengths": [
+        5,
+        5,
+        4,
+        10,
+        6
+      ],
+      "sentence_count": 30,
+      "text_sha256": "73feb9fb4a0ef7cef1e708aaa5f5b7c44bb0aef00443cdbe50d8d7f356c9cf9c"
+    },
+    {
+      "archive_member": "data/10648433",
+      "document_id": "10648433",
+      "internal_boundary_sentences": [
+        8
+      ],
+      "segment_sentence_lengths": [
+        9,
+        9
+      ],
+      "sentence_count": 18,
+      "text_sha256": "60040e523235d93caab99d0641e688f0e45edfb35402bfdce7497bb1f3b3e244"
+    },
+    {
+      "archive_member": "data/12720971",
+      "document_id": "12720971",
+      "internal_boundary_sentences": [
+        4
+      ],
+      "segment_sentence_lengths": [
+        5,
+        7
+      ],
+      "sentence_count": 12,
+      "text_sha256": "1799eb058b8ef862c3d56cabaae4ca60557ae520360c1ee49b4f6bbc4f470229"
+    }
+  ],
+  "format": "right_reset.wiki50_manifest.v1",
+  "source": {
+    "archive_filename": "wiki_test_50.tar.bz2",
+    "archive_sha256": "9a39de23dc3dfa5522819d485c82cb4454483543616c938da480d8de42ce8a2c",
+    "dataset": "Wiki-727K",
+    "documents_sha256": "524fd269db3bbc4078b6f3987b9d27ba0d8bbd05ee8c8189076dd4fc3fe6533d",
+    "hierarchy": "top-level (level 2), with the level-1 preface removed",
+    "official_archive_url": "https://www.dropbox.com/sh/k3jh0fjbyr0gw0a/AADzAd9SDTrBnvs1qLCJY5cza?dl=1",
+    "official_repository": "https://github.com/koomri/text-segmentation",
+    "selection": "all 50 articles",
+    "special_tokens": "standalone list placeholders removed; list, formula, and code placeholder strings stripped, matching the authors' evaluation loader",
+    "split": "Wiki-50 test subset"
+  }
+}
